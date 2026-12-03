@@ -1,0 +1,5050 @@
+{
+ "name": "BuildIran: what opens from Iran today",
+ "description": "Nightly reach test. Each service is requested from test servers in Iranian cities and from control servers in Europe and the US. It measures reach only: it does not show whether a person in Iran can create an account or pay.",
+ "site": "https://buildiran.now",
+ "generatedAt": "2026-12-03T06:27:52.689Z",
+ "statuses": {
+  "open": "Answered normally from Iran.",
+  "blocked": "The provider refused requests from Iran while answering the control servers.",
+  "unreachable": "No connection from Iran while the control servers connected.",
+  "mixed": "Different results between the Iranian test servers.",
+  "inconclusive": "The control servers failed too, so nothing can be said."
+ },
+ "tools": [
+  {
+   "slug": "chatgpt",
+   "name": "ChatGPT",
+   "url": "https://chatgpt.com/",
+   "category": "ai",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:12:18.961Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/chatgpt",
+    "fa": "https://buildiran.now/fa/tools/chatgpt"
+   }
+  },
+  {
+   "slug": "openai-platform",
+   "name": "OpenAI Platform",
+   "url": "https://platform.openai.com/",
+   "category": "ai",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:12:19.520Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/openai-platform",
+    "fa": "https://buildiran.now/fa/tools/openai-platform"
+   }
+  },
+  {
+   "slug": "claude",
+   "name": "Claude",
+   "url": "https://claude.ai/",
+   "category": "ai",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:12:19.671Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/claude",
+    "fa": "https://buildiran.now/fa/tools/claude"
+   }
+  },
+  {
+   "slug": "anthropic-console",
+   "name": "Anthropic Console",
+   "url": "https://console.anthropic.com/",
+   "category": "ai",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:12:25.785Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/anthropic-console",
+    "fa": "https://buildiran.now/fa/tools/anthropic-console"
+   }
+  },
+  {
+   "slug": "gemini",
+   "name": "Gemini",
+   "url": "https://gemini.google.com/",
+   "category": "ai",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:12:26.344Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/gemini",
+    "fa": "https://buildiran.now/fa/tools/gemini"
+   }
+  },
+  {
+   "slug": "google-ai-studio",
+   "name": "Google AI Studio",
+   "url": "https://aistudio.google.com/",
+   "category": "ai",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:12:26.484Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/google-ai-studio",
+    "fa": "https://buildiran.now/fa/tools/google-ai-studio"
+   }
+  },
+  {
+   "slug": "notebooklm",
+   "name": "NotebookLM",
+   "url": "https://notebooklm.google.com/",
+   "category": "ai",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:12:53.437Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/notebooklm",
+    "fa": "https://buildiran.now/fa/tools/notebooklm"
+   }
+  },
+  {
+   "slug": "microsoft-copilot",
+   "name": "Microsoft Copilot",
+   "url": "https://copilot.microsoft.com/",
+   "category": "ai",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:12:54.466Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/microsoft-copilot",
+    "fa": "https://buildiran.now/fa/tools/microsoft-copilot"
+   }
+  },
+  {
+   "slug": "perplexity",
+   "name": "Perplexity",
+   "url": "https://www.perplexity.ai/",
+   "category": "ai",
+   "status": "inconclusive",
+   "checkedAt": "2026-12-03T06:12:53.605Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/perplexity",
+    "fa": "https://buildiran.now/fa/tools/perplexity"
+   }
+  },
+  {
+   "slug": "mistral",
+   "name": "Mistral",
+   "url": "https://mistral.ai/",
+   "category": "ai",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:12:54.325Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/mistral",
+    "fa": "https://buildiran.now/fa/tools/mistral"
+   }
+  },
+  {
+   "slug": "le-chat",
+   "name": "Le Chat",
+   "url": "https://chat.mistral.ai/",
+   "category": "ai",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:12:59.469Z",
+   "iran": {
+    "ok": 7,
+    "refused": 1,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/le-chat",
+    "fa": "https://buildiran.now/fa/tools/le-chat"
+   }
+  },
+  {
+   "slug": "deepseek",
+   "name": "DeepSeek",
+   "url": "https://www.deepseek.com/",
+   "category": "ai",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:13:00.416Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/deepseek",
+    "fa": "https://buildiran.now/fa/tools/deepseek"
+   }
+  },
+  {
+   "slug": "deepseek-chat",
+   "name": "DeepSeek Chat",
+   "url": "https://chat.deepseek.com/",
+   "category": "ai",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:13:01.327Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/deepseek-chat",
+    "fa": "https://buildiran.now/fa/tools/deepseek-chat"
+   }
+  },
+  {
+   "slug": "grok",
+   "name": "Grok",
+   "url": "https://grok.com/",
+   "category": "ai",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:13:00.641Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/grok",
+    "fa": "https://buildiran.now/fa/tools/grok"
+   }
+  },
+  {
+   "slug": "meta-ai",
+   "name": "Meta AI",
+   "url": "https://www.meta.ai/",
+   "category": "ai",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:13:21.115Z",
+   "iran": {
+    "ok": 0,
+    "refused": 7,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/meta-ai",
+    "fa": "https://buildiran.now/fa/tools/meta-ai"
+   }
+  },
+  {
+   "slug": "hugging-face",
+   "name": "Hugging Face",
+   "url": "https://huggingface.co/",
+   "category": "ai",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:13:06.429Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/hugging-face",
+    "fa": "https://buildiran.now/fa/tools/hugging-face"
+   }
+  },
+  {
+   "slug": "replicate",
+   "name": "Replicate",
+   "url": "https://replicate.com/",
+   "category": "ai",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:13:07.472Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/replicate",
+    "fa": "https://buildiran.now/fa/tools/replicate"
+   }
+  },
+  {
+   "slug": "groq",
+   "name": "Groq",
+   "url": "https://groq.com/",
+   "category": "ai",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:13:24.208Z",
+   "iran": {
+    "ok": 7,
+    "refused": 0,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/groq",
+    "fa": "https://buildiran.now/fa/tools/groq"
+   }
+  },
+  {
+   "slug": "together-ai",
+   "name": "Together AI",
+   "url": "https://www.together.ai/",
+   "category": "ai",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:13:22.067Z",
+   "iran": {
+    "ok": 0,
+    "refused": 7,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/together-ai",
+    "fa": "https://buildiran.now/fa/tools/together-ai"
+   }
+  },
+  {
+   "slug": "openrouter",
+   "name": "OpenRouter",
+   "url": "https://openrouter.ai/",
+   "category": "ai",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:13:13.475Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/openrouter",
+    "fa": "https://buildiran.now/fa/tools/openrouter"
+   }
+  },
+  {
+   "slug": "cohere",
+   "name": "Cohere",
+   "url": "https://cohere.com/",
+   "category": "ai",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:13:19.421Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/cohere",
+    "fa": "https://buildiran.now/fa/tools/cohere"
+   }
+  },
+  {
+   "slug": "midjourney",
+   "name": "Midjourney",
+   "url": "https://www.midjourney.com/",
+   "category": "ai",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:13:25.693Z",
+   "iran": {
+    "ok": 7,
+    "refused": 1,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/midjourney",
+    "fa": "https://buildiran.now/fa/tools/midjourney"
+   }
+  },
+  {
+   "slug": "stability-ai",
+   "name": "Stability AI",
+   "url": "https://stability.ai/",
+   "category": "ai",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:13:28.356Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/stability-ai",
+    "fa": "https://buildiran.now/fa/tools/stability-ai"
+   }
+  },
+  {
+   "slug": "elevenlabs",
+   "name": "ElevenLabs",
+   "url": "https://elevenlabs.io/",
+   "category": "ai",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:13:28.826Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/elevenlabs",
+    "fa": "https://buildiran.now/fa/tools/elevenlabs"
+   }
+  },
+  {
+   "slug": "runway",
+   "name": "Runway",
+   "url": "https://runwayml.com/",
+   "category": "ai",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:13:30.512Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/runway",
+    "fa": "https://buildiran.now/fa/tools/runway"
+   }
+  },
+  {
+   "slug": "cursor",
+   "name": "Cursor",
+   "url": "https://cursor.com/",
+   "category": "ai",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:13:32.043Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/cursor",
+    "fa": "https://buildiran.now/fa/tools/cursor"
+   }
+  },
+  {
+   "slug": "windsurf",
+   "name": "Windsurf",
+   "url": "https://windsurf.com/",
+   "category": "ai",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:13:34.502Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/windsurf",
+    "fa": "https://buildiran.now/fa/tools/windsurf"
+   }
+  },
+  {
+   "slug": "github-copilot",
+   "name": "GitHub Copilot",
+   "url": "https://github.com/features/copilot",
+   "category": "ai",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:13:34.846Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/github-copilot",
+    "fa": "https://buildiran.now/fa/tools/github-copilot"
+   }
+  },
+  {
+   "slug": "poe",
+   "name": "Poe",
+   "url": "https://poe.com/",
+   "category": "ai",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:13:36.485Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/poe",
+    "fa": "https://buildiran.now/fa/tools/poe"
+   }
+  },
+  {
+   "slug": "qwen-chat",
+   "name": "Qwen Chat",
+   "url": "https://chat.qwen.ai/",
+   "category": "ai",
+   "status": "mixed",
+   "checkedAt": "2026-12-03T06:13:38.811Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 8,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/qwen-chat",
+    "fa": "https://buildiran.now/fa/tools/qwen-chat"
+   }
+  },
+  {
+   "slug": "kimi",
+   "name": "Kimi",
+   "url": "https://www.kimi.com/",
+   "category": "ai",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:13:40.574Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/kimi",
+    "fa": "https://buildiran.now/fa/tools/kimi"
+   }
+  },
+  {
+   "slug": "ollama",
+   "name": "Ollama",
+   "url": "https://ollama.com/",
+   "category": "ai",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:13:40.772Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/ollama",
+    "fa": "https://buildiran.now/fa/tools/ollama"
+   }
+  },
+  {
+   "slug": "langchain",
+   "name": "LangChain",
+   "url": "https://www.langchain.com/",
+   "category": "ai",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:20:48.348Z",
+   "iran": {
+    "ok": 0,
+    "refused": 7,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/langchain",
+    "fa": "https://buildiran.now/fa/tools/langchain"
+   }
+  },
+  {
+   "slug": "kaggle",
+   "name": "Kaggle",
+   "url": "https://www.kaggle.com/",
+   "category": "ai",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:13:44.900Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/kaggle",
+    "fa": "https://buildiran.now/fa/tools/kaggle"
+   }
+  },
+  {
+   "slug": "google-colab",
+   "name": "Google Colab",
+   "url": "https://colab.research.google.com/",
+   "category": "ai",
+   "status": "mixed",
+   "checkedAt": "2026-12-03T06:13:46.776Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 8,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/google-colab",
+    "fa": "https://buildiran.now/fa/tools/google-colab"
+   }
+  },
+  {
+   "slug": "weights-and-biases",
+   "name": "Weights and Biases",
+   "url": "https://wandb.ai/",
+   "category": "ai",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:13:47.701Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/weights-and-biases",
+    "fa": "https://buildiran.now/fa/tools/weights-and-biases"
+   }
+  },
+  {
+   "slug": "aws",
+   "name": "AWS",
+   "url": "https://aws.amazon.com/",
+   "category": "cloud",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:13:51.279Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/aws",
+    "fa": "https://buildiran.now/fa/tools/aws"
+   }
+  },
+  {
+   "slug": "aws-console",
+   "name": "AWS Console",
+   "url": "https://console.aws.amazon.com/",
+   "category": "cloud",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:20:52.641Z",
+   "iran": {
+    "ok": 0,
+    "refused": 7,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/aws-console",
+    "fa": "https://buildiran.now/fa/tools/aws-console"
+   }
+  },
+  {
+   "slug": "google-cloud",
+   "name": "Google Cloud",
+   "url": "https://cloud.google.com/",
+   "category": "cloud",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:20:39.866Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/google-cloud",
+    "fa": "https://buildiran.now/fa/tools/google-cloud"
+   }
+  },
+  {
+   "slug": "google-cloud-console",
+   "name": "Google Cloud Console",
+   "url": "https://console.cloud.google.com/",
+   "category": "cloud",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:20:39.434Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/google-cloud-console",
+    "fa": "https://buildiran.now/fa/tools/google-cloud-console"
+   }
+  },
+  {
+   "slug": "microsoft-azure",
+   "name": "Microsoft Azure",
+   "url": "https://azure.microsoft.com/",
+   "category": "cloud",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:20:56.413Z",
+   "iran": {
+    "ok": 7,
+    "refused": 0,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/microsoft-azure",
+    "fa": "https://buildiran.now/fa/tools/microsoft-azure"
+   }
+  },
+  {
+   "slug": "azure-portal",
+   "name": "Azure Portal",
+   "url": "https://portal.azure.com/",
+   "category": "cloud",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:20:39.263Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/azure-portal",
+    "fa": "https://buildiran.now/fa/tools/azure-portal"
+   }
+  },
+  {
+   "slug": "cloudflare",
+   "name": "Cloudflare",
+   "url": "https://www.cloudflare.com/",
+   "category": "cloud",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:20:39.587Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/cloudflare",
+    "fa": "https://buildiran.now/fa/tools/cloudflare"
+   }
+  },
+  {
+   "slug": "cloudflare-dashboard",
+   "name": "Cloudflare Dashboard",
+   "url": "https://dash.cloudflare.com/",
+   "category": "cloud",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:20:46.208Z",
+   "iran": {
+    "ok": 1,
+    "refused": 7,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/cloudflare-dashboard",
+    "fa": "https://buildiran.now/fa/tools/cloudflare-dashboard"
+   }
+  },
+  {
+   "slug": "vercel",
+   "name": "Vercel",
+   "url": "https://vercel.com/",
+   "category": "cloud",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:01.598Z",
+   "iran": {
+    "ok": 7,
+    "refused": 0,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/vercel",
+    "fa": "https://buildiran.now/fa/tools/vercel"
+   }
+  },
+  {
+   "slug": "netlify",
+   "name": "Netlify",
+   "url": "https://www.netlify.com/",
+   "category": "cloud",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:20:45.750Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/netlify",
+    "fa": "https://buildiran.now/fa/tools/netlify"
+   }
+  },
+  {
+   "slug": "digitalocean",
+   "name": "DigitalOcean",
+   "url": "https://www.digitalocean.com/",
+   "category": "cloud",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:20:45.962Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/digitalocean",
+    "fa": "https://buildiran.now/fa/tools/digitalocean"
+   }
+  },
+  {
+   "slug": "hetzner",
+   "name": "Hetzner",
+   "url": "https://www.hetzner.com/",
+   "category": "cloud",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:20:52.790Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/hetzner",
+    "fa": "https://buildiran.now/fa/tools/hetzner"
+   }
+  },
+  {
+   "slug": "ovhcloud",
+   "name": "OVHcloud",
+   "url": "https://www.ovhcloud.com/",
+   "category": "cloud",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:20:52.942Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/ovhcloud",
+    "fa": "https://buildiran.now/fa/tools/ovhcloud"
+   }
+  },
+  {
+   "slug": "linode",
+   "name": "Linode",
+   "url": "https://www.linode.com/",
+   "category": "cloud",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:08.230Z",
+   "iran": {
+    "ok": 7,
+    "refused": 0,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/linode",
+    "fa": "https://buildiran.now/fa/tools/linode"
+   }
+  },
+  {
+   "slug": "vultr",
+   "name": "Vultr",
+   "url": "https://www.vultr.com/",
+   "category": "cloud",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:20:54.353Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/vultr",
+    "fa": "https://buildiran.now/fa/tools/vultr"
+   }
+  },
+  {
+   "slug": "render",
+   "name": "Render",
+   "url": "https://render.com/",
+   "category": "cloud",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:20:58.650Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/render",
+    "fa": "https://buildiran.now/fa/tools/render"
+   }
+  },
+  {
+   "slug": "railway",
+   "name": "Railway",
+   "url": "https://railway.com/",
+   "category": "cloud",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:20:59.696Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/railway",
+    "fa": "https://buildiran.now/fa/tools/railway"
+   }
+  },
+  {
+   "slug": "fly-io",
+   "name": "Fly.io",
+   "url": "https://fly.io/",
+   "category": "cloud",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:20:59.172Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/fly-io",
+    "fa": "https://buildiran.now/fa/tools/fly-io"
+   }
+  },
+  {
+   "slug": "heroku",
+   "name": "Heroku",
+   "url": "https://www.heroku.com/",
+   "category": "cloud",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:00.946Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/heroku",
+    "fa": "https://buildiran.now/fa/tools/heroku"
+   }
+  },
+  {
+   "slug": "supabase",
+   "name": "Supabase",
+   "url": "https://supabase.com/",
+   "category": "cloud",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:21:16.478Z",
+   "iran": {
+    "ok": 0,
+    "refused": 7,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/supabase",
+    "fa": "https://buildiran.now/fa/tools/supabase"
+   }
+  },
+  {
+   "slug": "firebase",
+   "name": "Firebase",
+   "url": "https://firebase.google.com/",
+   "category": "cloud",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:21:04.948Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/firebase",
+    "fa": "https://buildiran.now/fa/tools/firebase"
+   }
+  },
+  {
+   "slug": "firebase-console",
+   "name": "Firebase Console",
+   "url": "https://console.firebase.google.com/",
+   "category": "cloud",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:21:05.785Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/firebase-console",
+    "fa": "https://buildiran.now/fa/tools/firebase-console"
+   }
+  },
+  {
+   "slug": "mongodb",
+   "name": "MongoDB",
+   "url": "https://www.mongodb.com/",
+   "category": "cloud",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:21.855Z",
+   "iran": {
+    "ok": 6,
+    "refused": 1,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/mongodb",
+    "fa": "https://buildiran.now/fa/tools/mongodb"
+   }
+  },
+  {
+   "slug": "neon",
+   "name": "Neon",
+   "url": "https://neon.tech/",
+   "category": "cloud",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:21:07.031Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/neon",
+    "fa": "https://buildiran.now/fa/tools/neon"
+   }
+  },
+  {
+   "slug": "planetscale",
+   "name": "PlanetScale",
+   "url": "https://planetscale.com/",
+   "category": "cloud",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:07.564Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/planetscale",
+    "fa": "https://buildiran.now/fa/tools/planetscale"
+   }
+  },
+  {
+   "slug": "redis",
+   "name": "Redis",
+   "url": "https://redis.io/",
+   "category": "cloud",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:21:11.890Z",
+   "iran": {
+    "ok": 0,
+    "refused": 7,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/redis",
+    "fa": "https://buildiran.now/fa/tools/redis"
+   }
+  },
+  {
+   "slug": "oracle-cloud",
+   "name": "Oracle Cloud",
+   "url": "https://www.oracle.com/cloud/",
+   "category": "cloud",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:21:12.806Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/oracle-cloud",
+    "fa": "https://buildiran.now/fa/tools/oracle-cloud"
+   }
+  },
+  {
+   "slug": "ibm-cloud",
+   "name": "IBM Cloud",
+   "url": "https://www.ibm.com/cloud",
+   "category": "cloud",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:28.958Z",
+   "iran": {
+    "ok": 7,
+    "refused": 0,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/ibm-cloud",
+    "fa": "https://buildiran.now/fa/tools/ibm-cloud"
+   }
+  },
+  {
+   "slug": "alibaba-cloud",
+   "name": "Alibaba Cloud",
+   "url": "https://www.alibabacloud.com/",
+   "category": "cloud",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:13.985Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/alibaba-cloud",
+    "fa": "https://buildiran.now/fa/tools/alibaba-cloud"
+   }
+  },
+  {
+   "slug": "scaleway",
+   "name": "Scaleway",
+   "url": "https://www.scaleway.com/",
+   "category": "cloud",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:14.137Z",
+   "iran": {
+    "ok": 7,
+    "refused": 1,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/scaleway",
+    "fa": "https://buildiran.now/fa/tools/scaleway"
+   }
+  },
+  {
+   "slug": "backblaze",
+   "name": "Backblaze",
+   "url": "https://www.backblaze.com/",
+   "category": "cloud",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:21:17.798Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/backblaze",
+    "fa": "https://buildiran.now/fa/tools/backblaze"
+   }
+  },
+  {
+   "slug": "github",
+   "name": "GitHub",
+   "url": "https://github.com/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:18.847Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/github",
+    "fa": "https://buildiran.now/fa/tools/github"
+   }
+  },
+  {
+   "slug": "github-raw-files",
+   "name": "GitHub raw files",
+   "url": "https://raw.githubusercontent.com/github/gitignore/main/Node.gitignore",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:19.910Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/github-raw-files",
+    "fa": "https://buildiran.now/fa/tools/github-raw-files"
+   }
+  },
+  {
+   "slug": "gitlab",
+   "name": "GitLab",
+   "url": "https://gitlab.com/",
+   "category": "dev",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:21:20.147Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/gitlab",
+    "fa": "https://buildiran.now/fa/tools/gitlab"
+   }
+  },
+  {
+   "slug": "bitbucket",
+   "name": "Bitbucket",
+   "url": "https://bitbucket.org/",
+   "category": "dev",
+   "status": "unreachable",
+   "checkedAt": "2026-12-03T06:21:31.995Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 0,
+    "failed": 8,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/bitbucket",
+    "fa": "https://buildiran.now/fa/tools/bitbucket"
+   }
+  },
+  {
+   "slug": "npm-registry",
+   "name": "npm registry",
+   "url": "https://registry.npmjs.org/react/latest",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:24.019Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/npm-registry",
+    "fa": "https://buildiran.now/fa/tools/npm-registry"
+   }
+  },
+  {
+   "slug": "npm-website",
+   "name": "npm website",
+   "url": "https://www.npmjs.com/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:24.764Z",
+   "iran": {
+    "ok": 7,
+    "refused": 1,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/npm-website",
+    "fa": "https://buildiran.now/fa/tools/npm-website"
+   }
+  },
+  {
+   "slug": "pypi",
+   "name": "PyPI",
+   "url": "https://pypi.org/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:25.948Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/pypi",
+    "fa": "https://buildiran.now/fa/tools/pypi"
+   }
+  },
+  {
+   "slug": "docker",
+   "name": "Docker",
+   "url": "https://www.docker.com/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:26.467Z",
+   "iran": {
+    "ok": 7,
+    "refused": 1,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/docker",
+    "fa": "https://buildiran.now/fa/tools/docker"
+   }
+  },
+  {
+   "slug": "docker-hub",
+   "name": "Docker Hub",
+   "url": "https://hub.docker.com/",
+   "category": "dev",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:21:27.916Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/docker-hub",
+    "fa": "https://buildiran.now/fa/tools/docker-hub"
+   }
+  },
+  {
+   "slug": "docker-registry",
+   "name": "Docker registry",
+   "url": "https://registry-1.docker.io/v2/",
+   "category": "dev",
+   "status": "inconclusive",
+   "checkedAt": "2026-12-03T06:21:30.660Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/docker-registry",
+    "fa": "https://buildiran.now/fa/tools/docker-registry"
+   }
+  },
+  {
+   "slug": "maven-central",
+   "name": "Maven Central",
+   "url": "https://repo1.maven.org/maven2/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:30.800Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/maven-central",
+    "fa": "https://buildiran.now/fa/tools/maven-central"
+   }
+  },
+  {
+   "slug": "go-module-proxy",
+   "name": "Go module proxy",
+   "url": "https://proxy.golang.org/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:31.849Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/go-module-proxy",
+    "fa": "https://buildiran.now/fa/tools/go-module-proxy"
+   }
+  },
+  {
+   "slug": "go",
+   "name": "Go",
+   "url": "https://go.dev/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:32.732Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/go",
+    "fa": "https://buildiran.now/fa/tools/go"
+   }
+  },
+  {
+   "slug": "crates-io",
+   "name": "crates.io",
+   "url": "https://crates.io/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:50.569Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 7,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/crates-io",
+    "fa": "https://buildiran.now/fa/tools/crates-io"
+   }
+  },
+  {
+   "slug": "rubygems",
+   "name": "RubyGems",
+   "url": "https://rubygems.org/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:50.859Z",
+   "iran": {
+    "ok": 7,
+    "refused": 0,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/rubygems",
+    "fa": "https://buildiran.now/fa/tools/rubygems"
+   }
+  },
+  {
+   "slug": "packagist",
+   "name": "Packagist",
+   "url": "https://packagist.org/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:53.479Z",
+   "iran": {
+    "ok": 7,
+    "refused": 0,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/packagist",
+    "fa": "https://buildiran.now/fa/tools/packagist"
+   }
+  },
+  {
+   "slug": "nuget",
+   "name": "NuGet",
+   "url": "https://www.nuget.org/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:36.922Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/nuget",
+    "fa": "https://buildiran.now/fa/tools/nuget"
+   }
+  },
+  {
+   "slug": "homebrew",
+   "name": "Homebrew",
+   "url": "https://brew.sh/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:53.855Z",
+   "iran": {
+    "ok": 7,
+    "refused": 0,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/homebrew",
+    "fa": "https://buildiran.now/fa/tools/homebrew"
+   }
+  },
+  {
+   "slug": "android-developers",
+   "name": "Android Developers",
+   "url": "https://developer.android.com/",
+   "category": "dev",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:21:39.097Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/android-developers",
+    "fa": "https://buildiran.now/fa/tools/android-developers"
+   }
+  },
+  {
+   "slug": "google-maven",
+   "name": "Google Maven",
+   "url": "https://dl.google.com/dl/android/maven2/master-index.xml",
+   "category": "dev",
+   "status": "mixed",
+   "checkedAt": "2026-12-03T06:21:38.813Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 8,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/google-maven",
+    "fa": "https://buildiran.now/fa/tools/google-maven"
+   }
+  },
+  {
+   "slug": "flutter",
+   "name": "Flutter",
+   "url": "https://flutter.dev/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:58.942Z",
+   "iran": {
+    "ok": 6,
+    "refused": 0,
+    "other": 0,
+    "failed": 2,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/flutter",
+    "fa": "https://buildiran.now/fa/tools/flutter"
+   }
+  },
+  {
+   "slug": "pub-dev",
+   "name": "pub.dev",
+   "url": "https://pub.dev/",
+   "category": "dev",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:21:44.921Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/pub-dev",
+    "fa": "https://buildiran.now/fa/tools/pub-dev"
+   }
+  },
+  {
+   "slug": "kotlin",
+   "name": "Kotlin",
+   "url": "https://kotlinlang.org/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:45.959Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/kotlin",
+    "fa": "https://buildiran.now/fa/tools/kotlin"
+   }
+  },
+  {
+   "slug": "jetbrains",
+   "name": "JetBrains",
+   "url": "https://www.jetbrains.com/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:51.279Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/jetbrains",
+    "fa": "https://buildiran.now/fa/tools/jetbrains"
+   }
+  },
+  {
+   "slug": "visual-studio-code",
+   "name": "Visual Studio Code",
+   "url": "https://code.visualstudio.com/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:52.163Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/visual-studio-code",
+    "fa": "https://buildiran.now/fa/tools/visual-studio-code"
+   }
+  },
+  {
+   "slug": "vs-code-marketplace",
+   "name": "VS Code Marketplace",
+   "url": "https://marketplace.visualstudio.com/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:56.902Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/vs-code-marketplace",
+    "fa": "https://buildiran.now/fa/tools/vs-code-marketplace"
+   }
+  },
+  {
+   "slug": "stack-overflow",
+   "name": "Stack Overflow",
+   "url": "https://stackoverflow.com/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:57.785Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/stack-overflow",
+    "fa": "https://buildiran.now/fa/tools/stack-overflow"
+   }
+  },
+  {
+   "slug": "mdn",
+   "name": "MDN",
+   "url": "https://developer.mozilla.org/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:13.678Z",
+   "iran": {
+    "ok": 7,
+    "refused": 0,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/mdn",
+    "fa": "https://buildiran.now/fa/tools/mdn"
+   }
+  },
+  {
+   "slug": "node-js",
+   "name": "Node.js",
+   "url": "https://nodejs.org/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:21:58.084Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/node-js",
+    "fa": "https://buildiran.now/fa/tools/node-js"
+   }
+  },
+  {
+   "slug": "python",
+   "name": "Python",
+   "url": "https://www.python.org/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:15.611Z",
+   "iran": {
+    "ok": 7,
+    "refused": 0,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/python",
+    "fa": "https://buildiran.now/fa/tools/python"
+   }
+  },
+  {
+   "slug": "rust",
+   "name": "Rust",
+   "url": "https://www.rust-lang.org/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:15.906Z",
+   "iran": {
+    "ok": 7,
+    "refused": 0,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/rust",
+    "fa": "https://buildiran.now/fa/tools/rust"
+   }
+  },
+  {
+   "slug": "tensorflow",
+   "name": "TensorFlow",
+   "url": "https://www.tensorflow.org/",
+   "category": "dev",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:22:02.843Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/tensorflow",
+    "fa": "https://buildiran.now/fa/tools/tensorflow"
+   }
+  },
+  {
+   "slug": "pytorch",
+   "name": "PyTorch",
+   "url": "https://pytorch.org/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:04.759Z",
+   "iran": {
+    "ok": 7,
+    "refused": 1,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/pytorch",
+    "fa": "https://buildiran.now/fa/tools/pytorch"
+   }
+  },
+  {
+   "slug": "postman",
+   "name": "Postman",
+   "url": "https://www.postman.com/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:04.610Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/postman",
+    "fa": "https://buildiran.now/fa/tools/postman"
+   }
+  },
+  {
+   "slug": "sentry",
+   "name": "Sentry",
+   "url": "https://sentry.io/",
+   "category": "dev",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:22:05.747Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/sentry",
+    "fa": "https://buildiran.now/fa/tools/sentry"
+   }
+  },
+  {
+   "slug": "datadog",
+   "name": "Datadog",
+   "url": "https://www.datadoghq.com/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:21.525Z",
+   "iran": {
+    "ok": 7,
+    "refused": 0,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/datadog",
+    "fa": "https://buildiran.now/fa/tools/datadog"
+   }
+  },
+  {
+   "slug": "grafana",
+   "name": "Grafana",
+   "url": "https://grafana.com/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:10.608Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/grafana",
+    "fa": "https://buildiran.now/fa/tools/grafana"
+   }
+  },
+  {
+   "slug": "elastic",
+   "name": "Elastic",
+   "url": "https://www.elastic.co/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:26.898Z",
+   "iran": {
+    "ok": 7,
+    "refused": 0,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/elastic",
+    "fa": "https://buildiran.now/fa/tools/elastic"
+   }
+  },
+  {
+   "slug": "terraform",
+   "name": "Terraform",
+   "url": "https://developer.hashicorp.com/terraform",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:25.805Z",
+   "iran": {
+    "ok": 7,
+    "refused": 0,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/terraform",
+    "fa": "https://buildiran.now/fa/tools/terraform"
+   }
+  },
+  {
+   "slug": "kubernetes",
+   "name": "Kubernetes",
+   "url": "https://kubernetes.io/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:16.910Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/kubernetes",
+    "fa": "https://buildiran.now/fa/tools/kubernetes"
+   }
+  },
+  {
+   "slug": "ubuntu",
+   "name": "Ubuntu",
+   "url": "https://ubuntu.com/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:22.728Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/ubuntu",
+    "fa": "https://buildiran.now/fa/tools/ubuntu"
+   }
+  },
+  {
+   "slug": "unity",
+   "name": "Unity",
+   "url": "https://unity.com/",
+   "category": "dev",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:22:38.593Z",
+   "iran": {
+    "ok": 0,
+    "refused": 7,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/unity",
+    "fa": "https://buildiran.now/fa/tools/unity"
+   }
+  },
+  {
+   "slug": "unreal-engine",
+   "name": "Unreal Engine",
+   "url": "https://www.unrealengine.com/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:23.378Z",
+   "iran": {
+    "ok": 7,
+    "refused": 1,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/unreal-engine",
+    "fa": "https://buildiran.now/fa/tools/unreal-engine"
+   }
+  },
+  {
+   "slug": "oracle-java",
+   "name": "Oracle Java",
+   "url": "https://www.oracle.com/java/",
+   "category": "dev",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:22:23.250Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/oracle-java",
+    "fa": "https://buildiran.now/fa/tools/oracle-java"
+   }
+  },
+  {
+   "slug": "nvidia-developer",
+   "name": "Nvidia Developer",
+   "url": "https://developer.nvidia.com/",
+   "category": "dev",
+   "status": "mixed",
+   "checkedAt": "2026-12-03T06:22:43.506Z",
+   "iran": {
+    "ok": 5,
+    "refused": 2,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/nvidia-developer",
+    "fa": "https://buildiran.now/fa/tools/nvidia-developer"
+   }
+  },
+  {
+   "slug": "intel",
+   "name": "Intel",
+   "url": "https://www.intel.com/",
+   "category": "dev",
+   "status": "mixed",
+   "checkedAt": "2026-12-03T06:22:28.831Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 8,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/intel",
+    "fa": "https://buildiran.now/fa/tools/intel"
+   }
+  },
+  {
+   "slug": "apple-developer",
+   "name": "Apple Developer",
+   "url": "https://developer.apple.com/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:29.366Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/apple-developer",
+    "fa": "https://buildiran.now/fa/tools/apple-developer"
+   }
+  },
+  {
+   "slug": "app-store-connect",
+   "name": "App Store Connect",
+   "url": "https://appstoreconnect.apple.com/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:29.726Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/app-store-connect",
+    "fa": "https://buildiran.now/fa/tools/app-store-connect"
+   }
+  },
+  {
+   "slug": "google-play-console",
+   "name": "Google Play Console",
+   "url": "https://play.google.com/console/",
+   "category": "dev",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:22:32.047Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/google-play-console",
+    "fa": "https://buildiran.now/fa/tools/google-play-console"
+   }
+  },
+  {
+   "slug": "google-play",
+   "name": "Google Play",
+   "url": "https://play.google.com/store",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:33.009Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/google-play",
+    "fa": "https://buildiran.now/fa/tools/google-play"
+   }
+  },
+  {
+   "slug": "chrome-web-store",
+   "name": "Chrome Web Store",
+   "url": "https://chromewebstore.google.com/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:34.747Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/chrome-web-store",
+    "fa": "https://buildiran.now/fa/tools/chrome-web-store"
+   }
+  },
+  {
+   "slug": "expo",
+   "name": "Expo",
+   "url": "https://expo.dev/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:35.285Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/expo",
+    "fa": "https://buildiran.now/fa/tools/expo"
+   }
+  },
+  {
+   "slug": "twilio",
+   "name": "Twilio",
+   "url": "https://www.twilio.com/",
+   "category": "dev",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:22:35.786Z",
+   "iran": {
+    "ok": 2,
+    "refused": 6,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/twilio",
+    "fa": "https://buildiran.now/fa/tools/twilio"
+   }
+  },
+  {
+   "slug": "sendgrid",
+   "name": "SendGrid",
+   "url": "https://sendgrid.com/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:38.044Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/sendgrid",
+    "fa": "https://buildiran.now/fa/tools/sendgrid"
+   }
+  },
+  {
+   "slug": "mailgun",
+   "name": "Mailgun",
+   "url": "https://www.mailgun.com/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:38.959Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/mailgun",
+    "fa": "https://buildiran.now/fa/tools/mailgun"
+   }
+  },
+  {
+   "slug": "resend",
+   "name": "Resend",
+   "url": "https://resend.com/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:56.993Z",
+   "iran": {
+    "ok": 7,
+    "refused": 0,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/resend",
+    "fa": "https://buildiran.now/fa/tools/resend"
+   }
+  },
+  {
+   "slug": "algolia",
+   "name": "Algolia",
+   "url": "https://www.algolia.com/",
+   "category": "dev",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:22:41.591Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/algolia",
+    "fa": "https://buildiran.now/fa/tools/algolia"
+   }
+  },
+  {
+   "slug": "auth0",
+   "name": "Auth0",
+   "url": "https://auth0.com/",
+   "category": "dev",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:22:41.831Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/auth0",
+    "fa": "https://buildiran.now/fa/tools/auth0"
+   }
+  },
+  {
+   "slug": "clerk",
+   "name": "Clerk",
+   "url": "https://clerk.com/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:44.547Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/clerk",
+    "fa": "https://buildiran.now/fa/tools/clerk"
+   }
+  },
+  {
+   "slug": "mapbox",
+   "name": "Mapbox",
+   "url": "https://www.mapbox.com/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:58.295Z",
+   "iran": {
+    "ok": 7,
+    "refused": 0,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/mapbox",
+    "fa": "https://buildiran.now/fa/tools/mapbox"
+   }
+  },
+  {
+   "slug": "google-maps-platform",
+   "name": "Google Maps Platform",
+   "url": "https://developers.google.com/maps",
+   "category": "dev",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:22:45.164Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/google-maps-platform",
+    "fa": "https://buildiran.now/fa/tools/google-maps-platform"
+   }
+  },
+  {
+   "slug": "google-analytics",
+   "name": "Google Analytics",
+   "url": "https://analytics.google.com/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:47.699Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/google-analytics",
+    "fa": "https://buildiran.now/fa/tools/google-analytics"
+   }
+  },
+  {
+   "slug": "google-search-console",
+   "name": "Google Search Console",
+   "url": "https://search.google.com/search-console/about",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:47.827Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/google-search-console",
+    "fa": "https://buildiran.now/fa/tools/google-search-console"
+   }
+  },
+  {
+   "slug": "posthog",
+   "name": "PostHog",
+   "url": "https://posthog.com/",
+   "category": "dev",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:23:06.468Z",
+   "iran": {
+    "ok": 7,
+    "refused": 0,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/posthog",
+    "fa": "https://buildiran.now/fa/tools/posthog"
+   }
+  },
+  {
+   "slug": "figma",
+   "name": "Figma",
+   "url": "https://www.figma.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:51.401Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/figma",
+    "fa": "https://buildiran.now/fa/tools/figma"
+   }
+  },
+  {
+   "slug": "canva",
+   "name": "Canva",
+   "url": "https://www.canva.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:51.096Z",
+   "iran": {
+    "ok": 7,
+    "refused": 1,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/canva",
+    "fa": "https://buildiran.now/fa/tools/canva"
+   }
+  },
+  {
+   "slug": "adobe",
+   "name": "Adobe",
+   "url": "https://www.adobe.com/",
+   "category": "design",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:23:10.058Z",
+   "iran": {
+    "ok": 1,
+    "refused": 6,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/adobe",
+    "fa": "https://buildiran.now/fa/tools/adobe"
+   }
+  },
+  {
+   "slug": "adobe-creative-cloud",
+   "name": "Adobe Creative Cloud",
+   "url": "https://creativecloud.adobe.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:53.990Z",
+   "iran": {
+    "ok": 6,
+    "refused": 2,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/adobe-creative-cloud",
+    "fa": "https://buildiran.now/fa/tools/adobe-creative-cloud"
+   }
+  },
+  {
+   "slug": "framer",
+   "name": "Framer",
+   "url": "https://www.framer.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:57.310Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/framer",
+    "fa": "https://buildiran.now/fa/tools/framer"
+   }
+  },
+  {
+   "slug": "webflow",
+   "name": "Webflow",
+   "url": "https://webflow.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:22:57.668Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/webflow",
+    "fa": "https://buildiran.now/fa/tools/webflow"
+   }
+  },
+  {
+   "slug": "sketch",
+   "name": "Sketch",
+   "url": "https://www.sketch.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:23:11.290Z",
+   "iran": {
+    "ok": 7,
+    "refused": 0,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/sketch",
+    "fa": "https://buildiran.now/fa/tools/sketch"
+   }
+  },
+  {
+   "slug": "miro",
+   "name": "Miro",
+   "url": "https://miro.com/",
+   "category": "design",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:23:48.299Z",
+   "iran": {
+    "ok": 1,
+    "refused": 6,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/miro",
+    "fa": "https://buildiran.now/fa/tools/miro"
+   }
+  },
+  {
+   "slug": "notion",
+   "name": "Notion",
+   "url": "https://www.notion.so/",
+   "category": "design",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:23:04.170Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/notion",
+    "fa": "https://buildiran.now/fa/tools/notion"
+   }
+  },
+  {
+   "slug": "slack",
+   "name": "Slack",
+   "url": "https://slack.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:23:03.951Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/slack",
+    "fa": "https://buildiran.now/fa/tools/slack"
+   }
+  },
+  {
+   "slug": "trello",
+   "name": "Trello",
+   "url": "https://trello.com/",
+   "category": "design",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:23:04.310Z",
+   "iran": {
+    "ok": 3,
+    "refused": 5,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/trello",
+    "fa": "https://buildiran.now/fa/tools/trello"
+   }
+  },
+  {
+   "slug": "atlassian",
+   "name": "Atlassian",
+   "url": "https://www.atlassian.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:23:10.242Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/atlassian",
+    "fa": "https://buildiran.now/fa/tools/atlassian"
+   }
+  },
+  {
+   "slug": "asana",
+   "name": "Asana",
+   "url": "https://asana.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:23:10.948Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/asana",
+    "fa": "https://buildiran.now/fa/tools/asana"
+   }
+  },
+  {
+   "slug": "linear",
+   "name": "Linear",
+   "url": "https://linear.app/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:23:11.419Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/linear",
+    "fa": "https://buildiran.now/fa/tools/linear"
+   }
+  },
+  {
+   "slug": "clickup",
+   "name": "ClickUp",
+   "url": "https://clickup.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:23:12.599Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/clickup",
+    "fa": "https://buildiran.now/fa/tools/clickup"
+   }
+  },
+  {
+   "slug": "airtable",
+   "name": "Airtable",
+   "url": "https://www.airtable.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:23:16.010Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/airtable",
+    "fa": "https://buildiran.now/fa/tools/airtable"
+   }
+  },
+  {
+   "slug": "zoom",
+   "name": "Zoom",
+   "url": "https://zoom.us/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:23:35.928Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/zoom",
+    "fa": "https://buildiran.now/fa/tools/zoom"
+   }
+  },
+  {
+   "slug": "google-meet",
+   "name": "Google Meet",
+   "url": "https://meet.google.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:23:36.808Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/google-meet",
+    "fa": "https://buildiran.now/fa/tools/google-meet"
+   }
+  },
+  {
+   "slug": "microsoft-teams",
+   "name": "Microsoft Teams",
+   "url": "https://teams.microsoft.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:23:36.667Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/microsoft-teams",
+    "fa": "https://buildiran.now/fa/tools/microsoft-teams"
+   }
+  },
+  {
+   "slug": "google-workspace",
+   "name": "Google Workspace",
+   "url": "https://workspace.google.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:23:36.490Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/google-workspace",
+    "fa": "https://buildiran.now/fa/tools/google-workspace"
+   }
+  },
+  {
+   "slug": "google-docs",
+   "name": "Google Docs",
+   "url": "https://docs.google.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:23:36.349Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/google-docs",
+    "fa": "https://buildiran.now/fa/tools/google-docs"
+   }
+  },
+  {
+   "slug": "google-drive",
+   "name": "Google Drive",
+   "url": "https://drive.google.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:23:36.199Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/google-drive",
+    "fa": "https://buildiran.now/fa/tools/google-drive"
+   }
+  },
+  {
+   "slug": "gmail",
+   "name": "Gmail",
+   "url": "https://mail.google.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:23:43.040Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/gmail",
+    "fa": "https://buildiran.now/fa/tools/gmail"
+   }
+  },
+  {
+   "slug": "microsoft-365",
+   "name": "Microsoft 365",
+   "url": "https://www.microsoft365.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:23:42.360Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/microsoft-365",
+    "fa": "https://buildiran.now/fa/tools/microsoft-365"
+   }
+  },
+  {
+   "slug": "dropbox",
+   "name": "Dropbox",
+   "url": "https://www.dropbox.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:23:43.171Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/dropbox",
+    "fa": "https://buildiran.now/fa/tools/dropbox"
+   }
+  },
+  {
+   "slug": "calendly",
+   "name": "Calendly",
+   "url": "https://calendly.com/",
+   "category": "design",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:23:42.544Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/calendly",
+    "fa": "https://buildiran.now/fa/tools/calendly"
+   }
+  },
+  {
+   "slug": "typeform",
+   "name": "Typeform",
+   "url": "https://www.typeform.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:23:43.930Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/typeform",
+    "fa": "https://buildiran.now/fa/tools/typeform"
+   }
+  },
+  {
+   "slug": "zapier",
+   "name": "Zapier",
+   "url": "https://zapier.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:23:58.644Z",
+   "iran": {
+    "ok": 7,
+    "refused": 0,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/zapier",
+    "fa": "https://buildiran.now/fa/tools/zapier"
+   }
+  },
+  {
+   "slug": "grammarly",
+   "name": "Grammarly",
+   "url": "https://www.grammarly.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:23:48.506Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/grammarly",
+    "fa": "https://buildiran.now/fa/tools/grammarly"
+   }
+  },
+  {
+   "slug": "wordpress-com",
+   "name": "WordPress.com",
+   "url": "https://wordpress.com/",
+   "category": "design",
+   "status": "unreachable",
+   "checkedAt": "2026-12-03T06:23:48.817Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 0,
+    "failed": 8,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/wordpress-com",
+    "fa": "https://buildiran.now/fa/tools/wordpress-com"
+   }
+  },
+  {
+   "slug": "wordpress-org",
+   "name": "WordPress.org",
+   "url": "https://wordpress.org/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:23:49.032Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/wordpress-org",
+    "fa": "https://buildiran.now/fa/tools/wordpress-org"
+   }
+  },
+  {
+   "slug": "medium",
+   "name": "Medium",
+   "url": "https://medium.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:23:49.941Z",
+   "iran": {
+    "ok": 7,
+    "refused": 1,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/medium",
+    "fa": "https://buildiran.now/fa/tools/medium"
+   }
+  },
+  {
+   "slug": "substack",
+   "name": "Substack",
+   "url": "https://substack.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:23:50.641Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/substack",
+    "fa": "https://buildiran.now/fa/tools/substack"
+   }
+  },
+  {
+   "slug": "shopify",
+   "name": "Shopify",
+   "url": "https://www.shopify.com/",
+   "category": "design",
+   "status": "unreachable",
+   "checkedAt": "2026-12-03T06:23:55.325Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 0,
+    "failed": 8,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/shopify",
+    "fa": "https://buildiran.now/fa/tools/shopify"
+   }
+  },
+  {
+   "slug": "wix",
+   "name": "Wix",
+   "url": "https://www.wix.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:23:56.436Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/wix",
+    "fa": "https://buildiran.now/fa/tools/wix"
+   }
+  },
+  {
+   "slug": "squarespace",
+   "name": "Squarespace",
+   "url": "https://www.squarespace.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:23:54.826Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/squarespace",
+    "fa": "https://buildiran.now/fa/tools/squarespace"
+   }
+  },
+  {
+   "slug": "mailchimp",
+   "name": "Mailchimp",
+   "url": "https://mailchimp.com/",
+   "category": "design",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:23:54.951Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/mailchimp",
+    "fa": "https://buildiran.now/fa/tools/mailchimp"
+   }
+  },
+  {
+   "slug": "hubspot",
+   "name": "HubSpot",
+   "url": "https://www.hubspot.com/",
+   "category": "design",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:23:56.628Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/hubspot",
+    "fa": "https://buildiran.now/fa/tools/hubspot"
+   }
+  },
+  {
+   "slug": "unsplash",
+   "name": "Unsplash",
+   "url": "https://unsplash.com/",
+   "category": "design",
+   "status": "unreachable",
+   "checkedAt": "2026-12-03T06:23:56.935Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 0,
+    "failed": 8,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/unsplash",
+    "fa": "https://buildiran.now/fa/tools/unsplash"
+   }
+  },
+  {
+   "slug": "coursera",
+   "name": "Coursera",
+   "url": "https://www.coursera.org/",
+   "category": "learn",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:01.623Z",
+   "iran": {
+    "ok": 7,
+    "refused": 1,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/coursera",
+    "fa": "https://buildiran.now/fa/tools/coursera"
+   }
+  },
+  {
+   "slug": "edx",
+   "name": "edX",
+   "url": "https://www.edx.org/",
+   "category": "learn",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:02.566Z",
+   "iran": {
+    "ok": 7,
+    "refused": 1,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/edx",
+    "fa": "https://buildiran.now/fa/tools/edx"
+   }
+  },
+  {
+   "slug": "udemy",
+   "name": "Udemy",
+   "url": "https://www.udemy.com/",
+   "category": "learn",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:24:02.344Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/udemy",
+    "fa": "https://buildiran.now/fa/tools/udemy"
+   }
+  },
+  {
+   "slug": "udacity",
+   "name": "Udacity",
+   "url": "https://www.udacity.com/",
+   "category": "learn",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:24:02.702Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/udacity",
+    "fa": "https://buildiran.now/fa/tools/udacity"
+   }
+  },
+  {
+   "slug": "khan-academy",
+   "name": "Khan Academy",
+   "url": "https://www.khanacademy.org/",
+   "category": "learn",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:19.325Z",
+   "iran": {
+    "ok": 7,
+    "refused": 0,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/khan-academy",
+    "fa": "https://buildiran.now/fa/tools/khan-academy"
+   }
+  },
+  {
+   "slug": "freecodecamp",
+   "name": "freeCodeCamp",
+   "url": "https://www.freecodecamp.org/",
+   "category": "learn",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:03.230Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/freecodecamp",
+    "fa": "https://buildiran.now/fa/tools/freecodecamp"
+   }
+  },
+  {
+   "slug": "codecademy",
+   "name": "Codecademy",
+   "url": "https://www.codecademy.com/",
+   "category": "learn",
+   "status": "inconclusive",
+   "checkedAt": "2026-12-03T06:24:04.847Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/codecademy",
+    "fa": "https://buildiran.now/fa/tools/codecademy"
+   }
+  },
+  {
+   "slug": "pluralsight",
+   "name": "Pluralsight",
+   "url": "https://www.pluralsight.com/",
+   "category": "learn",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:24:08.560Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/pluralsight",
+    "fa": "https://buildiran.now/fa/tools/pluralsight"
+   }
+  },
+  {
+   "slug": "linkedin-learning",
+   "name": "LinkedIn Learning",
+   "url": "https://www.linkedin.com/learning/",
+   "category": "learn",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:08.343Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/linkedin-learning",
+    "fa": "https://buildiran.now/fa/tools/linkedin-learning"
+   }
+  },
+  {
+   "slug": "mit-opencourseware",
+   "name": "MIT OpenCourseWare",
+   "url": "https://ocw.mit.edu/",
+   "category": "learn",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:25.636Z",
+   "iran": {
+    "ok": 7,
+    "refused": 0,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/mit-opencourseware",
+    "fa": "https://buildiran.now/fa/tools/mit-opencourseware"
+   }
+  },
+  {
+   "slug": "deeplearning-ai",
+   "name": "DeepLearning.AI",
+   "url": "https://www.deeplearning.ai/",
+   "category": "learn",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:08.847Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/deeplearning-ai",
+    "fa": "https://buildiran.now/fa/tools/deeplearning-ai"
+   }
+  },
+  {
+   "slug": "leetcode",
+   "name": "LeetCode",
+   "url": "https://leetcode.com/",
+   "category": "learn",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:10.142Z",
+   "iran": {
+    "ok": 7,
+    "refused": 1,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/leetcode",
+    "fa": "https://buildiran.now/fa/tools/leetcode"
+   }
+  },
+  {
+   "slug": "hackerrank",
+   "name": "HackerRank",
+   "url": "https://www.hackerrank.com/",
+   "category": "learn",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:24:11.059Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/hackerrank",
+    "fa": "https://buildiran.now/fa/tools/hackerrank"
+   }
+  },
+  {
+   "slug": "codeforces",
+   "name": "Codeforces",
+   "url": "https://codeforces.com/",
+   "category": "learn",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:14.335Z",
+   "iran": {
+    "ok": 7,
+    "refused": 1,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/codeforces",
+    "fa": "https://buildiran.now/fa/tools/codeforces"
+   }
+  },
+  {
+   "slug": "duolingo",
+   "name": "Duolingo",
+   "url": "https://www.duolingo.com/",
+   "category": "learn",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:14.478Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/duolingo",
+    "fa": "https://buildiran.now/fa/tools/duolingo"
+   }
+  },
+  {
+   "slug": "arxiv",
+   "name": "arXiv",
+   "url": "https://arxiv.org/",
+   "category": "learn",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:31.498Z",
+   "iran": {
+    "ok": 7,
+    "refused": 0,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/arxiv",
+    "fa": "https://buildiran.now/fa/tools/arxiv"
+   }
+  },
+  {
+   "slug": "google-scholar",
+   "name": "Google Scholar",
+   "url": "https://scholar.google.com/",
+   "category": "learn",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:17.160Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/google-scholar",
+    "fa": "https://buildiran.now/fa/tools/google-scholar"
+   }
+  },
+  {
+   "slug": "researchgate",
+   "name": "ResearchGate",
+   "url": "https://www.researchgate.net/",
+   "category": "learn",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:17.012Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/researchgate",
+    "fa": "https://buildiran.now/fa/tools/researchgate"
+   }
+  },
+  {
+   "slug": "ieee-xplore",
+   "name": "IEEE Xplore",
+   "url": "https://ieeexplore.ieee.org/",
+   "category": "learn",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:36.425Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 7,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/ieee-xplore",
+    "fa": "https://buildiran.now/fa/tools/ieee-xplore"
+   }
+  },
+  {
+   "slug": "overleaf",
+   "name": "Overleaf",
+   "url": "https://www.overleaf.com/",
+   "category": "learn",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:24:21.335Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/overleaf",
+    "fa": "https://buildiran.now/fa/tools/overleaf"
+   }
+  },
+  {
+   "slug": "wikipedia",
+   "name": "Wikipedia",
+   "url": "https://en.wikipedia.org/",
+   "category": "learn",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:23.104Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/wikipedia",
+    "fa": "https://buildiran.now/fa/tools/wikipedia"
+   }
+  },
+  {
+   "slug": "ets",
+   "name": "ETS",
+   "url": "https://www.ets.org/",
+   "category": "learn",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:24.303Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/ets",
+    "fa": "https://buildiran.now/fa/tools/ets"
+   }
+  },
+  {
+   "slug": "ielts",
+   "name": "IELTS",
+   "url": "https://ielts.org/",
+   "category": "learn",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:25.490Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/ielts",
+    "fa": "https://buildiran.now/fa/tools/ielts"
+   }
+  },
+  {
+   "slug": "google-cloud-skills-boost",
+   "name": "Google Cloud Skills Boost",
+   "url": "https://www.cloudskillsboost.google/",
+   "category": "learn",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:24:27.447Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/google-cloud-skills-boost",
+    "fa": "https://buildiran.now/fa/tools/google-cloud-skills-boost"
+   }
+  },
+  {
+   "slug": "microsoft-learn",
+   "name": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/",
+   "category": "learn",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:29.964Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/microsoft-learn",
+    "fa": "https://buildiran.now/fa/tools/microsoft-learn"
+   }
+  },
+  {
+   "slug": "cisco-networking-academy",
+   "name": "Cisco Networking Academy",
+   "url": "https://www.netacad.com/",
+   "category": "learn",
+   "status": "mixed",
+   "checkedAt": "2026-12-03T06:24:47.228Z",
+   "iran": {
+    "ok": 4,
+    "refused": 3,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/cisco-networking-academy",
+    "fa": "https://buildiran.now/fa/tools/cisco-networking-academy"
+   }
+  },
+  {
+   "slug": "linkedin",
+   "name": "LinkedIn",
+   "url": "https://www.linkedin.com/",
+   "category": "work",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:31.781Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/linkedin",
+    "fa": "https://buildiran.now/fa/tools/linkedin"
+   }
+  },
+  {
+   "slug": "upwork",
+   "name": "Upwork",
+   "url": "https://www.upwork.com/",
+   "category": "work",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:24:31.646Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/upwork",
+    "fa": "https://buildiran.now/fa/tools/upwork"
+   }
+  },
+  {
+   "slug": "fiverr",
+   "name": "Fiverr",
+   "url": "https://www.fiverr.com/",
+   "category": "work",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:33.437Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/fiverr",
+    "fa": "https://buildiran.now/fa/tools/fiverr"
+   }
+  },
+  {
+   "slug": "freelancer",
+   "name": "Freelancer",
+   "url": "https://www.freelancer.com/",
+   "category": "work",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:50.286Z",
+   "iran": {
+    "ok": 7,
+    "refused": 0,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/freelancer",
+    "fa": "https://buildiran.now/fa/tools/freelancer"
+   }
+  },
+  {
+   "slug": "toptal",
+   "name": "Toptal",
+   "url": "https://www.toptal.com/",
+   "category": "work",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:37.465Z",
+   "iran": {
+    "ok": 7,
+    "refused": 1,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/toptal",
+    "fa": "https://buildiran.now/fa/tools/toptal"
+   }
+  },
+  {
+   "slug": "indeed",
+   "name": "Indeed",
+   "url": "https://www.indeed.com/",
+   "category": "work",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:37.614Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/indeed",
+    "fa": "https://buildiran.now/fa/tools/indeed"
+   }
+  },
+  {
+   "slug": "glassdoor",
+   "name": "Glassdoor",
+   "url": "https://www.glassdoor.com/",
+   "category": "work",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:37.919Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/glassdoor",
+    "fa": "https://buildiran.now/fa/tools/glassdoor"
+   }
+  },
+  {
+   "slug": "wellfound",
+   "name": "Wellfound",
+   "url": "https://wellfound.com/",
+   "category": "work",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:39.661Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/wellfound",
+    "fa": "https://buildiran.now/fa/tools/wellfound"
+   }
+  },
+  {
+   "slug": "we-work-remotely",
+   "name": "We Work Remotely",
+   "url": "https://weworkremotely.com/",
+   "category": "work",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:42.511Z",
+   "iran": {
+    "ok": 7,
+    "refused": 1,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/we-work-remotely",
+    "fa": "https://buildiran.now/fa/tools/we-work-remotely"
+   }
+  },
+  {
+   "slug": "remote-ok",
+   "name": "Remote OK",
+   "url": "https://remoteok.com/",
+   "category": "work",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:44.609Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/remote-ok",
+    "fa": "https://buildiran.now/fa/tools/remote-ok"
+   }
+  },
+  {
+   "slug": "deel",
+   "name": "Deel",
+   "url": "https://www.deel.com/",
+   "category": "work",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:24:43.695Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/deel",
+    "fa": "https://buildiran.now/fa/tools/deel"
+   }
+  },
+  {
+   "slug": "remote-com",
+   "name": "Remote.com",
+   "url": "https://remote.com/",
+   "category": "work",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:44.740Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/remote-com",
+    "fa": "https://buildiran.now/fa/tools/remote-com"
+   }
+  },
+  {
+   "slug": "contra",
+   "name": "Contra",
+   "url": "https://contra.com/",
+   "category": "work",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:45.666Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/contra",
+    "fa": "https://buildiran.now/fa/tools/contra"
+   }
+  },
+  {
+   "slug": "behance",
+   "name": "Behance",
+   "url": "https://www.behance.net/",
+   "category": "work",
+   "status": "inconclusive",
+   "checkedAt": "2026-12-03T06:24:48.713Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 0,
+    "failed": 8,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/behance",
+    "fa": "https://buildiran.now/fa/tools/behance"
+   }
+  },
+  {
+   "slug": "dribbble",
+   "name": "Dribbble",
+   "url": "https://dribbble.com/",
+   "category": "work",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:49.627Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/dribbble",
+    "fa": "https://buildiran.now/fa/tools/dribbble"
+   }
+  },
+  {
+   "slug": "99designs",
+   "name": "99designs",
+   "url": "https://99designs.com/",
+   "category": "work",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:51.033Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/99designs",
+    "fa": "https://buildiran.now/fa/tools/99designs"
+   }
+  },
+  {
+   "slug": "envato",
+   "name": "Envato",
+   "url": "https://www.envato.com/",
+   "category": "work",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:50.896Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/envato",
+    "fa": "https://buildiran.now/fa/tools/envato"
+   }
+  },
+  {
+   "slug": "gumroad",
+   "name": "Gumroad",
+   "url": "https://gumroad.com/",
+   "category": "work",
+   "status": "unreachable",
+   "checkedAt": "2026-12-03T06:24:51.583Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 0,
+    "failed": 8,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/gumroad",
+    "fa": "https://buildiran.now/fa/tools/gumroad"
+   }
+  },
+  {
+   "slug": "product-hunt",
+   "name": "Product Hunt",
+   "url": "https://www.producthunt.com/",
+   "category": "work",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:53.530Z",
+   "iran": {
+    "ok": 7,
+    "refused": 1,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/product-hunt",
+    "fa": "https://buildiran.now/fa/tools/product-hunt"
+   }
+  },
+  {
+   "slug": "y-combinator",
+   "name": "Y Combinator",
+   "url": "https://www.ycombinator.com/",
+   "category": "work",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:24:55.104Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/y-combinator",
+    "fa": "https://buildiran.now/fa/tools/y-combinator"
+   }
+  },
+  {
+   "slug": "crunchbase",
+   "name": "Crunchbase",
+   "url": "https://www.crunchbase.com/",
+   "category": "work",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:55.744Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/crunchbase",
+    "fa": "https://buildiran.now/fa/tools/crunchbase"
+   }
+  },
+  {
+   "slug": "turing",
+   "name": "Turing",
+   "url": "https://www.turing.com/",
+   "category": "work",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:24:57.190Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/turing",
+    "fa": "https://buildiran.now/fa/tools/turing"
+   }
+  },
+  {
+   "slug": "stripe",
+   "name": "Stripe",
+   "url": "https://stripe.com/",
+   "category": "money",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:24:56.912Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/stripe",
+    "fa": "https://buildiran.now/fa/tools/stripe"
+   }
+  },
+  {
+   "slug": "paypal",
+   "name": "PayPal",
+   "url": "https://www.paypal.com/",
+   "category": "money",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:25:10.480Z",
+   "iran": {
+    "ok": 0,
+    "refused": 7,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/paypal",
+    "fa": "https://buildiran.now/fa/tools/paypal"
+   }
+  },
+  {
+   "slug": "wise",
+   "name": "Wise",
+   "url": "https://wise.com/",
+   "category": "money",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:24:57.499Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/wise",
+    "fa": "https://buildiran.now/fa/tools/wise"
+   }
+  },
+  {
+   "slug": "payoneer",
+   "name": "Payoneer",
+   "url": "https://www.payoneer.com/",
+   "category": "money",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:24:59.847Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/payoneer",
+    "fa": "https://buildiran.now/fa/tools/payoneer"
+   }
+  },
+  {
+   "slug": "revolut",
+   "name": "Revolut",
+   "url": "https://www.revolut.com/",
+   "category": "money",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:25:01.443Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/revolut",
+    "fa": "https://buildiran.now/fa/tools/revolut"
+   }
+  },
+  {
+   "slug": "paddle",
+   "name": "Paddle",
+   "url": "https://www.paddle.com/",
+   "category": "money",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:25:01.929Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/paddle",
+    "fa": "https://buildiran.now/fa/tools/paddle"
+   }
+  },
+  {
+   "slug": "lemon-squeezy",
+   "name": "Lemon Squeezy",
+   "url": "https://www.lemonsqueezy.com/",
+   "category": "money",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:25:02.954Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/lemon-squeezy",
+    "fa": "https://buildiran.now/fa/tools/lemon-squeezy"
+   }
+  },
+  {
+   "slug": "binance",
+   "name": "Binance",
+   "url": "https://www.binance.com/",
+   "category": "money",
+   "status": "unreachable",
+   "checkedAt": "2026-12-03T06:25:03.552Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 0,
+    "failed": 8,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/binance",
+    "fa": "https://buildiran.now/fa/tools/binance"
+   }
+  },
+  {
+   "slug": "coinbase",
+   "name": "Coinbase",
+   "url": "https://www.coinbase.com/",
+   "category": "money",
+   "status": "unreachable",
+   "checkedAt": "2026-12-03T06:25:19.367Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 0,
+    "failed": 8,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/coinbase",
+    "fa": "https://buildiran.now/fa/tools/coinbase"
+   }
+  },
+  {
+   "slug": "kraken",
+   "name": "Kraken",
+   "url": "https://www.kraken.com/",
+   "category": "money",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:25:05.782Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/kraken",
+    "fa": "https://buildiran.now/fa/tools/kraken"
+   }
+  },
+  {
+   "slug": "okx",
+   "name": "OKX",
+   "url": "https://www.okx.com/",
+   "category": "money",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:25:07.446Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/okx",
+    "fa": "https://buildiran.now/fa/tools/okx"
+   }
+  },
+  {
+   "slug": "bybit",
+   "name": "Bybit",
+   "url": "https://www.bybit.com/",
+   "category": "money",
+   "status": "unreachable",
+   "checkedAt": "2026-12-03T06:25:30.216Z",
+   "iran": {
+    "ok": 2,
+    "refused": 0,
+    "other": 0,
+    "failed": 6,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/bybit",
+    "fa": "https://buildiran.now/fa/tools/bybit"
+   }
+  },
+  {
+   "slug": "kucoin",
+   "name": "KuCoin",
+   "url": "https://www.kucoin.com/",
+   "category": "money",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:25:08.900Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/kucoin",
+    "fa": "https://buildiran.now/fa/tools/kucoin"
+   }
+  },
+  {
+   "slug": "tether",
+   "name": "Tether",
+   "url": "https://tether.to/",
+   "category": "money",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:25:09.524Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/tether",
+    "fa": "https://buildiran.now/fa/tools/tether"
+   }
+  },
+  {
+   "slug": "ethereum-org",
+   "name": "Ethereum.org",
+   "url": "https://ethereum.org/",
+   "category": "money",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:25:12.002Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/ethereum-org",
+    "fa": "https://buildiran.now/fa/tools/ethereum-org"
+   }
+  },
+  {
+   "slug": "metamask",
+   "name": "MetaMask",
+   "url": "https://metamask.io/",
+   "category": "money",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:25:13.438Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/metamask",
+    "fa": "https://buildiran.now/fa/tools/metamask"
+   }
+  },
+  {
+   "slug": "telegram",
+   "name": "Telegram",
+   "url": "https://telegram.org/",
+   "category": "social",
+   "status": "unreachable",
+   "checkedAt": "2026-12-03T06:25:15.014Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 0,
+    "failed": 8,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/telegram",
+    "fa": "https://buildiran.now/fa/tools/telegram"
+   }
+  },
+  {
+   "slug": "telegram-web",
+   "name": "Telegram Web",
+   "url": "https://web.telegram.org/",
+   "category": "social",
+   "status": "unreachable",
+   "checkedAt": "2026-12-03T06:25:16.645Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 0,
+    "failed": 8,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/telegram-web",
+    "fa": "https://buildiran.now/fa/tools/telegram-web"
+   }
+  },
+  {
+   "slug": "whatsapp",
+   "name": "WhatsApp",
+   "url": "https://www.whatsapp.com/",
+   "category": "social",
+   "status": "unreachable",
+   "checkedAt": "2026-12-03T06:25:31.279Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 0,
+    "failed": 8,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/whatsapp",
+    "fa": "https://buildiran.now/fa/tools/whatsapp"
+   }
+  },
+  {
+   "slug": "whatsapp-web",
+   "name": "WhatsApp Web",
+   "url": "https://web.whatsapp.com/",
+   "category": "social",
+   "status": "unreachable",
+   "checkedAt": "2026-12-03T06:27:30.454Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 0,
+    "failed": 8,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/whatsapp-web",
+    "fa": "https://buildiran.now/fa/tools/whatsapp-web"
+   }
+  },
+  {
+   "slug": "signal",
+   "name": "Signal",
+   "url": "https://signal.org/",
+   "category": "social",
+   "status": "unreachable",
+   "checkedAt": "2026-12-03T06:25:19.870Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 0,
+    "failed": 8,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/signal",
+    "fa": "https://buildiran.now/fa/tools/signal"
+   }
+  },
+  {
+   "slug": "discord",
+   "name": "Discord",
+   "url": "https://discord.com/",
+   "category": "social",
+   "status": "unreachable",
+   "checkedAt": "2026-12-03T06:25:21.659Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 0,
+    "failed": 8,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/discord",
+    "fa": "https://buildiran.now/fa/tools/discord"
+   }
+  },
+  {
+   "slug": "x",
+   "name": "X",
+   "url": "https://x.com/",
+   "category": "social",
+   "status": "unreachable",
+   "checkedAt": "2026-12-03T06:25:22.706Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 0,
+    "failed": 8,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/x",
+    "fa": "https://buildiran.now/fa/tools/x"
+   }
+  },
+  {
+   "slug": "instagram",
+   "name": "Instagram",
+   "url": "https://www.instagram.com/",
+   "category": "social",
+   "status": "unreachable",
+   "checkedAt": "2026-12-03T06:27:31.592Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 0,
+    "failed": 8,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/instagram",
+    "fa": "https://buildiran.now/fa/tools/instagram"
+   }
+  },
+  {
+   "slug": "facebook",
+   "name": "Facebook",
+   "url": "https://www.facebook.com/",
+   "category": "social",
+   "status": "unreachable",
+   "checkedAt": "2026-12-03T06:25:26.026Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 0,
+    "failed": 8,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/facebook",
+    "fa": "https://buildiran.now/fa/tools/facebook"
+   }
+  },
+  {
+   "slug": "youtube",
+   "name": "YouTube",
+   "url": "https://www.youtube.com/",
+   "category": "social",
+   "status": "unreachable",
+   "checkedAt": "2026-12-03T06:25:28.131Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 0,
+    "failed": 8,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/youtube",
+    "fa": "https://buildiran.now/fa/tools/youtube"
+   }
+  },
+  {
+   "slug": "reddit",
+   "name": "Reddit",
+   "url": "https://www.reddit.com/",
+   "category": "social",
+   "status": "inconclusive",
+   "checkedAt": "2026-12-03T06:25:28.826Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 0,
+    "failed": 8,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/reddit",
+    "fa": "https://buildiran.now/fa/tools/reddit"
+   }
+  },
+  {
+   "slug": "tiktok",
+   "name": "TikTok",
+   "url": "https://www.tiktok.com/",
+   "category": "social",
+   "status": "unreachable",
+   "checkedAt": "2026-12-03T06:27:17.899Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 0,
+    "failed": 8,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/tiktok",
+    "fa": "https://buildiran.now/fa/tools/tiktok"
+   }
+  },
+  {
+   "slug": "twitch",
+   "name": "Twitch",
+   "url": "https://www.twitch.tv/",
+   "category": "social",
+   "status": "unreachable",
+   "checkedAt": "2026-12-03T06:25:44.877Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 0,
+    "failed": 8,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/twitch",
+    "fa": "https://buildiran.now/fa/tools/twitch"
+   }
+  },
+  {
+   "slug": "google-search",
+   "name": "Google Search",
+   "url": "https://www.google.com/",
+   "category": "social",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:25:44.878Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/google-search",
+    "fa": "https://buildiran.now/fa/tools/google-search"
+   }
+  },
+  {
+   "slug": "bing",
+   "name": "Bing",
+   "url": "https://www.bing.com/",
+   "category": "social",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:27:17.435Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/bing",
+    "fa": "https://buildiran.now/fa/tools/bing"
+   }
+  },
+  {
+   "slug": "duckduckgo",
+   "name": "DuckDuckGo",
+   "url": "https://duckduckgo.com/",
+   "category": "social",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:27:18.905Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/duckduckgo",
+    "fa": "https://buildiran.now/fa/tools/duckduckgo"
+   }
+  },
+  {
+   "slug": "proton-mail",
+   "name": "Proton Mail",
+   "url": "https://proton.me/",
+   "category": "social",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:27:17.622Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/proton-mail",
+    "fa": "https://buildiran.now/fa/tools/proton-mail"
+   }
+  },
+  {
+   "slug": "spotify",
+   "name": "Spotify",
+   "url": "https://open.spotify.com/",
+   "category": "social",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:25:56.892Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/spotify",
+    "fa": "https://buildiran.now/fa/tools/spotify"
+   }
+  },
+  {
+   "slug": "threads",
+   "name": "Threads",
+   "url": "https://www.threads.com/",
+   "category": "social",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:27:38.831Z",
+   "iran": {
+    "ok": 7,
+    "refused": 0,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/threads",
+    "fa": "https://buildiran.now/fa/tools/threads"
+   }
+  },
+  {
+   "slug": "bluesky",
+   "name": "Bluesky",
+   "url": "https://bsky.app/",
+   "category": "social",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:27:25.616Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/bluesky",
+    "fa": "https://buildiran.now/fa/tools/bluesky"
+   }
+  },
+  {
+   "slug": "mastodon",
+   "name": "Mastodon",
+   "url": "https://mastodon.social/",
+   "category": "social",
+   "status": "unreachable",
+   "checkedAt": "2026-12-03T06:27:24.527Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 0,
+    "failed": 8,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/mastodon",
+    "fa": "https://buildiran.now/fa/tools/mastodon"
+   }
+  },
+  {
+   "slug": "pinterest",
+   "name": "Pinterest",
+   "url": "https://www.pinterest.com/",
+   "category": "social",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:27:38.961Z",
+   "iran": {
+    "ok": 7,
+    "refused": 0,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/pinterest",
+    "fa": "https://buildiran.now/fa/tools/pinterest"
+   }
+  },
+  {
+   "slug": "quora",
+   "name": "Quora",
+   "url": "https://www.quora.com/",
+   "category": "social",
+   "status": "unreachable",
+   "checkedAt": "2026-12-03T06:27:30.997Z",
+   "iran": {
+    "ok": 0,
+    "refused": 0,
+    "other": 0,
+    "failed": 8,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/quora",
+    "fa": "https://buildiran.now/fa/tools/quora"
+   }
+  },
+  {
+   "slug": "namecheap",
+   "name": "Namecheap",
+   "url": "https://www.namecheap.com/",
+   "category": "web",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:27:32.046Z",
+   "iran": {
+    "ok": 0,
+    "refused": 8,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/namecheap",
+    "fa": "https://buildiran.now/fa/tools/namecheap"
+   }
+  },
+  {
+   "slug": "godaddy",
+   "name": "GoDaddy",
+   "url": "https://www.godaddy.com/",
+   "category": "web",
+   "status": "blocked",
+   "checkedAt": "2026-12-03T06:27:40.254Z",
+   "iran": {
+    "ok": 2,
+    "refused": 6,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/godaddy",
+    "fa": "https://buildiran.now/fa/tools/godaddy"
+   }
+  },
+  {
+   "slug": "let-s-encrypt",
+   "name": "Let's Encrypt",
+   "url": "https://letsencrypt.org/",
+   "category": "web",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:27:52.082Z",
+   "iran": {
+    "ok": 7,
+    "refused": 0,
+    "other": 0,
+    "failed": 1,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/let-s-encrypt",
+    "fa": "https://buildiran.now/fa/tools/let-s-encrypt"
+   }
+  },
+  {
+   "slug": "google-fonts",
+   "name": "Google Fonts",
+   "url": "https://fonts.googleapis.com/css2?family=Inter",
+   "category": "web",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:27:37.879Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/google-fonts",
+    "fa": "https://buildiran.now/fa/tools/google-fonts"
+   }
+  },
+  {
+   "slug": "jsdelivr",
+   "name": "jsDelivr",
+   "url": "https://cdn.jsdelivr.net/npm/react/package.json",
+   "category": "web",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:27:38.214Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/jsdelivr",
+    "fa": "https://buildiran.now/fa/tools/jsdelivr"
+   }
+  },
+  {
+   "slug": "cdnjs",
+   "name": "cdnjs",
+   "url": "https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js",
+   "category": "web",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:27:43.905Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/cdnjs",
+    "fa": "https://buildiran.now/fa/tools/cdnjs"
+   }
+  },
+  {
+   "slug": "unpkg",
+   "name": "unpkg",
+   "url": "https://unpkg.com/react/package.json",
+   "category": "web",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:27:44.455Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/unpkg",
+    "fa": "https://buildiran.now/fa/tools/unpkg"
+   }
+  },
+  {
+   "slug": "google-recaptcha",
+   "name": "Google reCAPTCHA",
+   "url": "https://www.google.com/recaptcha/api.js",
+   "category": "web",
+   "status": "open",
+   "checkedAt": "2026-12-03T06:27:45.220Z",
+   "iran": {
+    "ok": 8,
+    "refused": 0,
+    "other": 0,
+    "failed": 0,
+    "total": 8
+   },
+   "pages": {
+    "en": "https://buildiran.now/tools/google-recaptcha",
+    "fa": "https://buildiran.now/fa/tools/google-recaptcha"
+   }
+  }
+ ]
+}
