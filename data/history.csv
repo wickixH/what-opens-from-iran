@@ -1,1 +1,6 @@
 date,slug,name,from,to
+2026-12-04,scaleway,Scaleway,open,inconclusive
+2026-12-04,ubuntu,Ubuntu,open,inconclusive
+2026-12-04,adobe-creative-cloud,Adobe Creative Cloud,open,blocked
+2026-12-04,miro,Miro,blocked,mixed
+2026-12-04,cisco-networking-academy,Cisco Networking Academy,mixed,open
