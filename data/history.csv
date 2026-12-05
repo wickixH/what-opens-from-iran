@@ -4,3 +4,11 @@ date,slug,name,from,to
 2026-12-04,adobe-creative-cloud,Adobe Creative Cloud,open,blocked
 2026-12-04,miro,Miro,blocked,mixed
 2026-12-04,cisco-networking-academy,Cisco Networking Academy,mixed,open
+2026-12-04,weights-and-biases,Weights and Biases,open,blocked
+2026-12-04,mongodb,MongoDB,open,mixed
+2026-12-04,scaleway,Scaleway,inconclusive,open
+2026-12-04,ubuntu,Ubuntu,inconclusive,open
+2026-12-04,nvidia-developer,Nvidia Developer,mixed,blocked
+2026-12-04,miro,Miro,mixed,blocked
+2026-12-04,ieee-xplore,IEEE Xplore,open,inconclusive
+2026-12-04,cisco-networking-academy,Cisco Networking Academy,open,blocked
