@@ -12,3 +12,14 @@ date,slug,name,from,to
 2026-12-04,miro,Miro,mixed,blocked
 2026-12-04,ieee-xplore,IEEE Xplore,open,inconclusive
 2026-12-04,cisco-networking-academy,Cisco Networking Academy,open,blocked
+2026-12-05,grok,Grok,blocked,open
+2026-12-05,cloudflare-dashboard,Cloudflare Dashboard,open,blocked
+2026-12-05,linode,Linode,open,mixed
+2026-12-05,mongodb,MongoDB,mixed,open
+2026-12-05,scaleway,Scaleway,open,inconclusive
+2026-12-05,nvidia-developer,Nvidia Developer,blocked,mixed
+2026-12-05,adobe,Adobe,blocked,open
+2026-12-05,adobe-creative-cloud,Adobe Creative Cloud,blocked,open
+2026-12-05,coursera,Coursera,open,mixed
+2026-12-05,ieee-xplore,IEEE Xplore,inconclusive,open
+2026-12-05,cisco-networking-academy,Cisco Networking Academy,blocked,mixed
