@@ -23,3 +23,9 @@ date,slug,name,from,to
 2026-12-05,coursera,Coursera,open,mixed
 2026-12-05,ieee-xplore,IEEE Xplore,inconclusive,open
 2026-12-05,cisco-networking-academy,Cisco Networking Academy,blocked,mixed
+2026-12-06,cloudflare-dashboard,Cloudflare Dashboard,blocked,open
+2026-12-06,linode,Linode,mixed,open
+2026-12-06,scaleway,Scaleway,inconclusive,open
+2026-12-06,unity,Unity,blocked,mixed
+2026-12-06,adobe-creative-cloud,Adobe Creative Cloud,open,mixed
+2026-12-06,cisco-networking-academy,Cisco Networking Academy,mixed,blocked

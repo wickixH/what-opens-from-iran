@@ -2,7 +2,7 @@
  "name": "BuildIran: what opens from Iran today",
  "description": "Nightly reach test. Each service is requested from test servers in Iranian cities and from control servers in Europe and the US. It measures reach only: it does not show whether a person in Iran can create an account or pay.",
  "site": "https://buildiran.now",
- "generatedAt": "2026-12-05T23:24:03.447Z",
+ "generatedAt": "2026-12-06T23:49:54.017Z",
  "statuses": {
   "open": "Answered normally from Iran.",
   "blocked": "The provider refused requests from Iran while answering the control servers.",
@@ -17,7 +17,7 @@
    "url": "https://chatgpt.com/",
    "category": "ai",
    "status": "open",
-   "checkedAt": "2026-12-05T23:15:54.147Z",
+   "checkedAt": "2026-12-06T23:18:19.640Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -36,7 +36,7 @@
    "url": "https://platform.openai.com/",
    "category": "ai",
    "status": "open",
-   "checkedAt": "2026-12-05T23:15:54.422Z",
+   "checkedAt": "2026-12-06T23:18:39.941Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -55,7 +55,7 @@
    "url": "https://claude.ai/",
    "category": "ai",
    "status": "open",
-   "checkedAt": "2026-12-05T23:15:54.259Z",
+   "checkedAt": "2026-12-06T23:18:27.747Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -131,7 +131,7 @@
    "url": "https://notebooklm.google.com/",
    "category": "ai",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:16:00.349Z",
+   "checkedAt": "2026-12-06T23:18:38.016Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -150,7 +150,7 @@
    "url": "https://copilot.microsoft.com/",
    "category": "ai",
    "status": "open",
-   "checkedAt": "2026-12-05T23:16:00.464Z",
+   "checkedAt": "2026-12-06T23:18:52.271Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -188,7 +188,7 @@
    "url": "https://mistral.ai/",
    "category": "ai",
    "status": "open",
-   "checkedAt": "2026-12-05T23:16:00.807Z",
+   "checkedAt": "2026-12-06T23:19:04.331Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -207,7 +207,7 @@
    "url": "https://chat.mistral.ai/",
    "category": "ai",
    "status": "open",
-   "checkedAt": "2026-12-05T23:16:06.166Z",
+   "checkedAt": "2026-12-06T23:19:20.652Z",
    "iran": {
     "ok": 7,
     "refused": 1,
@@ -245,7 +245,7 @@
    "url": "https://chat.deepseek.com/",
    "category": "ai",
    "status": "open",
-   "checkedAt": "2026-12-05T23:16:06.728Z",
+   "checkedAt": "2026-12-06T23:19:12.473Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -264,10 +264,10 @@
    "url": "https://grok.com/",
    "category": "ai",
    "status": "open",
-   "checkedAt": "2026-12-05T23:16:06.580Z",
+   "checkedAt": "2026-12-06T23:19:21.689Z",
    "iran": {
-    "ok": 7,
-    "refused": 1,
+    "ok": 8,
+    "refused": 0,
     "other": 0,
     "failed": 0,
     "total": 8
@@ -283,7 +283,7 @@
    "url": "https://www.meta.ai/",
    "category": "ai",
    "status": "open",
-   "checkedAt": "2026-12-05T23:16:22.795Z",
+   "checkedAt": "2026-12-06T23:19:46.964Z",
    "iran": {
     "ok": 0,
     "refused": 7,
@@ -302,7 +302,7 @@
    "url": "https://huggingface.co/",
    "category": "ai",
    "status": "open",
-   "checkedAt": "2026-12-05T23:16:12.246Z",
+   "checkedAt": "2026-12-06T23:19:30.489Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -321,12 +321,12 @@
    "url": "https://replicate.com/",
    "category": "ai",
    "status": "open",
-   "checkedAt": "2026-12-05T23:16:12.395Z",
+   "checkedAt": "2026-12-06T23:19:51.191Z",
    "iran": {
-    "ok": 8,
+    "ok": 6,
     "refused": 0,
     "other": 0,
-    "failed": 0,
+    "failed": 2,
     "total": 8
    },
    "pages": {
@@ -340,7 +340,7 @@
    "url": "https://groq.com/",
    "category": "ai",
    "status": "open",
-   "checkedAt": "2026-12-05T23:16:28.483Z",
+   "checkedAt": "2026-12-06T23:19:59.591Z",
    "iran": {
     "ok": 7,
     "refused": 0,
@@ -359,12 +359,12 @@
    "url": "https://www.together.ai/",
    "category": "ai",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:16:25.588Z",
+   "checkedAt": "2026-12-06T23:20:13.610Z",
    "iran": {
     "ok": 0,
-    "refused": 6,
+    "refused": 7,
     "other": 0,
-    "failed": 2,
+    "failed": 1,
     "total": 8
    },
    "pages": {
@@ -378,10 +378,10 @@
    "url": "https://openrouter.ai/",
    "category": "ai",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:16:18.218Z",
+   "checkedAt": "2026-12-06T23:19:42.833Z",
    "iran": {
-    "ok": 0,
-    "refused": 8,
+    "ok": 2,
+    "refused": 6,
     "other": 0,
     "failed": 0,
     "total": 8
@@ -416,7 +416,7 @@
    "url": "https://www.midjourney.com/",
    "category": "ai",
    "status": "open",
-   "checkedAt": "2026-12-05T23:16:24.277Z",
+   "checkedAt": "2026-12-06T23:20:21.367Z",
    "iran": {
     "ok": 7,
     "refused": 1,
@@ -435,7 +435,7 @@
    "url": "https://stability.ai/",
    "category": "ai",
    "status": "open",
-   "checkedAt": "2026-12-05T23:16:24.579Z",
+   "checkedAt": "2026-12-06T23:20:25.834Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -473,7 +473,7 @@
    "url": "https://runwayml.com/",
    "category": "ai",
    "status": "open",
-   "checkedAt": "2026-12-05T23:16:30.226Z",
+   "checkedAt": "2026-12-06T23:20:23.714Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -511,7 +511,7 @@
    "url": "https://windsurf.com/",
    "category": "ai",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:16:31.616Z",
+   "checkedAt": "2026-12-06T23:20:33.376Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -530,7 +530,7 @@
    "url": "https://github.com/features/copilot",
    "category": "ai",
    "status": "open",
-   "checkedAt": "2026-12-05T23:16:34.469Z",
+   "checkedAt": "2026-12-06T23:21:37.629Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -587,7 +587,7 @@
    "url": "https://www.kimi.com/",
    "category": "ai",
    "status": "open",
-   "checkedAt": "2026-12-05T23:16:36.631Z",
+   "checkedAt": "2026-12-06T23:20:50.190Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -625,7 +625,7 @@
    "url": "https://www.langchain.com/",
    "category": "ai",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:16:50.182Z",
+   "checkedAt": "2026-12-06T23:21:30.890Z",
    "iran": {
     "ok": 0,
     "refused": 7,
@@ -644,7 +644,7 @@
    "url": "https://www.kaggle.com/",
    "category": "ai",
    "status": "open",
-   "checkedAt": "2026-12-05T23:16:40.789Z",
+   "checkedAt": "2026-12-06T23:21:34.916Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -663,12 +663,12 @@
    "url": "https://colab.research.google.com/",
    "category": "ai",
    "status": "mixed",
-   "checkedAt": "2026-12-05T23:16:42.172Z",
+   "checkedAt": "2026-12-06T23:22:06.523Z",
    "iran": {
     "ok": 0,
     "refused": 0,
-    "other": 8,
-    "failed": 0,
+    "other": 4,
+    "failed": 4,
     "total": 8
    },
    "pages": {
@@ -682,7 +682,7 @@
    "url": "https://wandb.ai/",
    "category": "ai",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:16:42.589Z",
+   "checkedAt": "2026-12-06T23:22:05.464Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -701,7 +701,7 @@
    "url": "https://aws.amazon.com/",
    "category": "cloud",
    "status": "open",
-   "checkedAt": "2026-12-05T23:16:56.347Z",
+   "checkedAt": "2026-12-06T23:22:08.577Z",
    "iran": {
     "ok": 7,
     "refused": 0,
@@ -720,7 +720,7 @@
    "url": "https://console.aws.amazon.com/",
    "category": "cloud",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:16:59.827Z",
+   "checkedAt": "2026-12-06T23:22:02.678Z",
    "iran": {
     "ok": 0,
     "refused": 7,
@@ -758,7 +758,7 @@
    "url": "https://console.cloud.google.com/",
    "category": "cloud",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:16:48.655Z",
+   "checkedAt": "2026-12-06T23:22:27.973Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -777,7 +777,7 @@
    "url": "https://azure.microsoft.com/",
    "category": "cloud",
    "status": "open",
-   "checkedAt": "2026-12-05T23:16:54.246Z",
+   "checkedAt": "2026-12-06T23:22:38.610Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -796,7 +796,7 @@
    "url": "https://portal.azure.com/",
    "category": "cloud",
    "status": "open",
-   "checkedAt": "2026-12-05T23:16:54.628Z",
+   "checkedAt": "2026-12-06T23:22:39.720Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -815,7 +815,7 @@
    "url": "https://www.cloudflare.com/",
    "category": "cloud",
    "status": "open",
-   "checkedAt": "2026-12-05T23:16:56.120Z",
+   "checkedAt": "2026-12-06T23:23:23.811Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -833,11 +833,11 @@
    "name": "Cloudflare Dashboard",
    "url": "https://dash.cloudflare.com/",
    "category": "cloud",
-   "status": "blocked",
-   "checkedAt": "2026-12-05T23:17:00.195Z",
+   "status": "open",
+   "checkedAt": "2026-12-06T23:22:58.946Z",
    "iran": {
-    "ok": 2,
-    "refused": 6,
+    "ok": 1,
+    "refused": 7,
     "other": 0,
     "failed": 0,
     "total": 8
@@ -853,7 +853,7 @@
    "url": "https://vercel.com/",
    "category": "cloud",
    "status": "open",
-   "checkedAt": "2026-12-05T23:17:16.473Z",
+   "checkedAt": "2026-12-06T23:23:03.228Z",
    "iran": {
     "ok": 7,
     "refused": 0,
@@ -910,7 +910,7 @@
    "url": "https://www.hetzner.com/",
    "category": "cloud",
    "status": "open",
-   "checkedAt": "2026-12-05T23:17:06.052Z",
+   "checkedAt": "2026-12-06T23:23:25.874Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -947,13 +947,13 @@
    "name": "Linode",
    "url": "https://www.linode.com/",
    "category": "cloud",
-   "status": "mixed",
-   "checkedAt": "2026-12-05T23:17:27.205Z",
+   "status": "open",
+   "checkedAt": "2026-12-06T23:24:15.279Z",
    "iran": {
-    "ok": 5,
+    "ok": 6,
     "refused": 0,
     "other": 0,
-    "failed": 3,
+    "failed": 2,
     "total": 8
    },
    "pages": {
@@ -967,7 +967,7 @@
    "url": "https://www.vultr.com/",
    "category": "cloud",
    "status": "open",
-   "checkedAt": "2026-12-05T23:17:08.286Z",
+   "checkedAt": "2026-12-06T23:23:37.511Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -1005,7 +1005,7 @@
    "url": "https://railway.com/",
    "category": "cloud",
    "status": "open",
-   "checkedAt": "2026-12-05T23:17:12.316Z",
+   "checkedAt": "2026-12-06T23:24:56.077Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -1024,7 +1024,7 @@
    "url": "https://fly.io/",
    "category": "cloud",
    "status": "open",
-   "checkedAt": "2026-12-05T23:17:14.227Z",
+   "checkedAt": "2026-12-06T23:24:09.770Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -1062,12 +1062,12 @@
    "url": "https://supabase.com/",
    "category": "cloud",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:17:34.029Z",
+   "checkedAt": "2026-12-06T23:24:38.879Z",
    "iran": {
     "ok": 0,
-    "refused": 7,
+    "refused": 6,
     "other": 0,
-    "failed": 1,
+    "failed": 2,
     "total": 8
    },
    "pages": {
@@ -1081,12 +1081,12 @@
    "url": "https://firebase.google.com/",
    "category": "cloud",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:17:20.164Z",
+   "checkedAt": "2026-12-06T23:24:27.281Z",
    "iran": {
     "ok": 0,
-    "refused": 8,
+    "refused": 7,
     "other": 0,
-    "failed": 0,
+    "failed": 1,
     "total": 8
    },
    "pages": {
@@ -1100,7 +1100,7 @@
    "url": "https://console.firebase.google.com/",
    "category": "cloud",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:17:22.413Z",
+   "checkedAt": "2026-12-06T23:24:48.065Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -1119,7 +1119,7 @@
    "url": "https://www.mongodb.com/",
    "category": "cloud",
    "status": "open",
-   "checkedAt": "2026-12-05T23:17:39.785Z",
+   "checkedAt": "2026-12-06T23:25:06.954Z",
    "iran": {
     "ok": 6,
     "refused": 1,
@@ -1157,7 +1157,7 @@
    "url": "https://planetscale.com/",
    "category": "cloud",
    "status": "open",
-   "checkedAt": "2026-12-05T23:17:28.382Z",
+   "checkedAt": "2026-12-06T23:25:00.331Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -1176,7 +1176,7 @@
    "url": "https://redis.io/",
    "category": "cloud",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:17:32.088Z",
+   "checkedAt": "2026-12-06T23:25:12.110Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -1214,7 +1214,7 @@
    "url": "https://www.ibm.com/cloud",
    "category": "cloud",
    "status": "open",
-   "checkedAt": "2026-12-05T23:17:34.426Z",
+   "checkedAt": "2026-12-06T23:25:15.809Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -1233,7 +1233,7 @@
    "url": "https://www.alibabacloud.com/",
    "category": "cloud",
    "status": "open",
-   "checkedAt": "2026-12-05T23:17:38.302Z",
+   "checkedAt": "2026-12-06T23:25:19.404Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -1251,11 +1251,11 @@
    "name": "Scaleway",
    "url": "https://www.scaleway.com/",
    "category": "cloud",
-   "status": "inconclusive",
-   "checkedAt": "2026-12-05T23:17:58.847Z",
+   "status": "open",
+   "checkedAt": "2026-12-06T23:25:44.708Z",
    "iran": {
-    "ok": 5,
-    "refused": 2,
+    "ok": 0,
+    "refused": 7,
     "other": 0,
     "failed": 1,
     "total": 8
@@ -1271,7 +1271,7 @@
    "url": "https://www.backblaze.com/",
    "category": "cloud",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:17:40.036Z",
+   "checkedAt": "2026-12-06T23:26:31.096Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -1328,7 +1328,7 @@
    "url": "https://gitlab.com/",
    "category": "dev",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:17:45.718Z",
+   "checkedAt": "2026-12-06T23:26:01.635Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -1347,7 +1347,7 @@
    "url": "https://bitbucket.org/",
    "category": "dev",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T23:17:55.765Z",
+   "checkedAt": "2026-12-06T23:26:21.405Z",
    "iran": {
     "ok": 0,
     "refused": 0,
@@ -1366,7 +1366,7 @@
    "url": "https://registry.npmjs.org/react/latest",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:17:46.313Z",
+   "checkedAt": "2026-12-06T23:26:25.034Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -1404,7 +1404,7 @@
    "url": "https://pypi.org/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:17:51.837Z",
+   "checkedAt": "2026-12-06T23:26:51.002Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -1423,7 +1423,7 @@
    "url": "https://www.docker.com/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:17:52.286Z",
+   "checkedAt": "2026-12-06T23:26:38.647Z",
    "iran": {
     "ok": 7,
     "refused": 1,
@@ -1442,7 +1442,7 @@
    "url": "https://hub.docker.com/",
    "category": "dev",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:17:56.170Z",
+   "checkedAt": "2026-12-06T23:26:41.713Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -1461,7 +1461,7 @@
    "url": "https://registry-1.docker.io/v2/",
    "category": "dev",
    "status": "inconclusive",
-   "checkedAt": "2026-12-05T23:17:57.949Z",
+   "checkedAt": "2026-12-06T23:27:06.347Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -1480,7 +1480,7 @@
    "url": "https://repo1.maven.org/maven2/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:17:58.269Z",
+   "checkedAt": "2026-12-06T23:26:56.453Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -1499,7 +1499,7 @@
    "url": "https://proxy.golang.org/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:18:01.735Z",
+   "checkedAt": "2026-12-06T23:26:55.641Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -1518,12 +1518,12 @@
    "url": "https://go.dev/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:18:24.300Z",
+   "checkedAt": "2026-12-06T23:27:13.781Z",
    "iran": {
-    "ok": 7,
+    "ok": 8,
     "refused": 0,
     "other": 0,
-    "failed": 1,
+    "failed": 0,
     "total": 8
    },
    "pages": {
@@ -1575,7 +1575,7 @@
    "url": "https://packagist.org/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:18:23.866Z",
+   "checkedAt": "2026-12-06T23:27:30.168Z",
    "iran": {
     "ok": 7,
     "refused": 0,
@@ -1613,7 +1613,7 @@
    "url": "https://brew.sh/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:18:32.942Z",
+   "checkedAt": "2026-12-06T23:28:26.667Z",
    "iran": {
     "ok": 7,
     "refused": 0,
@@ -1632,7 +1632,7 @@
    "url": "https://developer.android.com/",
    "category": "dev",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:18:25.629Z",
+   "checkedAt": "2026-12-06T23:27:52.467Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -1670,7 +1670,7 @@
    "url": "https://flutter.dev/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:18:45.837Z",
+   "checkedAt": "2026-12-06T23:28:58.801Z",
    "iran": {
     "ok": 6,
     "refused": 0,
@@ -1689,7 +1689,7 @@
    "url": "https://pub.dev/",
    "category": "dev",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:18:30.242Z",
+   "checkedAt": "2026-12-06T23:29:18.748Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -1708,7 +1708,7 @@
    "url": "https://kotlinlang.org/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:18:31.634Z",
+   "checkedAt": "2026-12-06T23:29:21.083Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -1727,7 +1727,7 @@
    "url": "https://www.jetbrains.com/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:18:31.980Z",
+   "checkedAt": "2026-12-06T23:29:17.778Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -1746,7 +1746,7 @@
    "url": "https://code.visualstudio.com/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:18:36.253Z",
+   "checkedAt": "2026-12-06T23:29:47.408Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -1765,7 +1765,7 @@
    "url": "https://marketplace.visualstudio.com/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:18:37.664Z",
+   "checkedAt": "2026-12-06T23:29:55.360Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -1803,7 +1803,7 @@
    "url": "https://developer.mozilla.org/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:18:54.757Z",
+   "checkedAt": "2026-12-06T23:30:09.427Z",
    "iran": {
     "ok": 7,
     "refused": 0,
@@ -1822,7 +1822,7 @@
    "url": "https://nodejs.org/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:18:42.227Z",
+   "checkedAt": "2026-12-06T23:29:48.031Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -1841,7 +1841,7 @@
    "url": "https://www.python.org/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:18:59.547Z",
+   "checkedAt": "2026-12-06T23:31:40.760Z",
    "iran": {
     "ok": 7,
     "refused": 0,
@@ -1860,7 +1860,7 @@
    "url": "https://www.rust-lang.org/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:18:59.693Z",
+   "checkedAt": "2026-12-06T23:30:21.923Z",
    "iran": {
     "ok": 7,
     "refused": 0,
@@ -1879,7 +1879,7 @@
    "url": "https://www.tensorflow.org/",
    "category": "dev",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:18:48.309Z",
+   "checkedAt": "2026-12-06T23:30:18.074Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -1898,7 +1898,7 @@
    "url": "https://pytorch.org/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:18:51.978Z",
+   "checkedAt": "2026-12-06T23:30:07.896Z",
    "iran": {
     "ok": 7,
     "refused": 1,
@@ -1917,7 +1917,7 @@
    "url": "https://www.postman.com/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:18:54.254Z",
+   "checkedAt": "2026-12-06T23:30:19.093Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -1936,7 +1936,7 @@
    "url": "https://sentry.io/",
    "category": "dev",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:18:57.923Z",
+   "checkedAt": "2026-12-06T23:30:24.909Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -1955,12 +1955,12 @@
    "url": "https://www.datadoghq.com/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:19:00.213Z",
+   "checkedAt": "2026-12-06T23:30:45.019Z",
    "iran": {
-    "ok": 8,
+    "ok": 7,
     "refused": 0,
     "other": 0,
-    "failed": 0,
+    "failed": 1,
     "total": 8
    },
    "pages": {
@@ -1974,7 +1974,7 @@
    "url": "https://grafana.com/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:19:00.693Z",
+   "checkedAt": "2026-12-06T23:30:29.378Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -1993,7 +1993,7 @@
    "url": "https://www.elastic.co/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:19:19.931Z",
+   "checkedAt": "2026-12-06T23:30:56.377Z",
    "iran": {
     "ok": 7,
     "refused": 0,
@@ -2012,7 +2012,7 @@
    "url": "https://developer.hashicorp.com/terraform",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:19:21.532Z",
+   "checkedAt": "2026-12-06T23:30:46.751Z",
    "iran": {
     "ok": 7,
     "refused": 0,
@@ -2031,7 +2031,7 @@
    "url": "https://kubernetes.io/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:19:05.845Z",
+   "checkedAt": "2026-12-06T23:31:03.902Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -2050,7 +2050,7 @@
    "url": "https://ubuntu.com/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:19:06.324Z",
+   "checkedAt": "2026-12-06T23:30:59.184Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -2068,11 +2068,11 @@
    "name": "Unity",
    "url": "https://unity.com/",
    "category": "dev",
-   "status": "blocked",
-   "checkedAt": "2026-12-05T23:19:25.755Z",
+   "status": "mixed",
+   "checkedAt": "2026-12-06T23:31:11.304Z",
    "iran": {
-    "ok": 1,
-    "refused": 6,
+    "ok": 4,
+    "refused": 3,
     "other": 0,
     "failed": 1,
     "total": 8
@@ -2088,7 +2088,7 @@
    "url": "https://www.unrealengine.com/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:19:11.844Z",
+   "checkedAt": "2026-12-06T23:31:14.696Z",
    "iran": {
     "ok": 7,
     "refused": 1,
@@ -2107,7 +2107,7 @@
    "url": "https://www.oracle.com/java/",
    "category": "dev",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:19:12.478Z",
+   "checkedAt": "2026-12-06T23:31:33.743Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -2145,12 +2145,12 @@
    "url": "https://www.intel.com/",
    "category": "dev",
    "status": "mixed",
-   "checkedAt": "2026-12-05T23:19:18.513Z",
+   "checkedAt": "2026-12-06T23:31:50.275Z",
    "iran": {
     "ok": 0,
     "refused": 0,
-    "other": 8,
-    "failed": 0,
+    "other": 7,
+    "failed": 1,
     "total": 8
    },
    "pages": {
@@ -2164,7 +2164,7 @@
    "url": "https://developer.apple.com/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:19:24.484Z",
+   "checkedAt": "2026-12-06T23:31:37.066Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -2183,12 +2183,12 @@
    "url": "https://appstoreconnect.apple.com/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:19:38.609Z",
+   "checkedAt": "2026-12-06T23:31:43.797Z",
    "iran": {
-    "ok": 7,
+    "ok": 8,
     "refused": 0,
     "other": 0,
-    "failed": 1,
+    "failed": 0,
     "total": 8
    },
    "pages": {
@@ -2221,7 +2221,7 @@
    "url": "https://play.google.com/store",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:19:30.588Z",
+   "checkedAt": "2026-12-06T23:32:42.502Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -2240,7 +2240,7 @@
    "url": "https://chromewebstore.google.com/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:19:31.724Z",
+   "checkedAt": "2026-12-06T23:31:58.050Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -2259,7 +2259,7 @@
    "url": "https://expo.dev/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:19:33.443Z",
+   "checkedAt": "2026-12-06T23:32:33.988Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -2278,7 +2278,7 @@
    "url": "https://www.twilio.com/",
    "category": "dev",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:19:36.716Z",
+   "checkedAt": "2026-12-06T23:32:00.315Z",
    "iran": {
     "ok": 2,
     "refused": 6,
@@ -2297,7 +2297,7 @@
    "url": "https://sendgrid.com/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:19:37.703Z",
+   "checkedAt": "2026-12-06T23:32:20.435Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -2316,7 +2316,7 @@
    "url": "https://www.mailgun.com/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:19:39.505Z",
+   "checkedAt": "2026-12-06T23:32:14.561Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -2335,7 +2335,7 @@
    "url": "https://resend.com/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:19:55.499Z",
+   "checkedAt": "2026-12-06T23:33:03.412Z",
    "iran": {
     "ok": 7,
     "refused": 0,
@@ -2354,7 +2354,7 @@
    "url": "https://www.algolia.com/",
    "category": "dev",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:19:42.668Z",
+   "checkedAt": "2026-12-06T23:33:14.060Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -2392,7 +2392,7 @@
    "url": "https://clerk.com/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:19:44.594Z",
+   "checkedAt": "2026-12-06T23:32:46.445Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -2411,7 +2411,7 @@
    "url": "https://www.mapbox.com/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:20:07.862Z",
+   "checkedAt": "2026-12-06T23:33:18.317Z",
    "iran": {
     "ok": 7,
     "refused": 0,
@@ -2430,7 +2430,7 @@
    "url": "https://developers.google.com/maps",
    "category": "dev",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:19:48.594Z",
+   "checkedAt": "2026-12-06T23:33:04.591Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -2487,7 +2487,7 @@
    "url": "https://posthog.com/",
    "category": "dev",
    "status": "open",
-   "checkedAt": "2026-12-05T23:20:10.666Z",
+   "checkedAt": "2026-12-06T23:35:11.643Z",
    "iran": {
     "ok": 7,
     "refused": 0,
@@ -2506,7 +2506,7 @@
    "url": "https://www.figma.com/",
    "category": "design",
    "status": "open",
-   "checkedAt": "2026-12-05T23:19:55.751Z",
+   "checkedAt": "2026-12-06T23:33:28.460Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -2525,7 +2525,7 @@
    "url": "https://www.canva.com/",
    "category": "design",
    "status": "open",
-   "checkedAt": "2026-12-05T23:19:56.497Z",
+   "checkedAt": "2026-12-06T23:33:46.589Z",
    "iran": {
     "ok": 7,
     "refused": 1,
@@ -2562,11 +2562,11 @@
    "name": "Adobe Creative Cloud",
    "url": "https://creativecloud.adobe.com/",
    "category": "design",
-   "status": "open",
-   "checkedAt": "2026-12-05T23:20:02.025Z",
+   "status": "mixed",
+   "checkedAt": "2026-12-06T23:33:49.883Z",
    "iran": {
-    "ok": 7,
-    "refused": 1,
+    "ok": 4,
+    "refused": 4,
     "other": 0,
     "failed": 0,
     "total": 8
@@ -2582,7 +2582,7 @@
    "url": "https://www.framer.com/",
    "category": "design",
    "status": "open",
-   "checkedAt": "2026-12-05T23:20:02.972Z",
+   "checkedAt": "2026-12-06T23:33:59.873Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -2639,12 +2639,12 @@
    "url": "https://miro.com/",
    "category": "design",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:20:13.903Z",
+   "checkedAt": "2026-12-06T23:35:11.221Z",
    "iran": {
-    "ok": 1,
+    "ok": 0,
     "refused": 7,
     "other": 0,
-    "failed": 0,
+    "failed": 1,
     "total": 8
    },
    "pages": {
@@ -2677,12 +2677,12 @@
    "url": "https://slack.com/",
    "category": "design",
    "status": "open",
-   "checkedAt": "2026-12-05T23:20:32.529Z",
+   "checkedAt": "2026-12-06T23:35:15.922Z",
    "iran": {
-    "ok": 7,
+    "ok": 8,
     "refused": 0,
     "other": 0,
-    "failed": 1,
+    "failed": 0,
     "total": 8
    },
    "pages": {
@@ -2696,7 +2696,7 @@
    "url": "https://trello.com/",
    "category": "design",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:20:19.981Z",
+   "checkedAt": "2026-12-06T23:35:17.914Z",
    "iran": {
     "ok": 2,
     "refused": 6,
@@ -2715,7 +2715,7 @@
    "url": "https://www.atlassian.com/",
    "category": "design",
    "status": "open",
-   "checkedAt": "2026-12-05T23:20:20.582Z",
+   "checkedAt": "2026-12-06T23:35:33.994Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -2734,7 +2734,7 @@
    "url": "https://asana.com/",
    "category": "design",
    "status": "open",
-   "checkedAt": "2026-12-05T23:20:26.303Z",
+   "checkedAt": "2026-12-06T23:35:46.691Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -2753,7 +2753,7 @@
    "url": "https://linear.app/",
    "category": "design",
    "status": "open",
-   "checkedAt": "2026-12-05T23:20:26.523Z",
+   "checkedAt": "2026-12-06T23:35:28.648Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -2772,12 +2772,12 @@
    "url": "https://clickup.com/",
    "category": "design",
    "status": "open",
-   "checkedAt": "2026-12-05T23:20:45.789Z",
+   "checkedAt": "2026-12-06T23:35:31.441Z",
    "iran": {
-    "ok": 7,
+    "ok": 8,
     "refused": 0,
     "other": 0,
-    "failed": 1,
+    "failed": 0,
     "total": 8
    },
    "pages": {
@@ -2791,7 +2791,7 @@
    "url": "https://www.airtable.com/",
    "category": "design",
    "status": "open",
-   "checkedAt": "2026-12-05T23:20:28.317Z",
+   "checkedAt": "2026-12-06T23:35:35.526Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -2810,7 +2810,7 @@
    "url": "https://zoom.us/",
    "category": "design",
    "status": "open",
-   "checkedAt": "2026-12-05T23:20:32.353Z",
+   "checkedAt": "2026-12-06T23:39:05.989Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -2829,7 +2829,7 @@
    "url": "https://meet.google.com/",
    "category": "design",
    "status": "open",
-   "checkedAt": "2026-12-05T23:20:32.638Z",
+   "checkedAt": "2026-12-06T23:35:44.586Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -2848,7 +2848,7 @@
    "url": "https://teams.microsoft.com/",
    "category": "design",
    "status": "open",
-   "checkedAt": "2026-12-05T23:20:34.317Z",
+   "checkedAt": "2026-12-06T23:35:51.833Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -2867,7 +2867,7 @@
    "url": "https://workspace.google.com/",
    "category": "design",
    "status": "open",
-   "checkedAt": "2026-12-05T23:20:38.381Z",
+   "checkedAt": "2026-12-06T23:39:14.585Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -2943,7 +2943,7 @@
    "url": "https://www.microsoft365.com/",
    "category": "design",
    "status": "open",
-   "checkedAt": "2026-12-05T23:20:44.314Z",
+   "checkedAt": "2026-12-06T23:39:20.139Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -2981,7 +2981,7 @@
    "url": "https://calendly.com/",
    "category": "design",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:20:44.859Z",
+   "checkedAt": "2026-12-06T23:39:54.551Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -3000,7 +3000,7 @@
    "url": "https://www.typeform.com/",
    "category": "design",
    "status": "open",
-   "checkedAt": "2026-12-05T23:20:46.238Z",
+   "checkedAt": "2026-12-06T23:39:38.921Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -3019,12 +3019,12 @@
    "url": "https://zapier.com/",
    "category": "design",
    "status": "open",
-   "checkedAt": "2026-12-05T23:21:03.044Z",
+   "checkedAt": "2026-12-06T23:39:35.955Z",
    "iran": {
-    "ok": 7,
+    "ok": 8,
     "refused": 0,
     "other": 0,
-    "failed": 1,
+    "failed": 0,
     "total": 8
    },
    "pages": {
@@ -3057,7 +3057,7 @@
    "url": "https://wordpress.com/",
    "category": "design",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T23:20:50.965Z",
+   "checkedAt": "2026-12-06T23:39:53.057Z",
    "iran": {
     "ok": 0,
     "refused": 0,
@@ -3095,7 +3095,7 @@
    "url": "https://medium.com/",
    "category": "design",
    "status": "open",
-   "checkedAt": "2026-12-05T23:20:52.224Z",
+   "checkedAt": "2026-12-06T23:40:12.735Z",
    "iran": {
     "ok": 7,
     "refused": 1,
@@ -3114,7 +3114,7 @@
    "url": "https://substack.com/",
    "category": "design",
    "status": "open",
-   "checkedAt": "2026-12-05T23:20:56.570Z",
+   "checkedAt": "2026-12-06T23:40:05.118Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -3133,7 +3133,7 @@
    "url": "https://www.shopify.com/",
    "category": "design",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T23:20:56.930Z",
+   "checkedAt": "2026-12-06T23:40:08.717Z",
    "iran": {
     "ok": 0,
     "refused": 0,
@@ -3152,7 +3152,7 @@
    "url": "https://www.wix.com/",
    "category": "design",
    "status": "open",
-   "checkedAt": "2026-12-05T23:20:58.836Z",
+   "checkedAt": "2026-12-06T23:40:15.201Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -3171,7 +3171,7 @@
    "url": "https://www.squarespace.com/",
    "category": "design",
    "status": "open",
-   "checkedAt": "2026-12-05T23:20:58.260Z",
+   "checkedAt": "2026-12-06T23:40:27.100Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -3190,12 +3190,12 @@
    "url": "https://mailchimp.com/",
    "category": "design",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:21:02.575Z",
+   "checkedAt": "2026-12-06T23:40:40.034Z",
    "iran": {
     "ok": 0,
-    "refused": 8,
+    "refused": 7,
     "other": 0,
-    "failed": 0,
+    "failed": 1,
     "total": 8
    },
    "pages": {
@@ -3209,7 +3209,7 @@
    "url": "https://www.hubspot.com/",
    "category": "design",
    "status": "open",
-   "checkedAt": "2026-12-05T23:21:02.854Z",
+   "checkedAt": "2026-12-06T23:40:25.236Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -3228,7 +3228,7 @@
    "url": "https://unsplash.com/",
    "category": "design",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T23:21:04.199Z",
+   "checkedAt": "2026-12-06T23:41:50.992Z",
    "iran": {
     "ok": 0,
     "refused": 0,
@@ -3266,7 +3266,7 @@
    "url": "https://www.edx.org/",
    "category": "learn",
    "status": "open",
-   "checkedAt": "2026-12-05T23:21:08.741Z",
+   "checkedAt": "2026-12-06T23:41:19.383Z",
    "iran": {
     "ok": 6,
     "refused": 2,
@@ -3285,7 +3285,7 @@
    "url": "https://www.udemy.com/",
    "category": "learn",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:21:08.917Z",
+   "checkedAt": "2026-12-06T23:40:46.010Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -3304,7 +3304,7 @@
    "url": "https://www.udacity.com/",
    "category": "learn",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:21:09.064Z",
+   "checkedAt": "2026-12-06T23:41:06.633Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -3323,7 +3323,7 @@
    "url": "https://www.khanacademy.org/",
    "category": "learn",
    "status": "open",
-   "checkedAt": "2026-12-05T23:21:25.968Z",
+   "checkedAt": "2026-12-06T23:41:30.248Z",
    "iran": {
     "ok": 7,
     "refused": 0,
@@ -3342,7 +3342,7 @@
    "url": "https://www.freecodecamp.org/",
    "category": "learn",
    "status": "open",
-   "checkedAt": "2026-12-05T23:21:10.752Z",
+   "checkedAt": "2026-12-06T23:41:47.629Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -3380,7 +3380,7 @@
    "url": "https://www.pluralsight.com/",
    "category": "learn",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:21:14.880Z",
+   "checkedAt": "2026-12-06T23:42:12.953Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -3399,7 +3399,7 @@
    "url": "https://www.linkedin.com/learning/",
    "category": "learn",
    "status": "open",
-   "checkedAt": "2026-12-05T23:21:15.031Z",
+   "checkedAt": "2026-12-06T23:41:44.390Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -3418,7 +3418,7 @@
    "url": "https://ocw.mit.edu/",
    "category": "learn",
    "status": "open",
-   "checkedAt": "2026-12-05T23:21:32.834Z",
+   "checkedAt": "2026-12-06T23:42:23.318Z",
    "iran": {
     "ok": 7,
     "refused": 0,
@@ -3437,7 +3437,7 @@
    "url": "https://www.deeplearning.ai/",
    "category": "learn",
    "status": "open",
-   "checkedAt": "2026-12-05T23:21:20.688Z",
+   "checkedAt": "2026-12-06T23:42:01.823Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -3456,7 +3456,7 @@
    "url": "https://leetcode.com/",
    "category": "learn",
    "status": "open",
-   "checkedAt": "2026-12-05T23:21:20.863Z",
+   "checkedAt": "2026-12-06T23:42:44.508Z",
    "iran": {
     "ok": 7,
     "refused": 1,
@@ -3475,7 +3475,7 @@
    "url": "https://www.hackerrank.com/",
    "category": "learn",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:21:21.050Z",
+   "checkedAt": "2026-12-06T23:42:05.850Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -3494,7 +3494,7 @@
    "url": "https://codeforces.com/",
    "category": "learn",
    "status": "open",
-   "checkedAt": "2026-12-05T23:21:26.647Z",
+   "checkedAt": "2026-12-06T23:42:20.081Z",
    "iran": {
     "ok": 7,
     "refused": 1,
@@ -3532,7 +3532,7 @@
    "url": "https://arxiv.org/",
    "category": "learn",
    "status": "open",
-   "checkedAt": "2026-12-05T23:21:43.096Z",
+   "checkedAt": "2026-12-06T23:42:54.616Z",
    "iran": {
     "ok": 7,
     "refused": 0,
@@ -3551,7 +3551,7 @@
    "url": "https://scholar.google.com/",
    "category": "learn",
    "status": "open",
-   "checkedAt": "2026-12-05T23:21:32.045Z",
+   "checkedAt": "2026-12-06T23:42:34.209Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -3570,7 +3570,7 @@
    "url": "https://www.researchgate.net/",
    "category": "learn",
    "status": "open",
-   "checkedAt": "2026-12-05T23:21:32.694Z",
+   "checkedAt": "2026-12-06T23:42:37.435Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -3589,12 +3589,12 @@
    "url": "https://ieeexplore.ieee.org/",
    "category": "learn",
    "status": "open",
-   "checkedAt": "2026-12-05T23:21:45.912Z",
+   "checkedAt": "2026-12-06T23:42:52.581Z",
    "iran": {
     "ok": 0,
     "refused": 0,
-    "other": 7,
-    "failed": 1,
+    "other": 8,
+    "failed": 0,
     "total": 8
    },
    "pages": {
@@ -3608,7 +3608,7 @@
    "url": "https://www.overleaf.com/",
    "category": "learn",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:21:38.215Z",
+   "checkedAt": "2026-12-06T23:42:55.689Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -3627,7 +3627,7 @@
    "url": "https://en.wikipedia.org/",
    "category": "learn",
    "status": "open",
-   "checkedAt": "2026-12-05T23:21:38.906Z",
+   "checkedAt": "2026-12-06T23:43:19.026Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -3665,7 +3665,7 @@
    "url": "https://ielts.org/",
    "category": "learn",
    "status": "open",
-   "checkedAt": "2026-12-05T23:21:44.312Z",
+   "checkedAt": "2026-12-06T23:43:03.712Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -3684,7 +3684,7 @@
    "url": "https://www.cloudskillsboost.google/",
    "category": "learn",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:21:44.847Z",
+   "checkedAt": "2026-12-06T23:43:29.035Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -3703,12 +3703,12 @@
    "url": "https://learn.microsoft.com/",
    "category": "learn",
    "status": "open",
-   "checkedAt": "2026-12-05T23:21:45.005Z",
+   "checkedAt": "2026-12-06T23:43:23.404Z",
    "iran": {
-    "ok": 8,
+    "ok": 7,
     "refused": 0,
     "other": 0,
-    "failed": 0,
+    "failed": 1,
     "total": 8
    },
    "pages": {
@@ -3721,13 +3721,13 @@
    "name": "Cisco Networking Academy",
    "url": "https://www.netacad.com/",
    "category": "learn",
-   "status": "mixed",
-   "checkedAt": "2026-12-05T23:21:49.062Z",
+   "status": "blocked",
+   "checkedAt": "2026-12-06T23:43:30.785Z",
    "iran": {
-    "ok": 4,
-    "refused": 4,
+    "ok": 2,
+    "refused": 5,
     "other": 0,
-    "failed": 0,
+    "failed": 1,
     "total": 8
    },
    "pages": {
@@ -3741,12 +3741,12 @@
    "url": "https://www.linkedin.com/",
    "category": "work",
    "status": "open",
-   "checkedAt": "2026-12-05T23:21:50.390Z",
+   "checkedAt": "2026-12-06T23:43:37.227Z",
    "iran": {
-    "ok": 8,
+    "ok": 6,
     "refused": 0,
     "other": 0,
-    "failed": 0,
+    "failed": 2,
     "total": 8
    },
    "pages": {
@@ -3760,7 +3760,7 @@
    "url": "https://www.upwork.com/",
    "category": "work",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:21:50.803Z",
+   "checkedAt": "2026-12-06T23:44:19.057Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -3779,12 +3779,12 @@
    "url": "https://www.fiverr.com/",
    "category": "work",
    "status": "open",
-   "checkedAt": "2026-12-05T23:21:50.995Z",
+   "checkedAt": "2026-12-06T23:43:39.029Z",
    "iran": {
     "ok": 0,
-    "refused": 8,
+    "refused": 6,
     "other": 0,
-    "failed": 0,
+    "failed": 2,
     "total": 8
    },
    "pages": {
@@ -3798,7 +3798,7 @@
    "url": "https://www.freelancer.com/",
    "category": "work",
    "status": "open",
-   "checkedAt": "2026-12-05T23:22:07.892Z",
+   "checkedAt": "2026-12-06T23:45:05.365Z",
    "iran": {
     "ok": 7,
     "refused": 0,
@@ -3817,12 +3817,12 @@
    "url": "https://www.toptal.com/",
    "category": "work",
    "status": "open",
-   "checkedAt": "2026-12-05T23:21:55.219Z",
+   "checkedAt": "2026-12-06T23:43:40.811Z",
    "iran": {
-    "ok": 7,
+    "ok": 6,
     "refused": 1,
     "other": 0,
-    "failed": 0,
+    "failed": 1,
     "total": 8
    },
    "pages": {
@@ -3836,10 +3836,10 @@
    "url": "https://www.indeed.com/",
    "category": "work",
    "status": "open",
-   "checkedAt": "2026-12-05T23:21:56.444Z",
+   "checkedAt": "2026-12-06T23:43:47.224Z",
    "iran": {
-    "ok": 0,
-    "refused": 8,
+    "ok": 1,
+    "refused": 7,
     "other": 0,
     "failed": 0,
     "total": 8
@@ -3855,7 +3855,7 @@
    "url": "https://www.glassdoor.com/",
    "category": "work",
    "status": "open",
-   "checkedAt": "2026-12-05T23:21:56.867Z",
+   "checkedAt": "2026-12-06T23:43:53.188Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -3874,7 +3874,7 @@
    "url": "https://wellfound.com/",
    "category": "work",
    "status": "open",
-   "checkedAt": "2026-12-05T23:21:57.018Z",
+   "checkedAt": "2026-12-06T23:43:51.015Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -3893,7 +3893,7 @@
    "url": "https://weworkremotely.com/",
    "category": "work",
    "status": "open",
-   "checkedAt": "2026-12-05T23:22:01.342Z",
+   "checkedAt": "2026-12-06T23:43:57.279Z",
    "iran": {
     "ok": 7,
     "refused": 1,
@@ -3912,7 +3912,7 @@
    "url": "https://remoteok.com/",
    "category": "work",
    "status": "open",
-   "checkedAt": "2026-12-05T23:22:02.384Z",
+   "checkedAt": "2026-12-06T23:44:01.063Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -3931,7 +3931,7 @@
    "url": "https://www.deel.com/",
    "category": "work",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:22:02.844Z",
+   "checkedAt": "2026-12-06T23:44:20.630Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -3950,12 +3950,12 @@
    "url": "https://remote.com/",
    "category": "work",
    "status": "open",
-   "checkedAt": "2026-12-05T23:22:03.305Z",
+   "checkedAt": "2026-12-06T23:44:20.069Z",
    "iran": {
-    "ok": 8,
+    "ok": 6,
     "refused": 0,
     "other": 0,
-    "failed": 0,
+    "failed": 2,
     "total": 8
    },
    "pages": {
@@ -3969,7 +3969,7 @@
    "url": "https://contra.com/",
    "category": "work",
    "status": "open",
-   "checkedAt": "2026-12-05T23:22:07.298Z",
+   "checkedAt": "2026-12-06T23:44:40.914Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -3988,7 +3988,7 @@
    "url": "https://www.behance.net/",
    "category": "work",
    "status": "inconclusive",
-   "checkedAt": "2026-12-05T23:22:08.315Z",
+   "checkedAt": "2026-12-06T23:44:30.166Z",
    "iran": {
     "ok": 0,
     "refused": 0,
@@ -4007,7 +4007,7 @@
    "url": "https://dribbble.com/",
    "category": "work",
    "status": "open",
-   "checkedAt": "2026-12-05T23:22:08.841Z",
+   "checkedAt": "2026-12-06T23:44:29.077Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -4026,7 +4026,7 @@
    "url": "https://99designs.com/",
    "category": "work",
    "status": "open",
-   "checkedAt": "2026-12-05T23:22:09.272Z",
+   "checkedAt": "2026-12-06T23:44:37.361Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -4045,7 +4045,7 @@
    "url": "https://www.envato.com/",
    "category": "work",
    "status": "open",
-   "checkedAt": "2026-12-05T23:22:13.266Z",
+   "checkedAt": "2026-12-06T23:44:46.498Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -4064,7 +4064,7 @@
    "url": "https://gumroad.com/",
    "category": "work",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T23:22:13.945Z",
+   "checkedAt": "2026-12-06T23:44:42.889Z",
    "iran": {
     "ok": 0,
     "refused": 0,
@@ -4083,10 +4083,10 @@
    "url": "https://www.producthunt.com/",
    "category": "work",
    "status": "open",
-   "checkedAt": "2026-12-05T23:22:14.333Z",
+   "checkedAt": "2026-12-06T23:44:59.001Z",
    "iran": {
-    "ok": 7,
-    "refused": 1,
+    "ok": 6,
+    "refused": 2,
     "other": 0,
     "failed": 0,
     "total": 8
@@ -4102,7 +4102,7 @@
    "url": "https://www.ycombinator.com/",
    "category": "work",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:22:14.870Z",
+   "checkedAt": "2026-12-06T23:44:56.014Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -4121,7 +4121,7 @@
    "url": "https://www.crunchbase.com/",
    "category": "work",
    "status": "open",
-   "checkedAt": "2026-12-05T23:22:15.309Z",
+   "checkedAt": "2026-12-06T23:45:46.106Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -4140,7 +4140,7 @@
    "url": "https://www.turing.com/",
    "category": "work",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:22:19.317Z",
+   "checkedAt": "2026-12-06T23:45:02.704Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -4159,7 +4159,7 @@
    "url": "https://stripe.com/",
    "category": "money",
    "status": "open",
-   "checkedAt": "2026-12-05T23:22:19.902Z",
+   "checkedAt": "2026-12-06T23:45:36.151Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -4178,7 +4178,7 @@
    "url": "https://www.paypal.com/",
    "category": "money",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:22:36.252Z",
+   "checkedAt": "2026-12-06T23:45:26.483Z",
    "iran": {
     "ok": 0,
     "refused": 7,
@@ -4197,10 +4197,10 @@
    "url": "https://wise.com/",
    "category": "money",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:22:20.816Z",
+   "checkedAt": "2026-12-06T23:45:19.303Z",
    "iran": {
-    "ok": 0,
-    "refused": 8,
+    "ok": 1,
+    "refused": 7,
     "other": 0,
     "failed": 0,
     "total": 8
@@ -4216,7 +4216,7 @@
    "url": "https://www.payoneer.com/",
    "category": "money",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:22:21.245Z",
+   "checkedAt": "2026-12-06T23:45:22.077Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -4235,7 +4235,7 @@
    "url": "https://www.revolut.com/",
    "category": "money",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:22:25.421Z",
+   "checkedAt": "2026-12-06T23:45:37.663Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -4292,7 +4292,7 @@
    "url": "https://www.binance.com/",
    "category": "money",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T23:22:27.170Z",
+   "checkedAt": "2026-12-06T23:45:50.400Z",
    "iran": {
     "ok": 0,
     "refused": 0,
@@ -4311,7 +4311,7 @@
    "url": "https://www.coinbase.com/",
    "category": "money",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T23:22:47.219Z",
+   "checkedAt": "2026-12-06T23:46:03.284Z",
    "iran": {
     "ok": 0,
     "refused": 0,
@@ -4330,7 +4330,7 @@
    "url": "https://www.kraken.com/",
    "category": "money",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:22:32.854Z",
+   "checkedAt": "2026-12-06T23:46:04.390Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -4349,7 +4349,7 @@
    "url": "https://www.okx.com/",
    "category": "money",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:22:33.269Z",
+   "checkedAt": "2026-12-06T23:46:24.837Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -4368,12 +4368,12 @@
    "url": "https://www.bybit.com/",
    "category": "money",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T23:23:01.047Z",
+   "checkedAt": "2026-12-06T23:46:54.361Z",
    "iran": {
-    "ok": 1,
+    "ok": 0,
     "refused": 0,
     "other": 0,
-    "failed": 7,
+    "failed": 8,
     "total": 8
    },
    "pages": {
@@ -4387,10 +4387,10 @@
    "url": "https://www.kucoin.com/",
    "category": "money",
    "status": "open",
-   "checkedAt": "2026-12-05T23:22:39.282Z",
+   "checkedAt": "2026-12-06T23:46:14.409Z",
    "iran": {
-    "ok": 7,
-    "refused": 1,
+    "ok": 8,
+    "refused": 0,
     "other": 0,
     "failed": 0,
     "total": 8
@@ -4406,7 +4406,7 @@
    "url": "https://tether.to/",
    "category": "money",
    "status": "open",
-   "checkedAt": "2026-12-05T23:22:42.210Z",
+   "checkedAt": "2026-12-06T23:47:07.995Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -4425,7 +4425,7 @@
    "url": "https://ethereum.org/",
    "category": "money",
    "status": "open",
-   "checkedAt": "2026-12-05T23:22:45.335Z",
+   "checkedAt": "2026-12-06T23:46:35.040Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -4444,7 +4444,7 @@
    "url": "https://metamask.io/",
    "category": "money",
    "status": "open",
-   "checkedAt": "2026-12-05T23:22:48.258Z",
+   "checkedAt": "2026-12-06T23:46:53.182Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -4463,7 +4463,7 @@
    "url": "https://telegram.org/",
    "category": "social",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T23:22:51.277Z",
+   "checkedAt": "2026-12-06T23:46:55.753Z",
    "iran": {
     "ok": 0,
     "refused": 0,
@@ -4482,7 +4482,7 @@
    "url": "https://web.telegram.org/",
    "category": "social",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T23:22:53.148Z",
+   "checkedAt": "2026-12-06T23:47:03.236Z",
    "iran": {
     "ok": 0,
     "refused": 0,
@@ -4501,7 +4501,7 @@
    "url": "https://www.whatsapp.com/",
    "category": "social",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T23:23:10.185Z",
+   "checkedAt": "2026-12-06T23:47:19.782Z",
    "iran": {
     "ok": 0,
     "refused": 0,
@@ -4520,7 +4520,7 @@
    "url": "https://web.whatsapp.com/",
    "category": "social",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T23:23:10.326Z",
+   "checkedAt": "2026-12-06T23:47:24.450Z",
    "iran": {
     "ok": 0,
     "refused": 0,
@@ -4539,7 +4539,7 @@
    "url": "https://signal.org/",
    "category": "social",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T23:22:57.240Z",
+   "checkedAt": "2026-12-06T23:47:21.506Z",
    "iran": {
     "ok": 0,
     "refused": 0,
@@ -4558,7 +4558,7 @@
    "url": "https://discord.com/",
    "category": "social",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T23:22:59.189Z",
+   "checkedAt": "2026-12-06T23:47:40.871Z",
    "iran": {
     "ok": 0,
     "refused": 0,
@@ -4577,7 +4577,7 @@
    "url": "https://x.com/",
    "category": "social",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T23:23:03.246Z",
+   "checkedAt": "2026-12-06T23:47:18.019Z",
    "iran": {
     "ok": 0,
     "refused": 0,
@@ -4596,7 +4596,7 @@
    "url": "https://www.instagram.com/",
    "category": "social",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T23:23:20.978Z",
+   "checkedAt": "2026-12-06T23:47:28.032Z",
    "iran": {
     "ok": 0,
     "refused": 0,
@@ -4615,7 +4615,7 @@
    "url": "https://www.facebook.com/",
    "category": "social",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T23:23:07.002Z",
+   "checkedAt": "2026-12-06T23:47:37.966Z",
    "iran": {
     "ok": 0,
     "refused": 0,
@@ -4634,7 +4634,7 @@
    "url": "https://www.youtube.com/",
    "category": "social",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T23:23:09.258Z",
+   "checkedAt": "2026-12-06T23:47:31.663Z",
    "iran": {
     "ok": 0,
     "refused": 0,
@@ -4653,7 +4653,7 @@
    "url": "https://www.reddit.com/",
    "category": "social",
    "status": "inconclusive",
-   "checkedAt": "2026-12-05T23:23:12.927Z",
+   "checkedAt": "2026-12-06T23:47:34.478Z",
    "iran": {
     "ok": 0,
     "refused": 0,
@@ -4691,7 +4691,7 @@
    "url": "https://www.twitch.tv/",
    "category": "social",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T23:23:16.187Z",
+   "checkedAt": "2026-12-06T23:47:54.147Z",
    "iran": {
     "ok": 0,
     "refused": 0,
@@ -4710,7 +4710,7 @@
    "url": "https://www.google.com/",
    "category": "social",
    "status": "open",
-   "checkedAt": "2026-12-05T23:23:16.484Z",
+   "checkedAt": "2026-12-06T23:47:44.603Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -4729,7 +4729,7 @@
    "url": "https://www.bing.com/",
    "category": "social",
    "status": "open",
-   "checkedAt": "2026-12-05T23:23:18.885Z",
+   "checkedAt": "2026-12-06T23:47:48.030Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -4767,7 +4767,7 @@
    "url": "https://proton.me/",
    "category": "social",
    "status": "open",
-   "checkedAt": "2026-12-05T23:23:22.226Z",
+   "checkedAt": "2026-12-06T23:48:07.237Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -4786,7 +4786,7 @@
    "url": "https://open.spotify.com/",
    "category": "social",
    "status": "open",
-   "checkedAt": "2026-12-05T23:23:22.488Z",
+   "checkedAt": "2026-12-06T23:48:11.744Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -4824,7 +4824,7 @@
    "url": "https://bsky.app/",
    "category": "social",
    "status": "open",
-   "checkedAt": "2026-12-05T23:23:26.936Z",
+   "checkedAt": "2026-12-06T23:49:09.356Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -4843,7 +4843,7 @@
    "url": "https://mastodon.social/",
    "category": "social",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T23:23:27.176Z",
+   "checkedAt": "2026-12-06T23:48:19.051Z",
    "iran": {
     "ok": 0,
     "refused": 0,
@@ -4862,7 +4862,7 @@
    "url": "https://www.pinterest.com/",
    "category": "social",
    "status": "open",
-   "checkedAt": "2026-12-05T23:23:44.184Z",
+   "checkedAt": "2026-12-06T23:48:54.419Z",
    "iran": {
     "ok": 7,
     "refused": 0,
@@ -4881,7 +4881,7 @@
    "url": "https://www.quora.com/",
    "category": "social",
    "status": "unreachable",
-   "checkedAt": "2026-12-05T23:23:28.525Z",
+   "checkedAt": "2026-12-06T23:48:37.186Z",
    "iran": {
     "ok": 0,
     "refused": 0,
@@ -4900,7 +4900,7 @@
    "url": "https://www.namecheap.com/",
    "category": "web",
    "status": "blocked",
-   "checkedAt": "2026-12-05T23:23:32.914Z",
+   "checkedAt": "2026-12-06T23:48:38.995Z",
    "iran": {
     "ok": 0,
     "refused": 8,
@@ -4938,7 +4938,7 @@
    "url": "https://letsencrypt.org/",
    "category": "web",
    "status": "open",
-   "checkedAt": "2026-12-05T23:23:50.409Z",
+   "checkedAt": "2026-12-06T23:49:01.768Z",
    "iran": {
     "ok": 7,
     "refused": 0,
@@ -4995,7 +4995,7 @@
    "url": "https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js",
    "category": "web",
    "status": "open",
-   "checkedAt": "2026-12-05T23:23:44.823Z",
+   "checkedAt": "2026-12-06T23:49:15.935Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -5014,7 +5014,7 @@
    "url": "https://unpkg.com/react/package.json",
    "category": "web",
    "status": "open",
-   "checkedAt": "2026-12-05T23:23:45.181Z",
+   "checkedAt": "2026-12-06T23:49:27.538Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -5033,7 +5033,7 @@
    "url": "https://www.google.com/recaptcha/api.js",
    "category": "web",
    "status": "open",
-   "checkedAt": "2026-12-04T23:36:36.369Z",
+   "checkedAt": "2026-12-06T23:49:23.452Z",
    "iran": {
     "ok": 8,
     "refused": 0,
@@ -5052,12 +5052,12 @@
    "url": "https://code.org/",
    "category": "learn",
    "status": "open",
-   "checkedAt": "2026-12-05T23:24:02.847Z",
+   "checkedAt": "2026-12-06T23:49:25.997Z",
    "iran": {
-    "ok": 7,
+    "ok": 8,
     "refused": 0,
     "other": 0,
-    "failed": 1,
+    "failed": 0,
     "total": 8
    },
    "pages": {

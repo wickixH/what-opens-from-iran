@@ -1,267 +1,267 @@
 slug,name,category,status,iran_ok,iran_refused,iran_failed,iran_total,checked_at,url,page_en,page_fa
-chatgpt,ChatGPT,ai,open,8,0,0,8,2026-12-05T23:15:54.147Z,https://chatgpt.com/,https://buildiran.now/tools/chatgpt,https://buildiran.now/fa/tools/chatgpt
-openai-platform,OpenAI Platform,ai,open,8,0,0,8,2026-12-05T23:15:54.422Z,https://platform.openai.com/,https://buildiran.now/tools/openai-platform,https://buildiran.now/fa/tools/openai-platform
-claude,Claude,ai,open,8,0,0,8,2026-12-05T23:15:54.259Z,https://claude.ai/,https://buildiran.now/tools/claude,https://buildiran.now/fa/tools/claude
+chatgpt,ChatGPT,ai,open,8,0,0,8,2026-12-06T23:18:19.640Z,https://chatgpt.com/,https://buildiran.now/tools/chatgpt,https://buildiran.now/fa/tools/chatgpt
+openai-platform,OpenAI Platform,ai,open,8,0,0,8,2026-12-06T23:18:39.941Z,https://platform.openai.com/,https://buildiran.now/tools/openai-platform,https://buildiran.now/fa/tools/openai-platform
+claude,Claude,ai,open,8,0,0,8,2026-12-06T23:18:27.747Z,https://claude.ai/,https://buildiran.now/tools/claude,https://buildiran.now/fa/tools/claude
 anthropic-console,Anthropic Console,ai,open,8,0,0,8,2026-12-05T23:15:54.735Z,https://console.anthropic.com/,https://buildiran.now/tools/anthropic-console,https://buildiran.now/fa/tools/anthropic-console
 gemini,Gemini,ai,blocked,0,8,0,8,2026-12-05T23:15:54.594Z,https://gemini.google.com/,https://buildiran.now/tools/gemini,https://buildiran.now/fa/tools/gemini
 google-ai-studio,Google AI Studio,ai,blocked,0,8,0,8,2026-12-05T23:16:00.153Z,https://aistudio.google.com/,https://buildiran.now/tools/google-ai-studio,https://buildiran.now/fa/tools/google-ai-studio
-notebooklm,NotebookLM,ai,blocked,0,8,0,8,2026-12-05T23:16:00.349Z,https://notebooklm.google.com/,https://buildiran.now/tools/notebooklm,https://buildiran.now/fa/tools/notebooklm
-microsoft-copilot,Microsoft Copilot,ai,open,8,0,0,8,2026-12-05T23:16:00.464Z,https://copilot.microsoft.com/,https://buildiran.now/tools/microsoft-copilot,https://buildiran.now/fa/tools/microsoft-copilot
+notebooklm,NotebookLM,ai,blocked,0,8,0,8,2026-12-06T23:18:38.016Z,https://notebooklm.google.com/,https://buildiran.now/tools/notebooklm,https://buildiran.now/fa/tools/notebooklm
+microsoft-copilot,Microsoft Copilot,ai,open,8,0,0,8,2026-12-06T23:18:52.271Z,https://copilot.microsoft.com/,https://buildiran.now/tools/microsoft-copilot,https://buildiran.now/fa/tools/microsoft-copilot
 perplexity,Perplexity,ai,inconclusive,0,8,0,8,2026-12-05T23:16:00.606Z,https://www.perplexity.ai/,https://buildiran.now/tools/perplexity,https://buildiran.now/fa/tools/perplexity
-mistral,Mistral,ai,open,8,0,0,8,2026-12-05T23:16:00.807Z,https://mistral.ai/,https://buildiran.now/tools/mistral,https://buildiran.now/fa/tools/mistral
-le-chat,Le Chat,ai,open,7,1,0,8,2026-12-05T23:16:06.166Z,https://chat.mistral.ai/,https://buildiran.now/tools/le-chat,https://buildiran.now/fa/tools/le-chat
+mistral,Mistral,ai,open,8,0,0,8,2026-12-06T23:19:04.331Z,https://mistral.ai/,https://buildiran.now/tools/mistral,https://buildiran.now/fa/tools/mistral
+le-chat,Le Chat,ai,open,7,1,0,8,2026-12-06T23:19:20.652Z,https://chat.mistral.ai/,https://buildiran.now/tools/le-chat,https://buildiran.now/fa/tools/le-chat
 deepseek,DeepSeek,ai,open,8,0,0,8,2026-12-05T23:16:06.380Z,https://www.deepseek.com/,https://buildiran.now/tools/deepseek,https://buildiran.now/fa/tools/deepseek
-deepseek-chat,DeepSeek Chat,ai,open,0,8,0,8,2026-12-05T23:16:06.728Z,https://chat.deepseek.com/,https://buildiran.now/tools/deepseek-chat,https://buildiran.now/fa/tools/deepseek-chat
-grok,Grok,ai,open,7,1,0,8,2026-12-05T23:16:06.580Z,https://grok.com/,https://buildiran.now/tools/grok,https://buildiran.now/fa/tools/grok
-meta-ai,Meta AI,ai,open,0,7,1,8,2026-12-05T23:16:22.795Z,https://www.meta.ai/,https://buildiran.now/tools/meta-ai,https://buildiran.now/fa/tools/meta-ai
-hugging-face,Hugging Face,ai,open,8,0,0,8,2026-12-05T23:16:12.246Z,https://huggingface.co/,https://buildiran.now/tools/hugging-face,https://buildiran.now/fa/tools/hugging-face
-replicate,Replicate,ai,open,8,0,0,8,2026-12-05T23:16:12.395Z,https://replicate.com/,https://buildiran.now/tools/replicate,https://buildiran.now/fa/tools/replicate
-groq,Groq,ai,open,7,0,1,8,2026-12-05T23:16:28.483Z,https://groq.com/,https://buildiran.now/tools/groq,https://buildiran.now/fa/tools/groq
-together-ai,Together AI,ai,blocked,0,6,2,8,2026-12-05T23:16:25.588Z,https://www.together.ai/,https://buildiran.now/tools/together-ai,https://buildiran.now/fa/tools/together-ai
-openrouter,OpenRouter,ai,blocked,0,8,0,8,2026-12-05T23:16:18.218Z,https://openrouter.ai/,https://buildiran.now/tools/openrouter,https://buildiran.now/fa/tools/openrouter
+deepseek-chat,DeepSeek Chat,ai,open,0,8,0,8,2026-12-06T23:19:12.473Z,https://chat.deepseek.com/,https://buildiran.now/tools/deepseek-chat,https://buildiran.now/fa/tools/deepseek-chat
+grok,Grok,ai,open,8,0,0,8,2026-12-06T23:19:21.689Z,https://grok.com/,https://buildiran.now/tools/grok,https://buildiran.now/fa/tools/grok
+meta-ai,Meta AI,ai,open,0,7,1,8,2026-12-06T23:19:46.964Z,https://www.meta.ai/,https://buildiran.now/tools/meta-ai,https://buildiran.now/fa/tools/meta-ai
+hugging-face,Hugging Face,ai,open,8,0,0,8,2026-12-06T23:19:30.489Z,https://huggingface.co/,https://buildiran.now/tools/hugging-face,https://buildiran.now/fa/tools/hugging-face
+replicate,Replicate,ai,open,6,0,2,8,2026-12-06T23:19:51.191Z,https://replicate.com/,https://buildiran.now/tools/replicate,https://buildiran.now/fa/tools/replicate
+groq,Groq,ai,open,7,0,1,8,2026-12-06T23:19:59.591Z,https://groq.com/,https://buildiran.now/tools/groq,https://buildiran.now/fa/tools/groq
+together-ai,Together AI,ai,blocked,0,7,1,8,2026-12-06T23:20:13.610Z,https://www.together.ai/,https://buildiran.now/tools/together-ai,https://buildiran.now/fa/tools/together-ai
+openrouter,OpenRouter,ai,blocked,2,6,0,8,2026-12-06T23:19:42.833Z,https://openrouter.ai/,https://buildiran.now/tools/openrouter,https://buildiran.now/fa/tools/openrouter
 cohere,Cohere,ai,open,8,0,0,8,2026-12-05T23:16:18.411Z,https://cohere.com/,https://buildiran.now/tools/cohere,https://buildiran.now/fa/tools/cohere
-midjourney,Midjourney,ai,open,7,1,0,8,2026-12-05T23:16:24.277Z,https://www.midjourney.com/,https://buildiran.now/tools/midjourney,https://buildiran.now/fa/tools/midjourney
-stability-ai,Stability AI,ai,open,8,0,0,8,2026-12-05T23:16:24.579Z,https://stability.ai/,https://buildiran.now/tools/stability-ai,https://buildiran.now/fa/tools/stability-ai
+midjourney,Midjourney,ai,open,7,1,0,8,2026-12-06T23:20:21.367Z,https://www.midjourney.com/,https://buildiran.now/tools/midjourney,https://buildiran.now/fa/tools/midjourney
+stability-ai,Stability AI,ai,open,8,0,0,8,2026-12-06T23:20:25.834Z,https://stability.ai/,https://buildiran.now/tools/stability-ai,https://buildiran.now/fa/tools/stability-ai
 elevenlabs,ElevenLabs,ai,blocked,0,8,0,8,2026-12-05T23:16:28.815Z,https://elevenlabs.io/,https://buildiran.now/tools/elevenlabs,https://buildiran.now/fa/tools/elevenlabs
-runway,Runway,ai,open,8,0,0,8,2026-12-05T23:16:30.226Z,https://runwayml.com/,https://buildiran.now/tools/runway,https://buildiran.now/fa/tools/runway
+runway,Runway,ai,open,8,0,0,8,2026-12-06T23:20:23.714Z,https://runwayml.com/,https://buildiran.now/tools/runway,https://buildiran.now/fa/tools/runway
 cursor,Cursor,ai,blocked,0,8,0,8,2026-12-05T23:16:30.629Z,https://cursor.com/,https://buildiran.now/tools/cursor,https://buildiran.now/fa/tools/cursor
-windsurf,Windsurf,ai,blocked,0,8,0,8,2026-12-05T23:16:31.616Z,https://windsurf.com/,https://buildiran.now/tools/windsurf,https://buildiran.now/fa/tools/windsurf
-github-copilot,GitHub Copilot,ai,open,8,0,0,8,2026-12-05T23:16:34.469Z,https://github.com/features/copilot,https://buildiran.now/tools/github-copilot,https://buildiran.now/fa/tools/github-copilot
+windsurf,Windsurf,ai,blocked,0,8,0,8,2026-12-06T23:20:33.376Z,https://windsurf.com/,https://buildiran.now/tools/windsurf,https://buildiran.now/fa/tools/windsurf
+github-copilot,GitHub Copilot,ai,open,8,0,0,8,2026-12-06T23:21:37.629Z,https://github.com/features/copilot,https://buildiran.now/tools/github-copilot,https://buildiran.now/fa/tools/github-copilot
 poe,Poe,ai,open,8,0,0,8,2026-12-05T23:16:34.852Z,https://poe.com/,https://buildiran.now/tools/poe,https://buildiran.now/fa/tools/poe
 qwen-chat,Qwen Chat,ai,mixed,0,0,0,8,2026-12-05T23:16:36.242Z,https://chat.qwen.ai/,https://buildiran.now/tools/qwen-chat,https://buildiran.now/fa/tools/qwen-chat
-kimi,Kimi,ai,open,0,8,0,8,2026-12-05T23:16:36.631Z,https://www.kimi.com/,https://buildiran.now/tools/kimi,https://buildiran.now/fa/tools/kimi
+kimi,Kimi,ai,open,0,8,0,8,2026-12-06T23:20:50.190Z,https://www.kimi.com/,https://buildiran.now/tools/kimi,https://buildiran.now/fa/tools/kimi
 ollama,Ollama,ai,blocked,0,8,0,8,2026-12-05T23:16:37.627Z,https://ollama.com/,https://buildiran.now/tools/ollama,https://buildiran.now/fa/tools/ollama
-langchain,LangChain,ai,blocked,0,7,1,8,2026-12-05T23:16:50.182Z,https://www.langchain.com/,https://buildiran.now/tools/langchain,https://buildiran.now/fa/tools/langchain
-kaggle,Kaggle,ai,open,8,0,0,8,2026-12-05T23:16:40.789Z,https://www.kaggle.com/,https://buildiran.now/tools/kaggle,https://buildiran.now/fa/tools/kaggle
-google-colab,Google Colab,ai,mixed,0,0,0,8,2026-12-05T23:16:42.172Z,https://colab.research.google.com/,https://buildiran.now/tools/google-colab,https://buildiran.now/fa/tools/google-colab
-weights-and-biases,Weights and Biases,ai,blocked,0,8,0,8,2026-12-05T23:16:42.589Z,https://wandb.ai/,https://buildiran.now/tools/weights-and-biases,https://buildiran.now/fa/tools/weights-and-biases
-aws,AWS,cloud,open,7,0,1,8,2026-12-05T23:16:56.347Z,https://aws.amazon.com/,https://buildiran.now/tools/aws,https://buildiran.now/fa/tools/aws
-aws-console,AWS Console,cloud,blocked,0,7,1,8,2026-12-05T23:16:59.827Z,https://console.aws.amazon.com/,https://buildiran.now/tools/aws-console,https://buildiran.now/fa/tools/aws-console
+langchain,LangChain,ai,blocked,0,7,1,8,2026-12-06T23:21:30.890Z,https://www.langchain.com/,https://buildiran.now/tools/langchain,https://buildiran.now/fa/tools/langchain
+kaggle,Kaggle,ai,open,8,0,0,8,2026-12-06T23:21:34.916Z,https://www.kaggle.com/,https://buildiran.now/tools/kaggle,https://buildiran.now/fa/tools/kaggle
+google-colab,Google Colab,ai,mixed,0,0,4,8,2026-12-06T23:22:06.523Z,https://colab.research.google.com/,https://buildiran.now/tools/google-colab,https://buildiran.now/fa/tools/google-colab
+weights-and-biases,Weights and Biases,ai,blocked,0,8,0,8,2026-12-06T23:22:05.464Z,https://wandb.ai/,https://buildiran.now/tools/weights-and-biases,https://buildiran.now/fa/tools/weights-and-biases
+aws,AWS,cloud,open,7,0,1,8,2026-12-06T23:22:08.577Z,https://aws.amazon.com/,https://buildiran.now/tools/aws,https://buildiran.now/fa/tools/aws
+aws-console,AWS Console,cloud,blocked,0,7,1,8,2026-12-06T23:22:02.678Z,https://console.aws.amazon.com/,https://buildiran.now/tools/aws-console,https://buildiran.now/fa/tools/aws-console
 google-cloud,Google Cloud,cloud,blocked,0,8,0,8,2026-12-05T23:16:48.262Z,https://cloud.google.com/,https://buildiran.now/tools/google-cloud,https://buildiran.now/fa/tools/google-cloud
-google-cloud-console,Google Cloud Console,cloud,blocked,0,8,0,8,2026-12-05T23:16:48.655Z,https://console.cloud.google.com/,https://buildiran.now/tools/google-cloud-console,https://buildiran.now/fa/tools/google-cloud-console
-microsoft-azure,Microsoft Azure,cloud,open,8,0,0,8,2026-12-05T23:16:54.246Z,https://azure.microsoft.com/,https://buildiran.now/tools/microsoft-azure,https://buildiran.now/fa/tools/microsoft-azure
-azure-portal,Azure Portal,cloud,open,8,0,0,8,2026-12-05T23:16:54.628Z,https://portal.azure.com/,https://buildiran.now/tools/azure-portal,https://buildiran.now/fa/tools/azure-portal
-cloudflare,Cloudflare,cloud,open,8,0,0,8,2026-12-05T23:16:56.120Z,https://www.cloudflare.com/,https://buildiran.now/tools/cloudflare,https://buildiran.now/fa/tools/cloudflare
-cloudflare-dashboard,Cloudflare Dashboard,cloud,blocked,2,6,0,8,2026-12-05T23:17:00.195Z,https://dash.cloudflare.com/,https://buildiran.now/tools/cloudflare-dashboard,https://buildiran.now/fa/tools/cloudflare-dashboard
-vercel,Vercel,cloud,open,7,0,1,8,2026-12-05T23:17:16.473Z,https://vercel.com/,https://buildiran.now/tools/vercel,https://buildiran.now/fa/tools/vercel
+google-cloud-console,Google Cloud Console,cloud,blocked,0,8,0,8,2026-12-06T23:22:27.973Z,https://console.cloud.google.com/,https://buildiran.now/tools/google-cloud-console,https://buildiran.now/fa/tools/google-cloud-console
+microsoft-azure,Microsoft Azure,cloud,open,8,0,0,8,2026-12-06T23:22:38.610Z,https://azure.microsoft.com/,https://buildiran.now/tools/microsoft-azure,https://buildiran.now/fa/tools/microsoft-azure
+azure-portal,Azure Portal,cloud,open,8,0,0,8,2026-12-06T23:22:39.720Z,https://portal.azure.com/,https://buildiran.now/tools/azure-portal,https://buildiran.now/fa/tools/azure-portal
+cloudflare,Cloudflare,cloud,open,8,0,0,8,2026-12-06T23:23:23.811Z,https://www.cloudflare.com/,https://buildiran.now/tools/cloudflare,https://buildiran.now/fa/tools/cloudflare
+cloudflare-dashboard,Cloudflare Dashboard,cloud,open,1,7,0,8,2026-12-06T23:22:58.946Z,https://dash.cloudflare.com/,https://buildiran.now/tools/cloudflare-dashboard,https://buildiran.now/fa/tools/cloudflare-dashboard
+vercel,Vercel,cloud,open,7,0,1,8,2026-12-06T23:23:03.228Z,https://vercel.com/,https://buildiran.now/tools/vercel,https://buildiran.now/fa/tools/vercel
 netlify,Netlify,cloud,open,8,0,0,8,2026-12-05T23:17:02.070Z,https://www.netlify.com/,https://buildiran.now/tools/netlify,https://buildiran.now/fa/tools/netlify
 digitalocean,DigitalOcean,cloud,open,8,0,0,8,2026-12-05T23:17:02.331Z,https://www.digitalocean.com/,https://buildiran.now/tools/digitalocean,https://buildiran.now/fa/tools/digitalocean
-hetzner,Hetzner,cloud,open,8,0,0,8,2026-12-05T23:17:06.052Z,https://www.hetzner.com/,https://buildiran.now/tools/hetzner,https://buildiran.now/fa/tools/hetzner
+hetzner,Hetzner,cloud,open,8,0,0,8,2026-12-06T23:23:25.874Z,https://www.hetzner.com/,https://buildiran.now/tools/hetzner,https://buildiran.now/fa/tools/hetzner
 ovhcloud,OVHcloud,cloud,open,8,0,0,8,2026-12-05T23:17:06.198Z,https://www.ovhcloud.com/,https://buildiran.now/tools/ovhcloud,https://buildiran.now/fa/tools/ovhcloud
-linode,Linode,cloud,mixed,5,0,3,8,2026-12-05T23:17:27.205Z,https://www.linode.com/,https://buildiran.now/tools/linode,https://buildiran.now/fa/tools/linode
-vultr,Vultr,cloud,open,0,8,0,8,2026-12-05T23:17:08.286Z,https://www.vultr.com/,https://buildiran.now/tools/vultr,https://buildiran.now/fa/tools/vultr
+linode,Linode,cloud,open,6,0,2,8,2026-12-06T23:24:15.279Z,https://www.linode.com/,https://buildiran.now/tools/linode,https://buildiran.now/fa/tools/linode
+vultr,Vultr,cloud,open,0,8,0,8,2026-12-06T23:23:37.511Z,https://www.vultr.com/,https://buildiran.now/tools/vultr,https://buildiran.now/fa/tools/vultr
 render,Render,cloud,open,8,0,0,8,2026-12-05T23:17:11.986Z,https://render.com/,https://buildiran.now/tools/render,https://buildiran.now/fa/tools/render
-railway,Railway,cloud,open,8,0,0,8,2026-12-05T23:17:12.316Z,https://railway.com/,https://buildiran.now/tools/railway,https://buildiran.now/fa/tools/railway
-fly-io,Fly.io,cloud,open,8,0,0,8,2026-12-05T23:17:14.227Z,https://fly.io/,https://buildiran.now/tools/fly-io,https://buildiran.now/fa/tools/fly-io
+railway,Railway,cloud,open,8,0,0,8,2026-12-06T23:24:56.077Z,https://railway.com/,https://buildiran.now/tools/railway,https://buildiran.now/fa/tools/railway
+fly-io,Fly.io,cloud,open,8,0,0,8,2026-12-06T23:24:09.770Z,https://fly.io/,https://buildiran.now/tools/fly-io,https://buildiran.now/fa/tools/fly-io
 heroku,Heroku,cloud,open,8,0,0,8,2026-12-05T23:17:17.919Z,https://www.heroku.com/,https://buildiran.now/tools/heroku,https://buildiran.now/fa/tools/heroku
-supabase,Supabase,cloud,blocked,0,7,1,8,2026-12-05T23:17:34.029Z,https://supabase.com/,https://buildiran.now/tools/supabase,https://buildiran.now/fa/tools/supabase
-firebase,Firebase,cloud,blocked,0,8,0,8,2026-12-05T23:17:20.164Z,https://firebase.google.com/,https://buildiran.now/tools/firebase,https://buildiran.now/fa/tools/firebase
-firebase-console,Firebase Console,cloud,blocked,0,8,0,8,2026-12-05T23:17:22.413Z,https://console.firebase.google.com/,https://buildiran.now/tools/firebase-console,https://buildiran.now/fa/tools/firebase-console
-mongodb,MongoDB,cloud,open,6,1,1,8,2026-12-05T23:17:39.785Z,https://www.mongodb.com/,https://buildiran.now/tools/mongodb,https://buildiran.now/fa/tools/mongodb
+supabase,Supabase,cloud,blocked,0,6,2,8,2026-12-06T23:24:38.879Z,https://supabase.com/,https://buildiran.now/tools/supabase,https://buildiran.now/fa/tools/supabase
+firebase,Firebase,cloud,blocked,0,7,1,8,2026-12-06T23:24:27.281Z,https://firebase.google.com/,https://buildiran.now/tools/firebase,https://buildiran.now/fa/tools/firebase
+firebase-console,Firebase Console,cloud,blocked,0,8,0,8,2026-12-06T23:24:48.065Z,https://console.firebase.google.com/,https://buildiran.now/tools/firebase-console,https://buildiran.now/fa/tools/firebase-console
+mongodb,MongoDB,cloud,open,6,1,1,8,2026-12-06T23:25:06.954Z,https://www.mongodb.com/,https://buildiran.now/tools/mongodb,https://buildiran.now/fa/tools/mongodb
 neon,Neon,cloud,blocked,0,8,0,8,2026-12-05T23:17:26.159Z,https://neon.tech/,https://buildiran.now/tools/neon,https://buildiran.now/fa/tools/neon
-planetscale,PlanetScale,cloud,open,8,0,0,8,2026-12-05T23:17:28.382Z,https://planetscale.com/,https://buildiran.now/tools/planetscale,https://buildiran.now/fa/tools/planetscale
-redis,Redis,cloud,blocked,0,8,0,8,2026-12-05T23:17:32.088Z,https://redis.io/,https://buildiran.now/tools/redis,https://buildiran.now/fa/tools/redis
+planetscale,PlanetScale,cloud,open,8,0,0,8,2026-12-06T23:25:00.331Z,https://planetscale.com/,https://buildiran.now/tools/planetscale,https://buildiran.now/fa/tools/planetscale
+redis,Redis,cloud,blocked,0,8,0,8,2026-12-06T23:25:12.110Z,https://redis.io/,https://buildiran.now/tools/redis,https://buildiran.now/fa/tools/redis
 oracle-cloud,Oracle Cloud,cloud,blocked,0,8,0,8,2026-12-05T23:17:33.280Z,https://www.oracle.com/cloud/,https://buildiran.now/tools/oracle-cloud,https://buildiran.now/fa/tools/oracle-cloud
-ibm-cloud,IBM Cloud,cloud,open,8,0,0,8,2026-12-05T23:17:34.426Z,https://www.ibm.com/cloud,https://buildiran.now/tools/ibm-cloud,https://buildiran.now/fa/tools/ibm-cloud
-alibaba-cloud,Alibaba Cloud,cloud,open,8,0,0,8,2026-12-05T23:17:38.302Z,https://www.alibabacloud.com/,https://buildiran.now/tools/alibaba-cloud,https://buildiran.now/fa/tools/alibaba-cloud
-scaleway,Scaleway,cloud,inconclusive,5,2,1,8,2026-12-05T23:17:58.847Z,https://www.scaleway.com/,https://buildiran.now/tools/scaleway,https://buildiran.now/fa/tools/scaleway
-backblaze,Backblaze,cloud,blocked,0,8,0,8,2026-12-05T23:17:40.036Z,https://www.backblaze.com/,https://buildiran.now/tools/backblaze,https://buildiran.now/fa/tools/backblaze
+ibm-cloud,IBM Cloud,cloud,open,8,0,0,8,2026-12-06T23:25:15.809Z,https://www.ibm.com/cloud,https://buildiran.now/tools/ibm-cloud,https://buildiran.now/fa/tools/ibm-cloud
+alibaba-cloud,Alibaba Cloud,cloud,open,8,0,0,8,2026-12-06T23:25:19.404Z,https://www.alibabacloud.com/,https://buildiran.now/tools/alibaba-cloud,https://buildiran.now/fa/tools/alibaba-cloud
+scaleway,Scaleway,cloud,open,0,7,1,8,2026-12-06T23:25:44.708Z,https://www.scaleway.com/,https://buildiran.now/tools/scaleway,https://buildiran.now/fa/tools/scaleway
+backblaze,Backblaze,cloud,blocked,0,8,0,8,2026-12-06T23:26:31.096Z,https://www.backblaze.com/,https://buildiran.now/tools/backblaze,https://buildiran.now/fa/tools/backblaze
 github,GitHub,dev,open,8,0,0,8,2026-12-05T23:17:40.349Z,https://github.com/,https://buildiran.now/tools/github,https://buildiran.now/fa/tools/github
 github-raw-files,GitHub raw files,dev,open,8,0,0,8,2026-12-05T23:17:44.226Z,https://raw.githubusercontent.com/github/gitignore/main/Node.gitignore,https://buildiran.now/tools/github-raw-files,https://buildiran.now/fa/tools/github-raw-files
-gitlab,GitLab,dev,blocked,0,8,0,8,2026-12-05T23:17:45.718Z,https://gitlab.com/,https://buildiran.now/tools/gitlab,https://buildiran.now/fa/tools/gitlab
-bitbucket,Bitbucket,dev,unreachable,0,0,8,8,2026-12-05T23:17:55.765Z,https://bitbucket.org/,https://buildiran.now/tools/bitbucket,https://buildiran.now/fa/tools/bitbucket
-npm-registry,npm registry,dev,open,8,0,0,8,2026-12-05T23:17:46.313Z,https://registry.npmjs.org/react/latest,https://buildiran.now/tools/npm-registry,https://buildiran.now/fa/tools/npm-registry
+gitlab,GitLab,dev,blocked,0,8,0,8,2026-12-06T23:26:01.635Z,https://gitlab.com/,https://buildiran.now/tools/gitlab,https://buildiran.now/fa/tools/gitlab
+bitbucket,Bitbucket,dev,unreachable,0,0,8,8,2026-12-06T23:26:21.405Z,https://bitbucket.org/,https://buildiran.now/tools/bitbucket,https://buildiran.now/fa/tools/bitbucket
+npm-registry,npm registry,dev,open,8,0,0,8,2026-12-06T23:26:25.034Z,https://registry.npmjs.org/react/latest,https://buildiran.now/tools/npm-registry,https://buildiran.now/fa/tools/npm-registry
 npm-website,npm website,dev,open,7,1,0,8,2026-12-05T23:17:50.208Z,https://www.npmjs.com/,https://buildiran.now/tools/npm-website,https://buildiran.now/fa/tools/npm-website
-pypi,PyPI,dev,open,8,0,0,8,2026-12-05T23:17:51.837Z,https://pypi.org/,https://buildiran.now/tools/pypi,https://buildiran.now/fa/tools/pypi
-docker,Docker,dev,open,7,1,0,8,2026-12-05T23:17:52.286Z,https://www.docker.com/,https://buildiran.now/tools/docker,https://buildiran.now/fa/tools/docker
-docker-hub,Docker Hub,dev,blocked,0,8,0,8,2026-12-05T23:17:56.170Z,https://hub.docker.com/,https://buildiran.now/tools/docker-hub,https://buildiran.now/fa/tools/docker-hub
-docker-registry,Docker registry,dev,inconclusive,0,8,0,8,2026-12-05T23:17:57.949Z,https://registry-1.docker.io/v2/,https://buildiran.now/tools/docker-registry,https://buildiran.now/fa/tools/docker-registry
-maven-central,Maven Central,dev,open,8,0,0,8,2026-12-05T23:17:58.269Z,https://repo1.maven.org/maven2/,https://buildiran.now/tools/maven-central,https://buildiran.now/fa/tools/maven-central
-go-module-proxy,Go module proxy,dev,open,8,0,0,8,2026-12-05T23:18:01.735Z,https://proxy.golang.org/,https://buildiran.now/tools/go-module-proxy,https://buildiran.now/fa/tools/go-module-proxy
-go,Go,dev,open,7,0,1,8,2026-12-05T23:18:24.300Z,https://go.dev/,https://buildiran.now/tools/go,https://buildiran.now/fa/tools/go
+pypi,PyPI,dev,open,8,0,0,8,2026-12-06T23:26:51.002Z,https://pypi.org/,https://buildiran.now/tools/pypi,https://buildiran.now/fa/tools/pypi
+docker,Docker,dev,open,7,1,0,8,2026-12-06T23:26:38.647Z,https://www.docker.com/,https://buildiran.now/tools/docker,https://buildiran.now/fa/tools/docker
+docker-hub,Docker Hub,dev,blocked,0,8,0,8,2026-12-06T23:26:41.713Z,https://hub.docker.com/,https://buildiran.now/tools/docker-hub,https://buildiran.now/fa/tools/docker-hub
+docker-registry,Docker registry,dev,inconclusive,0,8,0,8,2026-12-06T23:27:06.347Z,https://registry-1.docker.io/v2/,https://buildiran.now/tools/docker-registry,https://buildiran.now/fa/tools/docker-registry
+maven-central,Maven Central,dev,open,8,0,0,8,2026-12-06T23:26:56.453Z,https://repo1.maven.org/maven2/,https://buildiran.now/tools/maven-central,https://buildiran.now/fa/tools/maven-central
+go-module-proxy,Go module proxy,dev,open,8,0,0,8,2026-12-06T23:26:55.641Z,https://proxy.golang.org/,https://buildiran.now/tools/go-module-proxy,https://buildiran.now/fa/tools/go-module-proxy
+go,Go,dev,open,8,0,0,8,2026-12-06T23:27:13.781Z,https://go.dev/,https://buildiran.now/tools/go,https://buildiran.now/fa/tools/go
 crates-io,crates.io,dev,open,0,0,1,8,2026-12-05T23:18:19.691Z,https://crates.io/,https://buildiran.now/tools/crates-io,https://buildiran.now/fa/tools/crates-io
 rubygems,RubyGems,dev,open,7,0,1,8,2026-12-05T23:18:20.089Z,https://rubygems.org/,https://buildiran.now/tools/rubygems,https://buildiran.now/fa/tools/rubygems
-packagist,Packagist,dev,open,7,0,1,8,2026-12-05T23:18:23.866Z,https://packagist.org/,https://buildiran.now/tools/packagist,https://buildiran.now/fa/tools/packagist
+packagist,Packagist,dev,open,7,0,1,8,2026-12-06T23:27:30.168Z,https://packagist.org/,https://buildiran.now/tools/packagist,https://buildiran.now/fa/tools/packagist
 nuget,NuGet,dev,open,8,0,0,8,2026-12-05T23:18:11.004Z,https://www.nuget.org/,https://buildiran.now/tools/nuget,https://buildiran.now/fa/tools/nuget
-homebrew,Homebrew,dev,open,7,0,1,8,2026-12-05T23:18:32.942Z,https://brew.sh/,https://buildiran.now/tools/homebrew,https://buildiran.now/fa/tools/homebrew
-android-developers,Android Developers,dev,blocked,0,8,0,8,2026-12-05T23:18:25.629Z,https://developer.android.com/,https://buildiran.now/tools/android-developers,https://buildiran.now/fa/tools/android-developers
+homebrew,Homebrew,dev,open,7,0,1,8,2026-12-06T23:28:26.667Z,https://brew.sh/,https://buildiran.now/tools/homebrew,https://buildiran.now/fa/tools/homebrew
+android-developers,Android Developers,dev,blocked,0,8,0,8,2026-12-06T23:27:52.467Z,https://developer.android.com/,https://buildiran.now/tools/android-developers,https://buildiran.now/fa/tools/android-developers
 google-maven,Google Maven,dev,mixed,0,0,0,8,2026-12-05T23:18:26.040Z,https://dl.google.com/dl/android/maven2/master-index.xml,https://buildiran.now/tools/google-maven,https://buildiran.now/fa/tools/google-maven
-flutter,Flutter,dev,open,6,0,2,8,2026-12-05T23:18:45.837Z,https://flutter.dev/,https://buildiran.now/tools/flutter,https://buildiran.now/fa/tools/flutter
-pub-dev,pub.dev,dev,blocked,0,8,0,8,2026-12-05T23:18:30.242Z,https://pub.dev/,https://buildiran.now/tools/pub-dev,https://buildiran.now/fa/tools/pub-dev
-kotlin,Kotlin,dev,open,8,0,0,8,2026-12-05T23:18:31.634Z,https://kotlinlang.org/,https://buildiran.now/tools/kotlin,https://buildiran.now/fa/tools/kotlin
-jetbrains,JetBrains,dev,open,8,0,0,8,2026-12-05T23:18:31.980Z,https://www.jetbrains.com/,https://buildiran.now/tools/jetbrains,https://buildiran.now/fa/tools/jetbrains
-visual-studio-code,Visual Studio Code,dev,open,8,0,0,8,2026-12-05T23:18:36.253Z,https://code.visualstudio.com/,https://buildiran.now/tools/visual-studio-code,https://buildiran.now/fa/tools/visual-studio-code
-vs-code-marketplace,VS Code Marketplace,dev,open,8,0,0,8,2026-12-05T23:18:37.664Z,https://marketplace.visualstudio.com/,https://buildiran.now/tools/vs-code-marketplace,https://buildiran.now/fa/tools/vs-code-marketplace
+flutter,Flutter,dev,open,6,0,2,8,2026-12-06T23:28:58.801Z,https://flutter.dev/,https://buildiran.now/tools/flutter,https://buildiran.now/fa/tools/flutter
+pub-dev,pub.dev,dev,blocked,0,8,0,8,2026-12-06T23:29:18.748Z,https://pub.dev/,https://buildiran.now/tools/pub-dev,https://buildiran.now/fa/tools/pub-dev
+kotlin,Kotlin,dev,open,8,0,0,8,2026-12-06T23:29:21.083Z,https://kotlinlang.org/,https://buildiran.now/tools/kotlin,https://buildiran.now/fa/tools/kotlin
+jetbrains,JetBrains,dev,open,8,0,0,8,2026-12-06T23:29:17.778Z,https://www.jetbrains.com/,https://buildiran.now/tools/jetbrains,https://buildiran.now/fa/tools/jetbrains
+visual-studio-code,Visual Studio Code,dev,open,8,0,0,8,2026-12-06T23:29:47.408Z,https://code.visualstudio.com/,https://buildiran.now/tools/visual-studio-code,https://buildiran.now/fa/tools/visual-studio-code
+vs-code-marketplace,VS Code Marketplace,dev,open,8,0,0,8,2026-12-06T23:29:55.360Z,https://marketplace.visualstudio.com/,https://buildiran.now/tools/vs-code-marketplace,https://buildiran.now/fa/tools/vs-code-marketplace
 stack-overflow,Stack Overflow,dev,open,8,0,0,8,2026-12-05T23:18:37.921Z,https://stackoverflow.com/,https://buildiran.now/tools/stack-overflow,https://buildiran.now/fa/tools/stack-overflow
-mdn,MDN,dev,open,7,0,1,8,2026-12-05T23:18:54.757Z,https://developer.mozilla.org/,https://buildiran.now/tools/mdn,https://buildiran.now/fa/tools/mdn
-node-js,Node.js,dev,open,8,0,0,8,2026-12-05T23:18:42.227Z,https://nodejs.org/,https://buildiran.now/tools/node-js,https://buildiran.now/fa/tools/node-js
-python,Python,dev,open,7,0,1,8,2026-12-05T23:18:59.547Z,https://www.python.org/,https://buildiran.now/tools/python,https://buildiran.now/fa/tools/python
-rust,Rust,dev,open,7,0,1,8,2026-12-05T23:18:59.693Z,https://www.rust-lang.org/,https://buildiran.now/tools/rust,https://buildiran.now/fa/tools/rust
-tensorflow,TensorFlow,dev,blocked,0,8,0,8,2026-12-05T23:18:48.309Z,https://www.tensorflow.org/,https://buildiran.now/tools/tensorflow,https://buildiran.now/fa/tools/tensorflow
-pytorch,PyTorch,dev,open,7,1,0,8,2026-12-05T23:18:51.978Z,https://pytorch.org/,https://buildiran.now/tools/pytorch,https://buildiran.now/fa/tools/pytorch
-postman,Postman,dev,open,8,0,0,8,2026-12-05T23:18:54.254Z,https://www.postman.com/,https://buildiran.now/tools/postman,https://buildiran.now/fa/tools/postman
-sentry,Sentry,dev,blocked,0,8,0,8,2026-12-05T23:18:57.923Z,https://sentry.io/,https://buildiran.now/tools/sentry,https://buildiran.now/fa/tools/sentry
-datadog,Datadog,dev,open,8,0,0,8,2026-12-05T23:19:00.213Z,https://www.datadoghq.com/,https://buildiran.now/tools/datadog,https://buildiran.now/fa/tools/datadog
-grafana,Grafana,dev,open,8,0,0,8,2026-12-05T23:19:00.693Z,https://grafana.com/,https://buildiran.now/tools/grafana,https://buildiran.now/fa/tools/grafana
-elastic,Elastic,dev,open,7,0,1,8,2026-12-05T23:19:19.931Z,https://www.elastic.co/,https://buildiran.now/tools/elastic,https://buildiran.now/fa/tools/elastic
-terraform,Terraform,dev,open,7,0,1,8,2026-12-05T23:19:21.532Z,https://developer.hashicorp.com/terraform,https://buildiran.now/tools/terraform,https://buildiran.now/fa/tools/terraform
-kubernetes,Kubernetes,dev,open,8,0,0,8,2026-12-05T23:19:05.845Z,https://kubernetes.io/,https://buildiran.now/tools/kubernetes,https://buildiran.now/fa/tools/kubernetes
-ubuntu,Ubuntu,dev,open,8,0,0,8,2026-12-05T23:19:06.324Z,https://ubuntu.com/,https://buildiran.now/tools/ubuntu,https://buildiran.now/fa/tools/ubuntu
-unity,Unity,dev,blocked,1,6,1,8,2026-12-05T23:19:25.755Z,https://unity.com/,https://buildiran.now/tools/unity,https://buildiran.now/fa/tools/unity
-unreal-engine,Unreal Engine,dev,open,7,1,0,8,2026-12-05T23:19:11.844Z,https://www.unrealengine.com/,https://buildiran.now/tools/unreal-engine,https://buildiran.now/fa/tools/unreal-engine
-oracle-java,Oracle Java,dev,blocked,0,8,0,8,2026-12-05T23:19:12.478Z,https://www.oracle.com/java/,https://buildiran.now/tools/oracle-java,https://buildiran.now/fa/tools/oracle-java
+mdn,MDN,dev,open,7,0,1,8,2026-12-06T23:30:09.427Z,https://developer.mozilla.org/,https://buildiran.now/tools/mdn,https://buildiran.now/fa/tools/mdn
+node-js,Node.js,dev,open,8,0,0,8,2026-12-06T23:29:48.031Z,https://nodejs.org/,https://buildiran.now/tools/node-js,https://buildiran.now/fa/tools/node-js
+python,Python,dev,open,7,0,1,8,2026-12-06T23:31:40.760Z,https://www.python.org/,https://buildiran.now/tools/python,https://buildiran.now/fa/tools/python
+rust,Rust,dev,open,7,0,1,8,2026-12-06T23:30:21.923Z,https://www.rust-lang.org/,https://buildiran.now/tools/rust,https://buildiran.now/fa/tools/rust
+tensorflow,TensorFlow,dev,blocked,0,8,0,8,2026-12-06T23:30:18.074Z,https://www.tensorflow.org/,https://buildiran.now/tools/tensorflow,https://buildiran.now/fa/tools/tensorflow
+pytorch,PyTorch,dev,open,7,1,0,8,2026-12-06T23:30:07.896Z,https://pytorch.org/,https://buildiran.now/tools/pytorch,https://buildiran.now/fa/tools/pytorch
+postman,Postman,dev,open,8,0,0,8,2026-12-06T23:30:19.093Z,https://www.postman.com/,https://buildiran.now/tools/postman,https://buildiran.now/fa/tools/postman
+sentry,Sentry,dev,blocked,0,8,0,8,2026-12-06T23:30:24.909Z,https://sentry.io/,https://buildiran.now/tools/sentry,https://buildiran.now/fa/tools/sentry
+datadog,Datadog,dev,open,7,0,1,8,2026-12-06T23:30:45.019Z,https://www.datadoghq.com/,https://buildiran.now/tools/datadog,https://buildiran.now/fa/tools/datadog
+grafana,Grafana,dev,open,8,0,0,8,2026-12-06T23:30:29.378Z,https://grafana.com/,https://buildiran.now/tools/grafana,https://buildiran.now/fa/tools/grafana
+elastic,Elastic,dev,open,7,0,1,8,2026-12-06T23:30:56.377Z,https://www.elastic.co/,https://buildiran.now/tools/elastic,https://buildiran.now/fa/tools/elastic
+terraform,Terraform,dev,open,7,0,1,8,2026-12-06T23:30:46.751Z,https://developer.hashicorp.com/terraform,https://buildiran.now/tools/terraform,https://buildiran.now/fa/tools/terraform
+kubernetes,Kubernetes,dev,open,8,0,0,8,2026-12-06T23:31:03.902Z,https://kubernetes.io/,https://buildiran.now/tools/kubernetes,https://buildiran.now/fa/tools/kubernetes
+ubuntu,Ubuntu,dev,open,8,0,0,8,2026-12-06T23:30:59.184Z,https://ubuntu.com/,https://buildiran.now/tools/ubuntu,https://buildiran.now/fa/tools/ubuntu
+unity,Unity,dev,mixed,4,3,1,8,2026-12-06T23:31:11.304Z,https://unity.com/,https://buildiran.now/tools/unity,https://buildiran.now/fa/tools/unity
+unreal-engine,Unreal Engine,dev,open,7,1,0,8,2026-12-06T23:31:14.696Z,https://www.unrealengine.com/,https://buildiran.now/tools/unreal-engine,https://buildiran.now/fa/tools/unreal-engine
+oracle-java,Oracle Java,dev,blocked,0,8,0,8,2026-12-06T23:31:33.743Z,https://www.oracle.com/java/,https://buildiran.now/tools/oracle-java,https://buildiran.now/fa/tools/oracle-java
 nvidia-developer,Nvidia Developer,dev,mixed,3,4,1,8,2026-12-05T23:19:33.610Z,https://developer.nvidia.com/,https://buildiran.now/tools/nvidia-developer,https://buildiran.now/fa/tools/nvidia-developer
-intel,Intel,dev,mixed,0,0,0,8,2026-12-05T23:19:18.513Z,https://www.intel.com/,https://buildiran.now/tools/intel,https://buildiran.now/fa/tools/intel
-apple-developer,Apple Developer,dev,open,8,0,0,8,2026-12-05T23:19:24.484Z,https://developer.apple.com/,https://buildiran.now/tools/apple-developer,https://buildiran.now/fa/tools/apple-developer
-app-store-connect,App Store Connect,dev,open,7,0,1,8,2026-12-05T23:19:38.609Z,https://appstoreconnect.apple.com/,https://buildiran.now/tools/app-store-connect,https://buildiran.now/fa/tools/app-store-connect
+intel,Intel,dev,mixed,0,0,1,8,2026-12-06T23:31:50.275Z,https://www.intel.com/,https://buildiran.now/tools/intel,https://buildiran.now/fa/tools/intel
+apple-developer,Apple Developer,dev,open,8,0,0,8,2026-12-06T23:31:37.066Z,https://developer.apple.com/,https://buildiran.now/tools/apple-developer,https://buildiran.now/fa/tools/apple-developer
+app-store-connect,App Store Connect,dev,open,8,0,0,8,2026-12-06T23:31:43.797Z,https://appstoreconnect.apple.com/,https://buildiran.now/tools/app-store-connect,https://buildiran.now/fa/tools/app-store-connect
 google-play-console,Google Play Console,dev,blocked,0,8,0,8,2026-12-05T23:19:27.485Z,https://play.google.com/console/,https://buildiran.now/tools/google-play-console,https://buildiran.now/fa/tools/google-play-console
-google-play,Google Play,dev,open,8,0,0,8,2026-12-05T23:19:30.588Z,https://play.google.com/store,https://buildiran.now/tools/google-play,https://buildiran.now/fa/tools/google-play
-chrome-web-store,Chrome Web Store,dev,open,8,0,0,8,2026-12-05T23:19:31.724Z,https://chromewebstore.google.com/,https://buildiran.now/tools/chrome-web-store,https://buildiran.now/fa/tools/chrome-web-store
-expo,Expo,dev,open,8,0,0,8,2026-12-05T23:19:33.443Z,https://expo.dev/,https://buildiran.now/tools/expo,https://buildiran.now/fa/tools/expo
-twilio,Twilio,dev,blocked,2,6,0,8,2026-12-05T23:19:36.716Z,https://www.twilio.com/,https://buildiran.now/tools/twilio,https://buildiran.now/fa/tools/twilio
-sendgrid,SendGrid,dev,open,8,0,0,8,2026-12-05T23:19:37.703Z,https://sendgrid.com/,https://buildiran.now/tools/sendgrid,https://buildiran.now/fa/tools/sendgrid
-mailgun,Mailgun,dev,open,8,0,0,8,2026-12-05T23:19:39.505Z,https://www.mailgun.com/,https://buildiran.now/tools/mailgun,https://buildiran.now/fa/tools/mailgun
-resend,Resend,dev,open,7,0,1,8,2026-12-05T23:19:55.499Z,https://resend.com/,https://buildiran.now/tools/resend,https://buildiran.now/fa/tools/resend
-algolia,Algolia,dev,blocked,0,8,0,8,2026-12-05T23:19:42.668Z,https://www.algolia.com/,https://buildiran.now/tools/algolia,https://buildiran.now/fa/tools/algolia
+google-play,Google Play,dev,open,8,0,0,8,2026-12-06T23:32:42.502Z,https://play.google.com/store,https://buildiran.now/tools/google-play,https://buildiran.now/fa/tools/google-play
+chrome-web-store,Chrome Web Store,dev,open,8,0,0,8,2026-12-06T23:31:58.050Z,https://chromewebstore.google.com/,https://buildiran.now/tools/chrome-web-store,https://buildiran.now/fa/tools/chrome-web-store
+expo,Expo,dev,open,8,0,0,8,2026-12-06T23:32:33.988Z,https://expo.dev/,https://buildiran.now/tools/expo,https://buildiran.now/fa/tools/expo
+twilio,Twilio,dev,blocked,2,6,0,8,2026-12-06T23:32:00.315Z,https://www.twilio.com/,https://buildiran.now/tools/twilio,https://buildiran.now/fa/tools/twilio
+sendgrid,SendGrid,dev,open,8,0,0,8,2026-12-06T23:32:20.435Z,https://sendgrid.com/,https://buildiran.now/tools/sendgrid,https://buildiran.now/fa/tools/sendgrid
+mailgun,Mailgun,dev,open,8,0,0,8,2026-12-06T23:32:14.561Z,https://www.mailgun.com/,https://buildiran.now/tools/mailgun,https://buildiran.now/fa/tools/mailgun
+resend,Resend,dev,open,7,0,1,8,2026-12-06T23:33:03.412Z,https://resend.com/,https://buildiran.now/tools/resend,https://buildiran.now/fa/tools/resend
+algolia,Algolia,dev,blocked,0,8,0,8,2026-12-06T23:33:14.060Z,https://www.algolia.com/,https://buildiran.now/tools/algolia,https://buildiran.now/fa/tools/algolia
 auth0,Auth0,dev,blocked,0,8,0,8,2026-12-05T23:19:43.650Z,https://auth0.com/,https://buildiran.now/tools/auth0,https://buildiran.now/fa/tools/auth0
-clerk,Clerk,dev,open,8,0,0,8,2026-12-05T23:19:44.594Z,https://clerk.com/,https://buildiran.now/tools/clerk,https://buildiran.now/fa/tools/clerk
-mapbox,Mapbox,dev,open,7,0,1,8,2026-12-05T23:20:07.862Z,https://www.mapbox.com/,https://buildiran.now/tools/mapbox,https://buildiran.now/fa/tools/mapbox
-google-maps-platform,Google Maps Platform,dev,blocked,0,8,0,8,2026-12-05T23:19:48.594Z,https://developers.google.com/maps,https://buildiran.now/tools/google-maps-platform,https://buildiran.now/fa/tools/google-maps-platform
+clerk,Clerk,dev,open,8,0,0,8,2026-12-06T23:32:46.445Z,https://clerk.com/,https://buildiran.now/tools/clerk,https://buildiran.now/fa/tools/clerk
+mapbox,Mapbox,dev,open,7,0,1,8,2026-12-06T23:33:18.317Z,https://www.mapbox.com/,https://buildiran.now/tools/mapbox,https://buildiran.now/fa/tools/mapbox
+google-maps-platform,Google Maps Platform,dev,blocked,0,8,0,8,2026-12-06T23:33:04.591Z,https://developers.google.com/maps,https://buildiran.now/tools/google-maps-platform,https://buildiran.now/fa/tools/google-maps-platform
 google-analytics,Google Analytics,dev,open,8,0,0,8,2026-12-05T23:19:49.611Z,https://analytics.google.com/,https://buildiran.now/tools/google-analytics,https://buildiran.now/fa/tools/google-analytics
 google-search-console,Google Search Console,dev,open,8,0,0,8,2026-12-05T23:19:50.541Z,https://search.google.com/search-console/about,https://buildiran.now/tools/google-search-console,https://buildiran.now/fa/tools/google-search-console
-posthog,PostHog,dev,open,7,0,1,8,2026-12-05T23:20:10.666Z,https://posthog.com/,https://buildiran.now/tools/posthog,https://buildiran.now/fa/tools/posthog
-figma,Figma,design,open,8,0,0,8,2026-12-05T23:19:55.751Z,https://www.figma.com/,https://buildiran.now/tools/figma,https://buildiran.now/fa/tools/figma
-canva,Canva,design,open,7,1,0,8,2026-12-05T23:19:56.497Z,https://www.canva.com/,https://buildiran.now/tools/canva,https://buildiran.now/fa/tools/canva
+posthog,PostHog,dev,open,7,0,1,8,2026-12-06T23:35:11.643Z,https://posthog.com/,https://buildiran.now/tools/posthog,https://buildiran.now/fa/tools/posthog
+figma,Figma,design,open,8,0,0,8,2026-12-06T23:33:28.460Z,https://www.figma.com/,https://buildiran.now/tools/figma,https://buildiran.now/fa/tools/figma
+canva,Canva,design,open,7,1,0,8,2026-12-06T23:33:46.589Z,https://www.canva.com/,https://buildiran.now/tools/canva,https://buildiran.now/fa/tools/canva
 adobe,Adobe,design,open,6,1,1,8,2026-12-05T23:20:20.726Z,https://www.adobe.com/,https://buildiran.now/tools/adobe,https://buildiran.now/fa/tools/adobe
-adobe-creative-cloud,Adobe Creative Cloud,design,open,7,1,0,8,2026-12-05T23:20:02.025Z,https://creativecloud.adobe.com/,https://buildiran.now/tools/adobe-creative-cloud,https://buildiran.now/fa/tools/adobe-creative-cloud
-framer,Framer,design,open,8,0,0,8,2026-12-05T23:20:02.972Z,https://www.framer.com/,https://buildiran.now/tools/framer,https://buildiran.now/fa/tools/framer
+adobe-creative-cloud,Adobe Creative Cloud,design,mixed,4,4,0,8,2026-12-06T23:33:49.883Z,https://creativecloud.adobe.com/,https://buildiran.now/tools/adobe-creative-cloud,https://buildiran.now/fa/tools/adobe-creative-cloud
+framer,Framer,design,open,8,0,0,8,2026-12-06T23:33:59.873Z,https://www.framer.com/,https://buildiran.now/tools/framer,https://buildiran.now/fa/tools/framer
 webflow,Webflow,design,open,8,0,0,8,2026-12-05T23:20:08.595Z,https://webflow.com/,https://buildiran.now/tools/webflow,https://buildiran.now/fa/tools/webflow
 sketch,Sketch,design,open,7,0,1,8,2026-12-05T23:20:22.233Z,https://www.sketch.com/,https://buildiran.now/tools/sketch,https://buildiran.now/fa/tools/sketch
-miro,Miro,design,blocked,1,7,0,8,2026-12-05T23:20:13.903Z,https://miro.com/,https://buildiran.now/tools/miro,https://buildiran.now/fa/tools/miro
+miro,Miro,design,blocked,0,7,1,8,2026-12-06T23:35:11.221Z,https://miro.com/,https://buildiran.now/tools/miro,https://buildiran.now/fa/tools/miro
 notion,Notion,design,blocked,0,8,0,8,2026-12-05T23:20:14.603Z,https://www.notion.so/,https://buildiran.now/tools/notion,https://buildiran.now/fa/tools/notion
-slack,Slack,design,open,7,0,1,8,2026-12-05T23:20:32.529Z,https://slack.com/,https://buildiran.now/tools/slack,https://buildiran.now/fa/tools/slack
-trello,Trello,design,blocked,2,6,0,8,2026-12-05T23:20:19.981Z,https://trello.com/,https://buildiran.now/tools/trello,https://buildiran.now/fa/tools/trello
-atlassian,Atlassian,design,open,8,0,0,8,2026-12-05T23:20:20.582Z,https://www.atlassian.com/,https://buildiran.now/tools/atlassian,https://buildiran.now/fa/tools/atlassian
-asana,Asana,design,open,8,0,0,8,2026-12-05T23:20:26.303Z,https://asana.com/,https://buildiran.now/tools/asana,https://buildiran.now/fa/tools/asana
-linear,Linear,design,open,8,0,0,8,2026-12-05T23:20:26.523Z,https://linear.app/,https://buildiran.now/tools/linear,https://buildiran.now/fa/tools/linear
-clickup,ClickUp,design,open,7,0,1,8,2026-12-05T23:20:45.789Z,https://clickup.com/,https://buildiran.now/tools/clickup,https://buildiran.now/fa/tools/clickup
-airtable,Airtable,design,open,8,0,0,8,2026-12-05T23:20:28.317Z,https://www.airtable.com/,https://buildiran.now/tools/airtable,https://buildiran.now/fa/tools/airtable
-zoom,Zoom,design,open,8,0,0,8,2026-12-05T23:20:32.353Z,https://zoom.us/,https://buildiran.now/tools/zoom,https://buildiran.now/fa/tools/zoom
-google-meet,Google Meet,design,open,8,0,0,8,2026-12-05T23:20:32.638Z,https://meet.google.com/,https://buildiran.now/tools/google-meet,https://buildiran.now/fa/tools/google-meet
-microsoft-teams,Microsoft Teams,design,open,8,0,0,8,2026-12-05T23:20:34.317Z,https://teams.microsoft.com/,https://buildiran.now/tools/microsoft-teams,https://buildiran.now/fa/tools/microsoft-teams
-google-workspace,Google Workspace,design,open,8,0,0,8,2026-12-05T23:20:38.381Z,https://workspace.google.com/,https://buildiran.now/tools/google-workspace,https://buildiran.now/fa/tools/google-workspace
+slack,Slack,design,open,8,0,0,8,2026-12-06T23:35:15.922Z,https://slack.com/,https://buildiran.now/tools/slack,https://buildiran.now/fa/tools/slack
+trello,Trello,design,blocked,2,6,0,8,2026-12-06T23:35:17.914Z,https://trello.com/,https://buildiran.now/tools/trello,https://buildiran.now/fa/tools/trello
+atlassian,Atlassian,design,open,8,0,0,8,2026-12-06T23:35:33.994Z,https://www.atlassian.com/,https://buildiran.now/tools/atlassian,https://buildiran.now/fa/tools/atlassian
+asana,Asana,design,open,8,0,0,8,2026-12-06T23:35:46.691Z,https://asana.com/,https://buildiran.now/tools/asana,https://buildiran.now/fa/tools/asana
+linear,Linear,design,open,8,0,0,8,2026-12-06T23:35:28.648Z,https://linear.app/,https://buildiran.now/tools/linear,https://buildiran.now/fa/tools/linear
+clickup,ClickUp,design,open,8,0,0,8,2026-12-06T23:35:31.441Z,https://clickup.com/,https://buildiran.now/tools/clickup,https://buildiran.now/fa/tools/clickup
+airtable,Airtable,design,open,8,0,0,8,2026-12-06T23:35:35.526Z,https://www.airtable.com/,https://buildiran.now/tools/airtable,https://buildiran.now/fa/tools/airtable
+zoom,Zoom,design,open,8,0,0,8,2026-12-06T23:39:05.989Z,https://zoom.us/,https://buildiran.now/tools/zoom,https://buildiran.now/fa/tools/zoom
+google-meet,Google Meet,design,open,8,0,0,8,2026-12-06T23:35:44.586Z,https://meet.google.com/,https://buildiran.now/tools/google-meet,https://buildiran.now/fa/tools/google-meet
+microsoft-teams,Microsoft Teams,design,open,8,0,0,8,2026-12-06T23:35:51.833Z,https://teams.microsoft.com/,https://buildiran.now/tools/microsoft-teams,https://buildiran.now/fa/tools/microsoft-teams
+google-workspace,Google Workspace,design,open,8,0,0,8,2026-12-06T23:39:14.585Z,https://workspace.google.com/,https://buildiran.now/tools/google-workspace,https://buildiran.now/fa/tools/google-workspace
 google-docs,Google Docs,design,open,8,0,0,8,2026-12-05T23:20:38.554Z,https://docs.google.com/,https://buildiran.now/tools/google-docs,https://buildiran.now/fa/tools/google-docs
 google-drive,Google Drive,design,open,8,0,0,8,2026-12-05T23:20:38.717Z,https://drive.google.com/,https://buildiran.now/tools/google-drive,https://buildiran.now/fa/tools/google-drive
 gmail,Gmail,design,open,8,0,0,8,2026-12-05T23:20:40.270Z,https://mail.google.com/,https://buildiran.now/tools/gmail,https://buildiran.now/fa/tools/gmail
-microsoft-365,Microsoft 365,design,open,8,0,0,8,2026-12-05T23:20:44.314Z,https://www.microsoft365.com/,https://buildiran.now/tools/microsoft-365,https://buildiran.now/fa/tools/microsoft-365
+microsoft-365,Microsoft 365,design,open,8,0,0,8,2026-12-06T23:39:20.139Z,https://www.microsoft365.com/,https://buildiran.now/tools/microsoft-365,https://buildiran.now/fa/tools/microsoft-365
 dropbox,Dropbox,design,open,8,0,0,8,2026-12-05T23:20:44.513Z,https://www.dropbox.com/,https://buildiran.now/tools/dropbox,https://buildiran.now/fa/tools/dropbox
-calendly,Calendly,design,blocked,0,8,0,8,2026-12-05T23:20:44.859Z,https://calendly.com/,https://buildiran.now/tools/calendly,https://buildiran.now/fa/tools/calendly
-typeform,Typeform,design,open,8,0,0,8,2026-12-05T23:20:46.238Z,https://www.typeform.com/,https://buildiran.now/tools/typeform,https://buildiran.now/fa/tools/typeform
-zapier,Zapier,design,open,7,0,1,8,2026-12-05T23:21:03.044Z,https://zapier.com/,https://buildiran.now/tools/zapier,https://buildiran.now/fa/tools/zapier
+calendly,Calendly,design,blocked,0,8,0,8,2026-12-06T23:39:54.551Z,https://calendly.com/,https://buildiran.now/tools/calendly,https://buildiran.now/fa/tools/calendly
+typeform,Typeform,design,open,8,0,0,8,2026-12-06T23:39:38.921Z,https://www.typeform.com/,https://buildiran.now/tools/typeform,https://buildiran.now/fa/tools/typeform
+zapier,Zapier,design,open,8,0,0,8,2026-12-06T23:39:35.955Z,https://zapier.com/,https://buildiran.now/tools/zapier,https://buildiran.now/fa/tools/zapier
 grammarly,Grammarly,design,open,8,0,0,8,2026-12-05T23:20:50.509Z,https://www.grammarly.com/,https://buildiran.now/tools/grammarly,https://buildiran.now/fa/tools/grammarly
-wordpress-com,WordPress.com,design,unreachable,0,0,8,8,2026-12-05T23:20:50.965Z,https://wordpress.com/,https://buildiran.now/tools/wordpress-com,https://buildiran.now/fa/tools/wordpress-com
+wordpress-com,WordPress.com,design,unreachable,0,0,8,8,2026-12-06T23:39:53.057Z,https://wordpress.com/,https://buildiran.now/tools/wordpress-com,https://buildiran.now/fa/tools/wordpress-com
 wordpress-org,WordPress.org,design,open,8,0,0,8,2026-12-05T23:20:51.862Z,https://wordpress.org/,https://buildiran.now/tools/wordpress-org,https://buildiran.now/fa/tools/wordpress-org
-medium,Medium,design,open,7,1,0,8,2026-12-05T23:20:52.224Z,https://medium.com/,https://buildiran.now/tools/medium,https://buildiran.now/fa/tools/medium
-substack,Substack,design,open,8,0,0,8,2026-12-05T23:20:56.570Z,https://substack.com/,https://buildiran.now/tools/substack,https://buildiran.now/fa/tools/substack
-shopify,Shopify,design,unreachable,0,0,8,8,2026-12-05T23:20:56.930Z,https://www.shopify.com/,https://buildiran.now/tools/shopify,https://buildiran.now/fa/tools/shopify
-wix,Wix,design,open,8,0,0,8,2026-12-05T23:20:58.836Z,https://www.wix.com/,https://buildiran.now/tools/wix,https://buildiran.now/fa/tools/wix
-squarespace,Squarespace,design,open,8,0,0,8,2026-12-05T23:20:58.260Z,https://www.squarespace.com/,https://buildiran.now/tools/squarespace,https://buildiran.now/fa/tools/squarespace
-mailchimp,Mailchimp,design,blocked,0,8,0,8,2026-12-05T23:21:02.575Z,https://mailchimp.com/,https://buildiran.now/tools/mailchimp,https://buildiran.now/fa/tools/mailchimp
-hubspot,HubSpot,design,open,8,0,0,8,2026-12-05T23:21:02.854Z,https://www.hubspot.com/,https://buildiran.now/tools/hubspot,https://buildiran.now/fa/tools/hubspot
-unsplash,Unsplash,design,unreachable,0,0,8,8,2026-12-05T23:21:04.199Z,https://unsplash.com/,https://buildiran.now/tools/unsplash,https://buildiran.now/fa/tools/unsplash
+medium,Medium,design,open,7,1,0,8,2026-12-06T23:40:12.735Z,https://medium.com/,https://buildiran.now/tools/medium,https://buildiran.now/fa/tools/medium
+substack,Substack,design,open,8,0,0,8,2026-12-06T23:40:05.118Z,https://substack.com/,https://buildiran.now/tools/substack,https://buildiran.now/fa/tools/substack
+shopify,Shopify,design,unreachable,0,0,8,8,2026-12-06T23:40:08.717Z,https://www.shopify.com/,https://buildiran.now/tools/shopify,https://buildiran.now/fa/tools/shopify
+wix,Wix,design,open,8,0,0,8,2026-12-06T23:40:15.201Z,https://www.wix.com/,https://buildiran.now/tools/wix,https://buildiran.now/fa/tools/wix
+squarespace,Squarespace,design,open,8,0,0,8,2026-12-06T23:40:27.100Z,https://www.squarespace.com/,https://buildiran.now/tools/squarespace,https://buildiran.now/fa/tools/squarespace
+mailchimp,Mailchimp,design,blocked,0,7,1,8,2026-12-06T23:40:40.034Z,https://mailchimp.com/,https://buildiran.now/tools/mailchimp,https://buildiran.now/fa/tools/mailchimp
+hubspot,HubSpot,design,open,8,0,0,8,2026-12-06T23:40:25.236Z,https://www.hubspot.com/,https://buildiran.now/tools/hubspot,https://buildiran.now/fa/tools/hubspot
+unsplash,Unsplash,design,unreachable,0,0,8,8,2026-12-06T23:41:50.992Z,https://unsplash.com/,https://buildiran.now/tools/unsplash,https://buildiran.now/fa/tools/unsplash
 coursera,Coursera,learn,mixed,5,3,0,8,2026-12-05T23:21:04.804Z,https://www.coursera.org/,https://buildiran.now/tools/coursera,https://buildiran.now/fa/tools/coursera
-edx,edX,learn,open,6,2,0,8,2026-12-05T23:21:08.741Z,https://www.edx.org/,https://buildiran.now/tools/edx,https://buildiran.now/fa/tools/edx
-udemy,Udemy,learn,blocked,0,8,0,8,2026-12-05T23:21:08.917Z,https://www.udemy.com/,https://buildiran.now/tools/udemy,https://buildiran.now/fa/tools/udemy
-udacity,Udacity,learn,blocked,0,8,0,8,2026-12-05T23:21:09.064Z,https://www.udacity.com/,https://buildiran.now/tools/udacity,https://buildiran.now/fa/tools/udacity
-khan-academy,Khan Academy,learn,open,7,0,1,8,2026-12-05T23:21:25.968Z,https://www.khanacademy.org/,https://buildiran.now/tools/khan-academy,https://buildiran.now/fa/tools/khan-academy
-freecodecamp,freeCodeCamp,learn,open,8,0,0,8,2026-12-05T23:21:10.752Z,https://www.freecodecamp.org/,https://buildiran.now/tools/freecodecamp,https://buildiran.now/fa/tools/freecodecamp
+edx,edX,learn,open,6,2,0,8,2026-12-06T23:41:19.383Z,https://www.edx.org/,https://buildiran.now/tools/edx,https://buildiran.now/fa/tools/edx
+udemy,Udemy,learn,blocked,0,8,0,8,2026-12-06T23:40:46.010Z,https://www.udemy.com/,https://buildiran.now/tools/udemy,https://buildiran.now/fa/tools/udemy
+udacity,Udacity,learn,blocked,0,8,0,8,2026-12-06T23:41:06.633Z,https://www.udacity.com/,https://buildiran.now/tools/udacity,https://buildiran.now/fa/tools/udacity
+khan-academy,Khan Academy,learn,open,7,0,1,8,2026-12-06T23:41:30.248Z,https://www.khanacademy.org/,https://buildiran.now/tools/khan-academy,https://buildiran.now/fa/tools/khan-academy
+freecodecamp,freeCodeCamp,learn,open,8,0,0,8,2026-12-06T23:41:47.629Z,https://www.freecodecamp.org/,https://buildiran.now/tools/freecodecamp,https://buildiran.now/fa/tools/freecodecamp
 codecademy,Codecademy,learn,inconclusive,0,8,0,8,2026-12-05T23:21:14.707Z,https://www.codecademy.com/,https://buildiran.now/tools/codecademy,https://buildiran.now/fa/tools/codecademy
-pluralsight,Pluralsight,learn,blocked,0,8,0,8,2026-12-05T23:21:14.880Z,https://www.pluralsight.com/,https://buildiran.now/tools/pluralsight,https://buildiran.now/fa/tools/pluralsight
-linkedin-learning,LinkedIn Learning,learn,open,8,0,0,8,2026-12-05T23:21:15.031Z,https://www.linkedin.com/learning/,https://buildiran.now/tools/linkedin-learning,https://buildiran.now/fa/tools/linkedin-learning
-mit-opencourseware,MIT OpenCourseWare,learn,open,7,0,1,8,2026-12-05T23:21:32.834Z,https://ocw.mit.edu/,https://buildiran.now/tools/mit-opencourseware,https://buildiran.now/fa/tools/mit-opencourseware
-deeplearning-ai,DeepLearning.AI,learn,open,8,0,0,8,2026-12-05T23:21:20.688Z,https://www.deeplearning.ai/,https://buildiran.now/tools/deeplearning-ai,https://buildiran.now/fa/tools/deeplearning-ai
-leetcode,LeetCode,learn,open,7,1,0,8,2026-12-05T23:21:20.863Z,https://leetcode.com/,https://buildiran.now/tools/leetcode,https://buildiran.now/fa/tools/leetcode
-hackerrank,HackerRank,learn,blocked,0,8,0,8,2026-12-05T23:21:21.050Z,https://www.hackerrank.com/,https://buildiran.now/tools/hackerrank,https://buildiran.now/fa/tools/hackerrank
-codeforces,Codeforces,learn,open,7,1,0,8,2026-12-05T23:21:26.647Z,https://codeforces.com/,https://buildiran.now/tools/codeforces,https://buildiran.now/fa/tools/codeforces
+pluralsight,Pluralsight,learn,blocked,0,8,0,8,2026-12-06T23:42:12.953Z,https://www.pluralsight.com/,https://buildiran.now/tools/pluralsight,https://buildiran.now/fa/tools/pluralsight
+linkedin-learning,LinkedIn Learning,learn,open,8,0,0,8,2026-12-06T23:41:44.390Z,https://www.linkedin.com/learning/,https://buildiran.now/tools/linkedin-learning,https://buildiran.now/fa/tools/linkedin-learning
+mit-opencourseware,MIT OpenCourseWare,learn,open,7,0,1,8,2026-12-06T23:42:23.318Z,https://ocw.mit.edu/,https://buildiran.now/tools/mit-opencourseware,https://buildiran.now/fa/tools/mit-opencourseware
+deeplearning-ai,DeepLearning.AI,learn,open,8,0,0,8,2026-12-06T23:42:01.823Z,https://www.deeplearning.ai/,https://buildiran.now/tools/deeplearning-ai,https://buildiran.now/fa/tools/deeplearning-ai
+leetcode,LeetCode,learn,open,7,1,0,8,2026-12-06T23:42:44.508Z,https://leetcode.com/,https://buildiran.now/tools/leetcode,https://buildiran.now/fa/tools/leetcode
+hackerrank,HackerRank,learn,blocked,0,8,0,8,2026-12-06T23:42:05.850Z,https://www.hackerrank.com/,https://buildiran.now/tools/hackerrank,https://buildiran.now/fa/tools/hackerrank
+codeforces,Codeforces,learn,open,7,1,0,8,2026-12-06T23:42:20.081Z,https://codeforces.com/,https://buildiran.now/tools/codeforces,https://buildiran.now/fa/tools/codeforces
 duolingo,Duolingo,learn,open,8,0,0,8,2026-12-05T23:21:26.934Z,https://www.duolingo.com/,https://buildiran.now/tools/duolingo,https://buildiran.now/fa/tools/duolingo
-arxiv,arXiv,learn,open,7,0,1,8,2026-12-05T23:21:43.096Z,https://arxiv.org/,https://buildiran.now/tools/arxiv,https://buildiran.now/fa/tools/arxiv
-google-scholar,Google Scholar,learn,open,8,0,0,8,2026-12-05T23:21:32.045Z,https://scholar.google.com/,https://buildiran.now/tools/google-scholar,https://buildiran.now/fa/tools/google-scholar
-researchgate,ResearchGate,learn,open,0,8,0,8,2026-12-05T23:21:32.694Z,https://www.researchgate.net/,https://buildiran.now/tools/researchgate,https://buildiran.now/fa/tools/researchgate
-ieee-xplore,IEEE Xplore,learn,open,0,0,1,8,2026-12-05T23:21:45.912Z,https://ieeexplore.ieee.org/,https://buildiran.now/tools/ieee-xplore,https://buildiran.now/fa/tools/ieee-xplore
-overleaf,Overleaf,learn,blocked,0,8,0,8,2026-12-05T23:21:38.215Z,https://www.overleaf.com/,https://buildiran.now/tools/overleaf,https://buildiran.now/fa/tools/overleaf
-wikipedia,Wikipedia,learn,open,8,0,0,8,2026-12-05T23:21:38.906Z,https://en.wikipedia.org/,https://buildiran.now/tools/wikipedia,https://buildiran.now/fa/tools/wikipedia
+arxiv,arXiv,learn,open,7,0,1,8,2026-12-06T23:42:54.616Z,https://arxiv.org/,https://buildiran.now/tools/arxiv,https://buildiran.now/fa/tools/arxiv
+google-scholar,Google Scholar,learn,open,8,0,0,8,2026-12-06T23:42:34.209Z,https://scholar.google.com/,https://buildiran.now/tools/google-scholar,https://buildiran.now/fa/tools/google-scholar
+researchgate,ResearchGate,learn,open,0,8,0,8,2026-12-06T23:42:37.435Z,https://www.researchgate.net/,https://buildiran.now/tools/researchgate,https://buildiran.now/fa/tools/researchgate
+ieee-xplore,IEEE Xplore,learn,open,0,0,0,8,2026-12-06T23:42:52.581Z,https://ieeexplore.ieee.org/,https://buildiran.now/tools/ieee-xplore,https://buildiran.now/fa/tools/ieee-xplore
+overleaf,Overleaf,learn,blocked,0,8,0,8,2026-12-06T23:42:55.689Z,https://www.overleaf.com/,https://buildiran.now/tools/overleaf,https://buildiran.now/fa/tools/overleaf
+wikipedia,Wikipedia,learn,open,8,0,0,8,2026-12-06T23:43:19.026Z,https://en.wikipedia.org/,https://buildiran.now/tools/wikipedia,https://buildiran.now/fa/tools/wikipedia
 ets,ETS,learn,open,8,0,0,8,2026-12-05T23:21:38.967Z,https://www.ets.org/,https://buildiran.now/tools/ets,https://buildiran.now/fa/tools/ets
-ielts,IELTS,learn,open,8,0,0,8,2026-12-05T23:21:44.312Z,https://ielts.org/,https://buildiran.now/tools/ielts,https://buildiran.now/fa/tools/ielts
-google-cloud-skills-boost,Google Cloud Skills Boost,learn,blocked,0,8,0,8,2026-12-05T23:21:44.847Z,https://www.cloudskillsboost.google/,https://buildiran.now/tools/google-cloud-skills-boost,https://buildiran.now/fa/tools/google-cloud-skills-boost
-microsoft-learn,Microsoft Learn,learn,open,8,0,0,8,2026-12-05T23:21:45.005Z,https://learn.microsoft.com/,https://buildiran.now/tools/microsoft-learn,https://buildiran.now/fa/tools/microsoft-learn
-cisco-networking-academy,Cisco Networking Academy,learn,mixed,4,4,0,8,2026-12-05T23:21:49.062Z,https://www.netacad.com/,https://buildiran.now/tools/cisco-networking-academy,https://buildiran.now/fa/tools/cisco-networking-academy
-linkedin,LinkedIn,work,open,8,0,0,8,2026-12-05T23:21:50.390Z,https://www.linkedin.com/,https://buildiran.now/tools/linkedin,https://buildiran.now/fa/tools/linkedin
-upwork,Upwork,work,blocked,0,8,0,8,2026-12-05T23:21:50.803Z,https://www.upwork.com/,https://buildiran.now/tools/upwork,https://buildiran.now/fa/tools/upwork
-fiverr,Fiverr,work,open,0,8,0,8,2026-12-05T23:21:50.995Z,https://www.fiverr.com/,https://buildiran.now/tools/fiverr,https://buildiran.now/fa/tools/fiverr
-freelancer,Freelancer,work,open,7,0,1,8,2026-12-05T23:22:07.892Z,https://www.freelancer.com/,https://buildiran.now/tools/freelancer,https://buildiran.now/fa/tools/freelancer
-toptal,Toptal,work,open,7,1,0,8,2026-12-05T23:21:55.219Z,https://www.toptal.com/,https://buildiran.now/tools/toptal,https://buildiran.now/fa/tools/toptal
-indeed,Indeed,work,open,0,8,0,8,2026-12-05T23:21:56.444Z,https://www.indeed.com/,https://buildiran.now/tools/indeed,https://buildiran.now/fa/tools/indeed
-glassdoor,Glassdoor,work,open,0,8,0,8,2026-12-05T23:21:56.867Z,https://www.glassdoor.com/,https://buildiran.now/tools/glassdoor,https://buildiran.now/fa/tools/glassdoor
-wellfound,Wellfound,work,open,8,0,0,8,2026-12-05T23:21:57.018Z,https://wellfound.com/,https://buildiran.now/tools/wellfound,https://buildiran.now/fa/tools/wellfound
-we-work-remotely,We Work Remotely,work,open,7,1,0,8,2026-12-05T23:22:01.342Z,https://weworkremotely.com/,https://buildiran.now/tools/we-work-remotely,https://buildiran.now/fa/tools/we-work-remotely
-remote-ok,Remote OK,work,open,8,0,0,8,2026-12-05T23:22:02.384Z,https://remoteok.com/,https://buildiran.now/tools/remote-ok,https://buildiran.now/fa/tools/remote-ok
-deel,Deel,work,blocked,0,8,0,8,2026-12-05T23:22:02.844Z,https://www.deel.com/,https://buildiran.now/tools/deel,https://buildiran.now/fa/tools/deel
-remote-com,Remote.com,work,open,8,0,0,8,2026-12-05T23:22:03.305Z,https://remote.com/,https://buildiran.now/tools/remote-com,https://buildiran.now/fa/tools/remote-com
-contra,Contra,work,open,8,0,0,8,2026-12-05T23:22:07.298Z,https://contra.com/,https://buildiran.now/tools/contra,https://buildiran.now/fa/tools/contra
-behance,Behance,work,inconclusive,0,0,8,8,2026-12-05T23:22:08.315Z,https://www.behance.net/,https://buildiran.now/tools/behance,https://buildiran.now/fa/tools/behance
-dribbble,Dribbble,work,open,8,0,0,8,2026-12-05T23:22:08.841Z,https://dribbble.com/,https://buildiran.now/tools/dribbble,https://buildiran.now/fa/tools/dribbble
-99designs,99designs,work,open,8,0,0,8,2026-12-05T23:22:09.272Z,https://99designs.com/,https://buildiran.now/tools/99designs,https://buildiran.now/fa/tools/99designs
-envato,Envato,work,open,8,0,0,8,2026-12-05T23:22:13.266Z,https://www.envato.com/,https://buildiran.now/tools/envato,https://buildiran.now/fa/tools/envato
-gumroad,Gumroad,work,unreachable,0,0,8,8,2026-12-05T23:22:13.945Z,https://gumroad.com/,https://buildiran.now/tools/gumroad,https://buildiran.now/fa/tools/gumroad
-product-hunt,Product Hunt,work,open,7,1,0,8,2026-12-05T23:22:14.333Z,https://www.producthunt.com/,https://buildiran.now/tools/product-hunt,https://buildiran.now/fa/tools/product-hunt
-y-combinator,Y Combinator,work,blocked,0,8,0,8,2026-12-05T23:22:14.870Z,https://www.ycombinator.com/,https://buildiran.now/tools/y-combinator,https://buildiran.now/fa/tools/y-combinator
-crunchbase,Crunchbase,work,open,8,0,0,8,2026-12-05T23:22:15.309Z,https://www.crunchbase.com/,https://buildiran.now/tools/crunchbase,https://buildiran.now/fa/tools/crunchbase
-turing,Turing,work,blocked,0,8,0,8,2026-12-05T23:22:19.317Z,https://www.turing.com/,https://buildiran.now/tools/turing,https://buildiran.now/fa/tools/turing
-stripe,Stripe,money,open,8,0,0,8,2026-12-05T23:22:19.902Z,https://stripe.com/,https://buildiran.now/tools/stripe,https://buildiran.now/fa/tools/stripe
-paypal,PayPal,money,blocked,0,7,1,8,2026-12-05T23:22:36.252Z,https://www.paypal.com/,https://buildiran.now/tools/paypal,https://buildiran.now/fa/tools/paypal
-wise,Wise,money,blocked,0,8,0,8,2026-12-05T23:22:20.816Z,https://wise.com/,https://buildiran.now/tools/wise,https://buildiran.now/fa/tools/wise
-payoneer,Payoneer,money,blocked,0,8,0,8,2026-12-05T23:22:21.245Z,https://www.payoneer.com/,https://buildiran.now/tools/payoneer,https://buildiran.now/fa/tools/payoneer
-revolut,Revolut,money,blocked,0,8,0,8,2026-12-05T23:22:25.421Z,https://www.revolut.com/,https://buildiran.now/tools/revolut,https://buildiran.now/fa/tools/revolut
+ielts,IELTS,learn,open,8,0,0,8,2026-12-06T23:43:03.712Z,https://ielts.org/,https://buildiran.now/tools/ielts,https://buildiran.now/fa/tools/ielts
+google-cloud-skills-boost,Google Cloud Skills Boost,learn,blocked,0,8,0,8,2026-12-06T23:43:29.035Z,https://www.cloudskillsboost.google/,https://buildiran.now/tools/google-cloud-skills-boost,https://buildiran.now/fa/tools/google-cloud-skills-boost
+microsoft-learn,Microsoft Learn,learn,open,7,0,1,8,2026-12-06T23:43:23.404Z,https://learn.microsoft.com/,https://buildiran.now/tools/microsoft-learn,https://buildiran.now/fa/tools/microsoft-learn
+cisco-networking-academy,Cisco Networking Academy,learn,blocked,2,5,1,8,2026-12-06T23:43:30.785Z,https://www.netacad.com/,https://buildiran.now/tools/cisco-networking-academy,https://buildiran.now/fa/tools/cisco-networking-academy
+linkedin,LinkedIn,work,open,6,0,2,8,2026-12-06T23:43:37.227Z,https://www.linkedin.com/,https://buildiran.now/tools/linkedin,https://buildiran.now/fa/tools/linkedin
+upwork,Upwork,work,blocked,0,8,0,8,2026-12-06T23:44:19.057Z,https://www.upwork.com/,https://buildiran.now/tools/upwork,https://buildiran.now/fa/tools/upwork
+fiverr,Fiverr,work,open,0,6,2,8,2026-12-06T23:43:39.029Z,https://www.fiverr.com/,https://buildiran.now/tools/fiverr,https://buildiran.now/fa/tools/fiverr
+freelancer,Freelancer,work,open,7,0,1,8,2026-12-06T23:45:05.365Z,https://www.freelancer.com/,https://buildiran.now/tools/freelancer,https://buildiran.now/fa/tools/freelancer
+toptal,Toptal,work,open,6,1,1,8,2026-12-06T23:43:40.811Z,https://www.toptal.com/,https://buildiran.now/tools/toptal,https://buildiran.now/fa/tools/toptal
+indeed,Indeed,work,open,1,7,0,8,2026-12-06T23:43:47.224Z,https://www.indeed.com/,https://buildiran.now/tools/indeed,https://buildiran.now/fa/tools/indeed
+glassdoor,Glassdoor,work,open,0,8,0,8,2026-12-06T23:43:53.188Z,https://www.glassdoor.com/,https://buildiran.now/tools/glassdoor,https://buildiran.now/fa/tools/glassdoor
+wellfound,Wellfound,work,open,8,0,0,8,2026-12-06T23:43:51.015Z,https://wellfound.com/,https://buildiran.now/tools/wellfound,https://buildiran.now/fa/tools/wellfound
+we-work-remotely,We Work Remotely,work,open,7,1,0,8,2026-12-06T23:43:57.279Z,https://weworkremotely.com/,https://buildiran.now/tools/we-work-remotely,https://buildiran.now/fa/tools/we-work-remotely
+remote-ok,Remote OK,work,open,8,0,0,8,2026-12-06T23:44:01.063Z,https://remoteok.com/,https://buildiran.now/tools/remote-ok,https://buildiran.now/fa/tools/remote-ok
+deel,Deel,work,blocked,0,8,0,8,2026-12-06T23:44:20.630Z,https://www.deel.com/,https://buildiran.now/tools/deel,https://buildiran.now/fa/tools/deel
+remote-com,Remote.com,work,open,6,0,2,8,2026-12-06T23:44:20.069Z,https://remote.com/,https://buildiran.now/tools/remote-com,https://buildiran.now/fa/tools/remote-com
+contra,Contra,work,open,8,0,0,8,2026-12-06T23:44:40.914Z,https://contra.com/,https://buildiran.now/tools/contra,https://buildiran.now/fa/tools/contra
+behance,Behance,work,inconclusive,0,0,8,8,2026-12-06T23:44:30.166Z,https://www.behance.net/,https://buildiran.now/tools/behance,https://buildiran.now/fa/tools/behance
+dribbble,Dribbble,work,open,8,0,0,8,2026-12-06T23:44:29.077Z,https://dribbble.com/,https://buildiran.now/tools/dribbble,https://buildiran.now/fa/tools/dribbble
+99designs,99designs,work,open,8,0,0,8,2026-12-06T23:44:37.361Z,https://99designs.com/,https://buildiran.now/tools/99designs,https://buildiran.now/fa/tools/99designs
+envato,Envato,work,open,8,0,0,8,2026-12-06T23:44:46.498Z,https://www.envato.com/,https://buildiran.now/tools/envato,https://buildiran.now/fa/tools/envato
+gumroad,Gumroad,work,unreachable,0,0,8,8,2026-12-06T23:44:42.889Z,https://gumroad.com/,https://buildiran.now/tools/gumroad,https://buildiran.now/fa/tools/gumroad
+product-hunt,Product Hunt,work,open,6,2,0,8,2026-12-06T23:44:59.001Z,https://www.producthunt.com/,https://buildiran.now/tools/product-hunt,https://buildiran.now/fa/tools/product-hunt
+y-combinator,Y Combinator,work,blocked,0,8,0,8,2026-12-06T23:44:56.014Z,https://www.ycombinator.com/,https://buildiran.now/tools/y-combinator,https://buildiran.now/fa/tools/y-combinator
+crunchbase,Crunchbase,work,open,8,0,0,8,2026-12-06T23:45:46.106Z,https://www.crunchbase.com/,https://buildiran.now/tools/crunchbase,https://buildiran.now/fa/tools/crunchbase
+turing,Turing,work,blocked,0,8,0,8,2026-12-06T23:45:02.704Z,https://www.turing.com/,https://buildiran.now/tools/turing,https://buildiran.now/fa/tools/turing
+stripe,Stripe,money,open,8,0,0,8,2026-12-06T23:45:36.151Z,https://stripe.com/,https://buildiran.now/tools/stripe,https://buildiran.now/fa/tools/stripe
+paypal,PayPal,money,blocked,0,7,1,8,2026-12-06T23:45:26.483Z,https://www.paypal.com/,https://buildiran.now/tools/paypal,https://buildiran.now/fa/tools/paypal
+wise,Wise,money,blocked,1,7,0,8,2026-12-06T23:45:19.303Z,https://wise.com/,https://buildiran.now/tools/wise,https://buildiran.now/fa/tools/wise
+payoneer,Payoneer,money,blocked,0,8,0,8,2026-12-06T23:45:22.077Z,https://www.payoneer.com/,https://buildiran.now/tools/payoneer,https://buildiran.now/fa/tools/payoneer
+revolut,Revolut,money,blocked,0,8,0,8,2026-12-06T23:45:37.663Z,https://www.revolut.com/,https://buildiran.now/tools/revolut,https://buildiran.now/fa/tools/revolut
 paddle,Paddle,money,open,7,0,1,8,2026-12-05T23:22:48.145Z,https://www.paddle.com/,https://buildiran.now/tools/paddle,https://buildiran.now/fa/tools/paddle
 lemon-squeezy,Lemon Squeezy,money,blocked,0,8,0,8,2026-12-05T23:22:26.894Z,https://www.lemonsqueezy.com/,https://buildiran.now/tools/lemon-squeezy,https://buildiran.now/fa/tools/lemon-squeezy
-binance,Binance,money,unreachable,0,0,8,8,2026-12-05T23:22:27.170Z,https://www.binance.com/,https://buildiran.now/tools/binance,https://buildiran.now/fa/tools/binance
-coinbase,Coinbase,money,unreachable,0,0,8,8,2026-12-05T23:22:47.219Z,https://www.coinbase.com/,https://buildiran.now/tools/coinbase,https://buildiran.now/fa/tools/coinbase
-kraken,Kraken,money,blocked,0,8,0,8,2026-12-05T23:22:32.854Z,https://www.kraken.com/,https://buildiran.now/tools/kraken,https://buildiran.now/fa/tools/kraken
-okx,OKX,money,blocked,0,8,0,8,2026-12-05T23:22:33.269Z,https://www.okx.com/,https://buildiran.now/tools/okx,https://buildiran.now/fa/tools/okx
-bybit,Bybit,money,unreachable,1,0,7,8,2026-12-05T23:23:01.047Z,https://www.bybit.com/,https://buildiran.now/tools/bybit,https://buildiran.now/fa/tools/bybit
-kucoin,KuCoin,money,open,7,1,0,8,2026-12-05T23:22:39.282Z,https://www.kucoin.com/,https://buildiran.now/tools/kucoin,https://buildiran.now/fa/tools/kucoin
-tether,Tether,money,open,8,0,0,8,2026-12-05T23:22:42.210Z,https://tether.to/,https://buildiran.now/tools/tether,https://buildiran.now/fa/tools/tether
-ethereum-org,Ethereum.org,money,open,8,0,0,8,2026-12-05T23:22:45.335Z,https://ethereum.org/,https://buildiran.now/tools/ethereum-org,https://buildiran.now/fa/tools/ethereum-org
-metamask,MetaMask,money,open,8,0,0,8,2026-12-05T23:22:48.258Z,https://metamask.io/,https://buildiran.now/tools/metamask,https://buildiran.now/fa/tools/metamask
-telegram,Telegram,social,unreachable,0,0,8,8,2026-12-05T23:22:51.277Z,https://telegram.org/,https://buildiran.now/tools/telegram,https://buildiran.now/fa/tools/telegram
-telegram-web,Telegram Web,social,unreachable,0,0,8,8,2026-12-05T23:22:53.148Z,https://web.telegram.org/,https://buildiran.now/tools/telegram-web,https://buildiran.now/fa/tools/telegram-web
-whatsapp,WhatsApp,social,unreachable,0,0,8,8,2026-12-05T23:23:10.185Z,https://www.whatsapp.com/,https://buildiran.now/tools/whatsapp,https://buildiran.now/fa/tools/whatsapp
-whatsapp-web,WhatsApp Web,social,unreachable,0,0,8,8,2026-12-05T23:23:10.326Z,https://web.whatsapp.com/,https://buildiran.now/tools/whatsapp-web,https://buildiran.now/fa/tools/whatsapp-web
-signal,Signal,social,unreachable,0,0,8,8,2026-12-05T23:22:57.240Z,https://signal.org/,https://buildiran.now/tools/signal,https://buildiran.now/fa/tools/signal
-discord,Discord,social,unreachable,0,0,8,8,2026-12-05T23:22:59.189Z,https://discord.com/,https://buildiran.now/tools/discord,https://buildiran.now/fa/tools/discord
-x,X,social,unreachable,0,0,8,8,2026-12-05T23:23:03.246Z,https://x.com/,https://buildiran.now/tools/x,https://buildiran.now/fa/tools/x
-instagram,Instagram,social,unreachable,0,0,8,8,2026-12-05T23:23:20.978Z,https://www.instagram.com/,https://buildiran.now/tools/instagram,https://buildiran.now/fa/tools/instagram
-facebook,Facebook,social,unreachable,0,0,8,8,2026-12-05T23:23:07.002Z,https://www.facebook.com/,https://buildiran.now/tools/facebook,https://buildiran.now/fa/tools/facebook
-youtube,YouTube,social,unreachable,0,0,8,8,2026-12-05T23:23:09.258Z,https://www.youtube.com/,https://buildiran.now/tools/youtube,https://buildiran.now/fa/tools/youtube
-reddit,Reddit,social,inconclusive,0,0,8,8,2026-12-05T23:23:12.927Z,https://www.reddit.com/,https://buildiran.now/tools/reddit,https://buildiran.now/fa/tools/reddit
+binance,Binance,money,unreachable,0,0,8,8,2026-12-06T23:45:50.400Z,https://www.binance.com/,https://buildiran.now/tools/binance,https://buildiran.now/fa/tools/binance
+coinbase,Coinbase,money,unreachable,0,0,8,8,2026-12-06T23:46:03.284Z,https://www.coinbase.com/,https://buildiran.now/tools/coinbase,https://buildiran.now/fa/tools/coinbase
+kraken,Kraken,money,blocked,0,8,0,8,2026-12-06T23:46:04.390Z,https://www.kraken.com/,https://buildiran.now/tools/kraken,https://buildiran.now/fa/tools/kraken
+okx,OKX,money,blocked,0,8,0,8,2026-12-06T23:46:24.837Z,https://www.okx.com/,https://buildiran.now/tools/okx,https://buildiran.now/fa/tools/okx
+bybit,Bybit,money,unreachable,0,0,8,8,2026-12-06T23:46:54.361Z,https://www.bybit.com/,https://buildiran.now/tools/bybit,https://buildiran.now/fa/tools/bybit
+kucoin,KuCoin,money,open,8,0,0,8,2026-12-06T23:46:14.409Z,https://www.kucoin.com/,https://buildiran.now/tools/kucoin,https://buildiran.now/fa/tools/kucoin
+tether,Tether,money,open,8,0,0,8,2026-12-06T23:47:07.995Z,https://tether.to/,https://buildiran.now/tools/tether,https://buildiran.now/fa/tools/tether
+ethereum-org,Ethereum.org,money,open,8,0,0,8,2026-12-06T23:46:35.040Z,https://ethereum.org/,https://buildiran.now/tools/ethereum-org,https://buildiran.now/fa/tools/ethereum-org
+metamask,MetaMask,money,open,8,0,0,8,2026-12-06T23:46:53.182Z,https://metamask.io/,https://buildiran.now/tools/metamask,https://buildiran.now/fa/tools/metamask
+telegram,Telegram,social,unreachable,0,0,8,8,2026-12-06T23:46:55.753Z,https://telegram.org/,https://buildiran.now/tools/telegram,https://buildiran.now/fa/tools/telegram
+telegram-web,Telegram Web,social,unreachable,0,0,8,8,2026-12-06T23:47:03.236Z,https://web.telegram.org/,https://buildiran.now/tools/telegram-web,https://buildiran.now/fa/tools/telegram-web
+whatsapp,WhatsApp,social,unreachable,0,0,8,8,2026-12-06T23:47:19.782Z,https://www.whatsapp.com/,https://buildiran.now/tools/whatsapp,https://buildiran.now/fa/tools/whatsapp
+whatsapp-web,WhatsApp Web,social,unreachable,0,0,8,8,2026-12-06T23:47:24.450Z,https://web.whatsapp.com/,https://buildiran.now/tools/whatsapp-web,https://buildiran.now/fa/tools/whatsapp-web
+signal,Signal,social,unreachable,0,0,8,8,2026-12-06T23:47:21.506Z,https://signal.org/,https://buildiran.now/tools/signal,https://buildiran.now/fa/tools/signal
+discord,Discord,social,unreachable,0,0,8,8,2026-12-06T23:47:40.871Z,https://discord.com/,https://buildiran.now/tools/discord,https://buildiran.now/fa/tools/discord
+x,X,social,unreachable,0,0,8,8,2026-12-06T23:47:18.019Z,https://x.com/,https://buildiran.now/tools/x,https://buildiran.now/fa/tools/x
+instagram,Instagram,social,unreachable,0,0,8,8,2026-12-06T23:47:28.032Z,https://www.instagram.com/,https://buildiran.now/tools/instagram,https://buildiran.now/fa/tools/instagram
+facebook,Facebook,social,unreachable,0,0,8,8,2026-12-06T23:47:37.966Z,https://www.facebook.com/,https://buildiran.now/tools/facebook,https://buildiran.now/fa/tools/facebook
+youtube,YouTube,social,unreachable,0,0,8,8,2026-12-06T23:47:31.663Z,https://www.youtube.com/,https://buildiran.now/tools/youtube,https://buildiran.now/fa/tools/youtube
+reddit,Reddit,social,inconclusive,0,0,8,8,2026-12-06T23:47:34.478Z,https://www.reddit.com/,https://buildiran.now/tools/reddit,https://buildiran.now/fa/tools/reddit
 tiktok,TikTok,social,unreachable,0,0,8,8,2026-12-05T23:23:15.289Z,https://www.tiktok.com/,https://buildiran.now/tools/tiktok,https://buildiran.now/fa/tools/tiktok
-twitch,Twitch,social,unreachable,0,0,8,8,2026-12-05T23:23:16.187Z,https://www.twitch.tv/,https://buildiran.now/tools/twitch,https://buildiran.now/fa/tools/twitch
-google-search,Google Search,social,open,8,0,0,8,2026-12-05T23:23:16.484Z,https://www.google.com/,https://buildiran.now/tools/google-search,https://buildiran.now/fa/tools/google-search
-bing,Bing,social,open,8,0,0,8,2026-12-05T23:23:18.885Z,https://www.bing.com/,https://buildiran.now/tools/bing,https://buildiran.now/fa/tools/bing
+twitch,Twitch,social,unreachable,0,0,8,8,2026-12-06T23:47:54.147Z,https://www.twitch.tv/,https://buildiran.now/tools/twitch,https://buildiran.now/fa/tools/twitch
+google-search,Google Search,social,open,8,0,0,8,2026-12-06T23:47:44.603Z,https://www.google.com/,https://buildiran.now/tools/google-search,https://buildiran.now/fa/tools/google-search
+bing,Bing,social,open,8,0,0,8,2026-12-06T23:47:48.030Z,https://www.bing.com/,https://buildiran.now/tools/bing,https://buildiran.now/fa/tools/bing
 duckduckgo,DuckDuckGo,social,open,8,0,0,8,2026-12-05T23:23:21.225Z,https://duckduckgo.com/,https://buildiran.now/tools/duckduckgo,https://buildiran.now/fa/tools/duckduckgo
-proton-mail,Proton Mail,social,open,8,0,0,8,2026-12-05T23:23:22.226Z,https://proton.me/,https://buildiran.now/tools/proton-mail,https://buildiran.now/fa/tools/proton-mail
-spotify,Spotify,social,open,8,0,0,8,2026-12-05T23:23:22.488Z,https://open.spotify.com/,https://buildiran.now/tools/spotify,https://buildiran.now/fa/tools/spotify
+proton-mail,Proton Mail,social,open,8,0,0,8,2026-12-06T23:48:07.237Z,https://proton.me/,https://buildiran.now/tools/proton-mail,https://buildiran.now/fa/tools/proton-mail
+spotify,Spotify,social,open,8,0,0,8,2026-12-06T23:48:11.744Z,https://open.spotify.com/,https://buildiran.now/tools/spotify,https://buildiran.now/fa/tools/spotify
 threads,Threads,social,open,7,0,1,8,2026-12-05T23:23:40.726Z,https://www.threads.com/,https://buildiran.now/tools/threads,https://buildiran.now/fa/tools/threads
-bluesky,Bluesky,social,open,8,0,0,8,2026-12-05T23:23:26.936Z,https://bsky.app/,https://buildiran.now/tools/bluesky,https://buildiran.now/fa/tools/bluesky
-mastodon,Mastodon,social,unreachable,0,0,8,8,2026-12-05T23:23:27.176Z,https://mastodon.social/,https://buildiran.now/tools/mastodon,https://buildiran.now/fa/tools/mastodon
-pinterest,Pinterest,social,open,7,0,1,8,2026-12-05T23:23:44.184Z,https://www.pinterest.com/,https://buildiran.now/tools/pinterest,https://buildiran.now/fa/tools/pinterest
-quora,Quora,social,unreachable,0,0,8,8,2026-12-05T23:23:28.525Z,https://www.quora.com/,https://buildiran.now/tools/quora,https://buildiran.now/fa/tools/quora
-namecheap,Namecheap,web,blocked,0,8,0,8,2026-12-05T23:23:32.914Z,https://www.namecheap.com/,https://buildiran.now/tools/namecheap,https://buildiran.now/fa/tools/namecheap
+bluesky,Bluesky,social,open,8,0,0,8,2026-12-06T23:49:09.356Z,https://bsky.app/,https://buildiran.now/tools/bluesky,https://buildiran.now/fa/tools/bluesky
+mastodon,Mastodon,social,unreachable,0,0,8,8,2026-12-06T23:48:19.051Z,https://mastodon.social/,https://buildiran.now/tools/mastodon,https://buildiran.now/fa/tools/mastodon
+pinterest,Pinterest,social,open,7,0,1,8,2026-12-06T23:48:54.419Z,https://www.pinterest.com/,https://buildiran.now/tools/pinterest,https://buildiran.now/fa/tools/pinterest
+quora,Quora,social,unreachable,0,0,8,8,2026-12-06T23:48:37.186Z,https://www.quora.com/,https://buildiran.now/tools/quora,https://buildiran.now/fa/tools/quora
+namecheap,Namecheap,web,blocked,0,8,0,8,2026-12-06T23:48:38.995Z,https://www.namecheap.com/,https://buildiran.now/tools/namecheap,https://buildiran.now/fa/tools/namecheap
 godaddy,GoDaddy,web,blocked,2,6,0,8,2026-12-05T23:23:33.311Z,https://www.godaddy.com/,https://buildiran.now/tools/godaddy,https://buildiran.now/fa/tools/godaddy
-let-s-encrypt,Let's Encrypt,web,open,7,0,1,8,2026-12-05T23:23:50.409Z,https://letsencrypt.org/,https://buildiran.now/tools/let-s-encrypt,https://buildiran.now/fa/tools/let-s-encrypt
+let-s-encrypt,Let's Encrypt,web,open,7,0,1,8,2026-12-06T23:49:01.768Z,https://letsencrypt.org/,https://buildiran.now/tools/let-s-encrypt,https://buildiran.now/fa/tools/let-s-encrypt
 google-fonts,Google Fonts,web,open,8,0,0,8,2026-12-05T23:23:38.868Z,https://fonts.googleapis.com/css2?family=Inter,https://buildiran.now/tools/google-fonts,https://buildiran.now/fa/tools/google-fonts
 jsdelivr,jsDelivr,web,open,8,0,0,8,2026-12-05T23:23:39.234Z,https://cdn.jsdelivr.net/npm/react/package.json,https://buildiran.now/tools/jsdelivr,https://buildiran.now/fa/tools/jsdelivr
-cdnjs,cdnjs,web,open,8,0,0,8,2026-12-05T23:23:44.823Z,https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js,https://buildiran.now/tools/cdnjs,https://buildiran.now/fa/tools/cdnjs
-unpkg,unpkg,web,open,8,0,0,8,2026-12-05T23:23:45.181Z,https://unpkg.com/react/package.json,https://buildiran.now/tools/unpkg,https://buildiran.now/fa/tools/unpkg
-google-recaptcha,Google reCAPTCHA,web,open,8,0,0,8,2026-12-04T23:36:36.369Z,https://www.google.com/recaptcha/api.js,https://buildiran.now/tools/google-recaptcha,https://buildiran.now/fa/tools/google-recaptcha
-code-org,Code.org,learn,open,7,0,1,8,2026-12-05T23:24:02.847Z,https://code.org/,https://buildiran.now/tools/code-org,https://buildiran.now/fa/tools/code-org
+cdnjs,cdnjs,web,open,8,0,0,8,2026-12-06T23:49:15.935Z,https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js,https://buildiran.now/tools/cdnjs,https://buildiran.now/fa/tools/cdnjs
+unpkg,unpkg,web,open,8,0,0,8,2026-12-06T23:49:27.538Z,https://unpkg.com/react/package.json,https://buildiran.now/tools/unpkg,https://buildiran.now/fa/tools/unpkg
+google-recaptcha,Google reCAPTCHA,web,open,8,0,0,8,2026-12-06T23:49:23.452Z,https://www.google.com/recaptcha/api.js,https://buildiran.now/tools/google-recaptcha,https://buildiran.now/fa/tools/google-recaptcha
+code-org,Code.org,learn,open,8,0,0,8,2026-12-06T23:49:25.997Z,https://code.org/,https://buildiran.now/tools/code-org,https://buildiran.now/fa/tools/code-org
