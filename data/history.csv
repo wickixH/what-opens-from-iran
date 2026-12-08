@@ -29,3 +29,9 @@ date,slug,name,from,to
 2026-12-06,unity,Unity,blocked,mixed
 2026-12-06,adobe-creative-cloud,Adobe Creative Cloud,open,mixed
 2026-12-06,cisco-networking-academy,Cisco Networking Academy,mixed,blocked
+2026-12-07,cloudflare-dashboard,Cloudflare Dashboard,open,inconclusive
+2026-12-07,unity,Unity,mixed,blocked
+2026-12-07,nvidia-developer,Nvidia Developer,mixed,open
+2026-12-07,adobe,Adobe,open,blocked
+2026-12-07,coursera,Coursera,mixed,open
+2026-12-07,cisco-networking-academy,Cisco Networking Academy,blocked,mixed

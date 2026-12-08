@@ -4,15 +4,15 @@ Every night [BuildIran](https://buildiran.now) asks 266 developer tools, AI serv
 
 This repository is the result, as open data. It updates itself every night.
 
-**Last check: 2026-12-06**
+**Last check: 2026-12-07**
 
 | Result | Services |
 |---|---|
 | Open from Iran | 173 |
-| The provider refuses Iran | 58 |
+| The provider refuses Iran | 59 |
 | Cannot be reached from Iran | 22 |
-| Different results between cities | 8 |
-| Unclear | 5 |
+| Different results between cities | 6 |
+| Unclear | 6 |
 
 ## Files
 
@@ -48,10 +48,10 @@ Something wrong, or a service missing? Open an issue here, or tell us at https:/
 
 هر شب [بیلدایران](https://buildiran.now/fa) از 266 ابزار و سرویس دنیای تک یه سؤال می‌پرسه، هم از سرورهای تست توی ایران و هم از سرورهای کنترل توی اروپا و آمریکا: جواب می‌دی یا نه؟
 
-این مخزن نتیجه‌ی همون چکه، به شکل داده‌ی باز. هر شب خودش به‌روز می‌شه. آخرین چک: 2026-12-06.
+این مخزن نتیجه‌ی همون چکه، به شکل داده‌ی باز. هر شب خودش به‌روز می‌شه. آخرین چک: 2026-12-07.
 
 - از ایران باز می‌شن: 173
-- خودِ سرویس ایران رو راه نمی‌ده: 58
+- خودِ سرویس ایران رو راه نمی‌ده: 59
 - از ایران وصل نمی‌شن: 22
 
 این چک فقط می‌گه سایت از ایران باز می‌شه یا نه. نمی‌گه می‌شه ثبت‌نام کرد یا پول داد. صفحه‌ی هر سرویس به فارسی: https://buildiran.now/fa/tools
