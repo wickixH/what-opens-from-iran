@@ -35,3 +35,9 @@ date,slug,name,from,to
 2026-12-07,adobe,Adobe,open,blocked
 2026-12-07,coursera,Coursera,mixed,open
 2026-12-07,cisco-networking-academy,Cisco Networking Academy,blocked,mixed
+2026-12-08,openai-platform,OpenAI Platform,open,mixed
+2026-12-08,grok,Grok,open,mixed
+2026-12-08,adobe-creative-cloud,Adobe Creative Cloud,mixed,blocked
+2026-12-08,cisco-networking-academy,Cisco Networking Academy,mixed,blocked
+2026-12-08,product-hunt,Product Hunt,open,mixed
+2026-12-08,let-s-encrypt,Let's Encrypt,open,unreachable
