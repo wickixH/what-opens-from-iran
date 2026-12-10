@@ -41,3 +41,9 @@ date,slug,name,from,to
 2026-12-08,cisco-networking-academy,Cisco Networking Academy,mixed,blocked
 2026-12-08,product-hunt,Product Hunt,open,mixed
 2026-12-08,let-s-encrypt,Let's Encrypt,open,unreachable
+2026-12-09,openai-platform,OpenAI Platform,mixed,open
+2026-12-09,grok,Grok,mixed,blocked
+2026-12-09,cloudflare-dashboard,Cloudflare Dashboard,inconclusive,open
+2026-12-09,adobe,Adobe,blocked,mixed
+2026-12-09,product-hunt,Product Hunt,mixed,open
+2026-12-09,let-s-encrypt,Let's Encrypt,unreachable,open
