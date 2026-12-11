@@ -47,3 +47,7 @@ date,slug,name,from,to
 2026-12-09,adobe,Adobe,blocked,mixed
 2026-12-09,product-hunt,Product Hunt,mixed,open
 2026-12-09,let-s-encrypt,Let's Encrypt,unreachable,open
+2026-12-11,linode,Linode,open,mixed
+2026-12-11,nvidia-developer,Nvidia Developer,open,mixed
+2026-12-11,adobe,Adobe,mixed,blocked
+2026-12-11,cisco-networking-academy,Cisco Networking Academy,blocked,mixed
