@@ -8,10 +8,10 @@ This repository is the result, as open data. It updates itself every night.
 
 | Result | Services |
 |---|---|
-| Open from Iran | 171 |
-| The provider refuses Iran | 61 |
+| Open from Iran | 168 |
+| The provider refuses Iran | 60 |
 | Cannot be reached from Iran | 22 |
-| Different results between cities | 7 |
+| Different results between cities | 11 |
 | Unclear | 5 |
 
 ## Files
@@ -50,8 +50,8 @@ Something wrong, or a service missing? Open an issue here, or tell us at https:/
 
 این مخزن نتیجه‌ی همون چکه، به شکل داده‌ی باز. هر شب خودش به‌روز می‌شه. آخرین چک: 2026-12-11.
 
-- از ایران باز می‌شن: 171
-- خودِ سرویس ایران رو راه نمی‌ده: 61
+- از ایران باز می‌شن: 168
+- خودِ سرویس ایران رو راه نمی‌ده: 60
 - از ایران وصل نمی‌شن: 22
 
 این چک فقط می‌گه سایت از ایران باز می‌شه یا نه. نمی‌گه می‌شه ثبت‌نام کرد یا پول داد. صفحه‌ی هر سرویس به فارسی: https://buildiran.now/fa/tools

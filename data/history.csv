@@ -51,3 +51,13 @@ date,slug,name,from,to
 2026-12-11,nvidia-developer,Nvidia Developer,open,mixed
 2026-12-11,adobe,Adobe,mixed,blocked
 2026-12-11,cisco-networking-academy,Cisco Networking Academy,blocked,mixed
+2026-12-11,grok,Grok,blocked,open
+2026-12-11,linode,Linode,mixed,open
+2026-12-11,mongodb,MongoDB,open,mixed
+2026-12-11,ibm-cloud,IBM Cloud,open,blocked
+2026-12-11,scaleway,Scaleway,open,mixed
+2026-12-11,adobe-creative-cloud,Adobe Creative Cloud,blocked,mixed
+2026-12-11,miro,Miro,blocked,mixed
+2026-12-11,google-workspace,Google Workspace,open,mixed
+2026-12-11,cisco-networking-academy,Cisco Networking Academy,mixed,blocked
+2026-12-11,product-hunt,Product Hunt,open,mixed
