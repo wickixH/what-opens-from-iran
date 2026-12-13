@@ -61,3 +61,14 @@ date,slug,name,from,to
 2026-12-11,google-workspace,Google Workspace,open,mixed
 2026-12-11,cisco-networking-academy,Cisco Networking Academy,mixed,blocked
 2026-12-11,product-hunt,Product Hunt,open,mixed
+2026-12-12,linode,Linode,open,mixed
+2026-12-12,mongodb,MongoDB,mixed,blocked
+2026-12-12,scaleway,Scaleway,mixed,inconclusive
+2026-12-12,nvidia-developer,Nvidia Developer,mixed,open
+2026-12-12,apple-developer,Apple Developer,open,blocked
+2026-12-12,adobe,Adobe,blocked,open
+2026-12-12,adobe-creative-cloud,Adobe Creative Cloud,mixed,blocked
+2026-12-12,miro,Miro,mixed,blocked
+2026-12-12,trello,Trello,blocked,mixed
+2026-12-12,google-workspace,Google Workspace,mixed,open
+2026-12-12,cisco-networking-academy,Cisco Networking Academy,blocked,mixed
