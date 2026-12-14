@@ -72,3 +72,11 @@ date,slug,name,from,to
 2026-12-12,trello,Trello,blocked,mixed
 2026-12-12,google-workspace,Google Workspace,mixed,open
 2026-12-12,cisco-networking-academy,Cisco Networking Academy,blocked,mixed
+2026-12-13,cloudflare-dashboard,Cloudflare Dashboard,open,inconclusive
+2026-12-13,mongodb,MongoDB,blocked,mixed
+2026-12-13,npm-website,npm website,open,mixed
+2026-12-13,apple-developer,Apple Developer,blocked,open
+2026-12-13,adobe-creative-cloud,Adobe Creative Cloud,blocked,open
+2026-12-13,miro,Miro,blocked,mixed
+2026-12-13,cisco-networking-academy,Cisco Networking Academy,mixed,blocked
+2026-12-13,pinterest,Pinterest,open,mixed
