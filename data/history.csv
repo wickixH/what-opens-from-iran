@@ -80,3 +80,19 @@ date,slug,name,from,to
 2026-12-13,miro,Miro,blocked,mixed
 2026-12-13,cisco-networking-academy,Cisco Networking Academy,mixed,blocked
 2026-12-13,pinterest,Pinterest,open,mixed
+2026-12-15,grok,Grok,open,blocked
+2026-12-15,cloudflare-dashboard,Cloudflare Dashboard,inconclusive,open
+2026-12-15,linode,Linode,mixed,open
+2026-12-15,mongodb,MongoDB,mixed,blocked
+2026-12-15,scaleway,Scaleway,inconclusive,mixed
+2026-12-15,npm-website,npm website,mixed,open
+2026-12-15,docker-hub,Docker Hub,blocked,open
+2026-12-15,docker-registry,Docker registry,inconclusive,open
+2026-12-15,twilio,Twilio,blocked,open
+2026-12-15,adobe,Adobe,open,mixed
+2026-12-15,adobe-creative-cloud,Adobe Creative Cloud,open,blocked
+2026-12-15,miro,Miro,mixed,blocked
+2026-12-15,trello,Trello,mixed,blocked
+2026-12-15,cisco-networking-academy,Cisco Networking Academy,blocked,mixed
+2026-12-15,product-hunt,Product Hunt,mixed,open
+2026-12-15,pinterest,Pinterest,mixed,open
