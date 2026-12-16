@@ -96,3 +96,9 @@ date,slug,name,from,to
 2026-12-15,cisco-networking-academy,Cisco Networking Academy,blocked,mixed
 2026-12-15,product-hunt,Product Hunt,mixed,open
 2026-12-15,pinterest,Pinterest,mixed,open
+2026-12-16,linode,Linode,open,mixed
+2026-12-16,mongodb,MongoDB,blocked,mixed
+2026-12-16,twilio,Twilio,open,mixed
+2026-12-16,miro,Miro,blocked,mixed
+2026-12-16,cisco-networking-academy,Cisco Networking Academy,mixed,blocked
+2026-12-16,paddle,Paddle,open,mixed
