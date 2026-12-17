@@ -102,3 +102,11 @@ date,slug,name,from,to
 2026-12-16,miro,Miro,blocked,mixed
 2026-12-16,cisco-networking-academy,Cisco Networking Academy,mixed,blocked
 2026-12-16,paddle,Paddle,open,mixed
+2026-12-17,cloudflare-dashboard,Cloudflare Dashboard,open,inconclusive
+2026-12-17,mongodb,MongoDB,mixed,open
+2026-12-17,scaleway,Scaleway,mixed,inconclusive
+2026-12-17,adobe,Adobe,mixed,open
+2026-12-17,adobe-creative-cloud,Adobe Creative Cloud,blocked,open
+2026-12-17,trello,Trello,blocked,open
+2026-12-17,cisco-networking-academy,Cisco Networking Academy,blocked,open
+2026-12-17,paddle,Paddle,mixed,open
