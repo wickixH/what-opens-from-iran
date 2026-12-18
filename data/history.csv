@@ -110,3 +110,16 @@ date,slug,name,from,to
 2026-12-17,trello,Trello,blocked,open
 2026-12-17,cisco-networking-academy,Cisco Networking Academy,blocked,open
 2026-12-17,paddle,Paddle,mixed,open
+2026-12-18,grok,Grok,blocked,open
+2026-12-18,kaggle,Kaggle,open,blocked
+2026-12-18,cloudflare-dashboard,Cloudflare Dashboard,inconclusive,open
+2026-12-18,linode,Linode,mixed,open
+2026-12-18,backblaze,Backblaze,blocked,mixed
+2026-12-18,docker-hub,Docker Hub,open,blocked
+2026-12-18,docker-registry,Docker registry,open,inconclusive
+2026-12-18,twilio,Twilio,mixed,blocked
+2026-12-18,adobe-creative-cloud,Adobe Creative Cloud,open,mixed
+2026-12-18,miro,Miro,mixed,blocked
+2026-12-18,trello,Trello,open,mixed
+2026-12-18,ieee-xplore,IEEE Xplore,open,inconclusive
+2026-12-18,cisco-networking-academy,Cisco Networking Academy,open,mixed
