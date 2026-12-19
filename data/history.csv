@@ -123,3 +123,11 @@ date,slug,name,from,to
 2026-12-18,trello,Trello,open,mixed
 2026-12-18,ieee-xplore,IEEE Xplore,open,inconclusive
 2026-12-18,cisco-networking-academy,Cisco Networking Academy,open,mixed
+2026-12-19,cloudflare-dashboard,Cloudflare Dashboard,open,inconclusive
+2026-12-19,mongodb,MongoDB,open,blocked
+2026-12-19,scaleway,Scaleway,inconclusive,blocked
+2026-12-19,grafana,Grafana,open,blocked
+2026-12-19,miro,Miro,blocked,open
+2026-12-19,trello,Trello,mixed,open
+2026-12-19,ieee-xplore,IEEE Xplore,inconclusive,open
+2026-12-19,cisco-networking-academy,Cisco Networking Academy,mixed,open
