@@ -142,3 +142,11 @@ date,slug,name,from,to
 2026-12-20,ieee-xplore,IEEE Xplore,open,inconclusive
 2026-12-20,cisco-networking-academy,Cisco Networking Academy,open,blocked
 2026-12-20,product-hunt,Product Hunt,open,mixed
+2026-12-21,scaleway,Scaleway,open,mixed
+2026-12-21,apple-developer,Apple Developer,open,blocked
+2026-12-21,twilio,Twilio,blocked,mixed
+2026-12-21,miro,Miro,mixed,open
+2026-12-21,trello,Trello,mixed,open
+2026-12-21,ieee-xplore,IEEE Xplore,inconclusive,open
+2026-12-21,cisco-networking-academy,Cisco Networking Academy,blocked,mixed
+2026-12-21,product-hunt,Product Hunt,mixed,open
