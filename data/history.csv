@@ -150,3 +150,16 @@ date,slug,name,from,to
 2026-12-21,ieee-xplore,IEEE Xplore,inconclusive,open
 2026-12-21,cisco-networking-academy,Cisco Networking Academy,blocked,mixed
 2026-12-21,product-hunt,Product Hunt,mixed,open
+2026-12-22,grok,Grok,open,blocked
+2026-12-22,cursor,Cursor,blocked,open
+2026-12-22,windsurf,Windsurf,blocked,open
+2026-12-22,mongodb,MongoDB,open,mixed
+2026-12-22,scaleway,Scaleway,mixed,open
+2026-12-22,backblaze,Backblaze,open,mixed
+2026-12-22,flutter,Flutter,open,mixed
+2026-12-22,twilio,Twilio,mixed,blocked
+2026-12-22,adobe-creative-cloud,Adobe Creative Cloud,open,mixed
+2026-12-22,miro,Miro,open,mixed
+2026-12-22,trello,Trello,open,mixed
+2026-12-22,ieee-xplore,IEEE Xplore,open,inconclusive
+2026-12-22,cisco-networking-academy,Cisco Networking Academy,mixed,blocked
