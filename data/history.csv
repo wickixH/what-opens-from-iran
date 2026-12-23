@@ -163,3 +163,17 @@ date,slug,name,from,to
 2026-12-22,trello,Trello,open,mixed
 2026-12-22,ieee-xplore,IEEE Xplore,open,inconclusive
 2026-12-22,cisco-networking-academy,Cisco Networking Academy,mixed,blocked
+2026-12-23,grok,Grok,blocked,open
+2026-12-23,elevenlabs,ElevenLabs,blocked,open
+2026-12-23,cloudflare-dashboard,Cloudflare Dashboard,open,inconclusive
+2026-12-23,linode,Linode,open,mixed
+2026-12-23,planetscale,PlanetScale,open,mixed
+2026-12-23,backblaze,Backblaze,mixed,open
+2026-12-23,docker-hub,Docker Hub,blocked,open
+2026-12-23,docker-registry,Docker registry,inconclusive,open
+2026-12-23,intel,Intel,mixed,open
+2026-12-23,apple-developer,Apple Developer,blocked,open
+2026-12-23,twilio,Twilio,blocked,open
+2026-12-23,adobe-creative-cloud,Adobe Creative Cloud,mixed,open
+2026-12-23,miro,Miro,mixed,open
+2026-12-23,indeed,Indeed,open,inconclusive
