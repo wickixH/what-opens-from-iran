@@ -177,3 +177,13 @@ date,slug,name,from,to
 2026-12-23,adobe-creative-cloud,Adobe Creative Cloud,mixed,open
 2026-12-23,miro,Miro,mixed,open
 2026-12-23,indeed,Indeed,open,inconclusive
+2026-12-24,elevenlabs,ElevenLabs,open,blocked
+2026-12-24,cloudflare-dashboard,Cloudflare Dashboard,inconclusive,open
+2026-12-24,linode,Linode,mixed,open
+2026-12-24,mongodb,MongoDB,mixed,open
+2026-12-24,planetscale,PlanetScale,mixed,open
+2026-12-24,flutter,Flutter,mixed,open
+2026-12-24,unity,Unity,blocked,mixed
+2026-12-24,adobe,Adobe,mixed,open
+2026-12-24,indeed,Indeed,inconclusive,open
+2026-12-24,threads,Threads,open,unreachable
