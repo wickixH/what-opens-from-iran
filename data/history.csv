@@ -187,3 +187,11 @@ date,slug,name,from,to
 2026-12-24,adobe,Adobe,mixed,open
 2026-12-24,indeed,Indeed,inconclusive,open
 2026-12-24,threads,Threads,open,unreachable
+2026-12-25,cloudflare-dashboard,Cloudflare Dashboard,open,inconclusive
+2026-12-25,scaleway,Scaleway,open,mixed
+2026-12-25,unity,Unity,mixed,blocked
+2026-12-25,twilio,Twilio,open,blocked
+2026-12-25,adobe-creative-cloud,Adobe Creative Cloud,open,mixed
+2026-12-25,miro,Miro,open,mixed
+2026-12-25,trello,Trello,mixed,open
+2026-12-25,cisco-networking-academy,Cisco Networking Academy,blocked,open
