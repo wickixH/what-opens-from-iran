@@ -195,3 +195,10 @@ date,slug,name,from,to
 2026-12-25,miro,Miro,open,mixed
 2026-12-25,trello,Trello,mixed,open
 2026-12-25,cisco-networking-academy,Cisco Networking Academy,blocked,open
+2026-12-26,cloudflare-dashboard,Cloudflare Dashboard,inconclusive,open
+2026-12-26,scaleway,Scaleway,mixed,open
+2026-12-26,twilio,Twilio,blocked,mixed
+2026-12-26,miro,Miro,mixed,blocked
+2026-12-26,trello,Trello,open,mixed
+2026-12-26,ieee-xplore,IEEE Xplore,inconclusive,open
+2026-12-26,cisco-networking-academy,Cisco Networking Academy,open,mixed
