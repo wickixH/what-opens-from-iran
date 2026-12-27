@@ -202,3 +202,10 @@ date,slug,name,from,to
 2026-12-26,trello,Trello,open,mixed
 2026-12-26,ieee-xplore,IEEE Xplore,inconclusive,open
 2026-12-26,cisco-networking-academy,Cisco Networking Academy,open,mixed
+2026-12-27,cloudflare-dashboard,Cloudflare Dashboard,open,inconclusive
+2026-12-27,unity,Unity,blocked,mixed
+2026-12-27,twilio,Twilio,mixed,open
+2026-12-27,miro,Miro,blocked,open
+2026-12-27,trello,Trello,mixed,open
+2026-12-27,ieee-xplore,IEEE Xplore,open,inconclusive
+2026-12-27,cisco-networking-academy,Cisco Networking Academy,mixed,open
