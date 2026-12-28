@@ -209,3 +209,9 @@ date,slug,name,from,to
 2026-12-27,trello,Trello,mixed,open
 2026-12-27,ieee-xplore,IEEE Xplore,open,inconclusive
 2026-12-27,cisco-networking-academy,Cisco Networking Academy,mixed,open
+2026-12-28,cloudflare,Cloudflare,open,unreachable
+2026-12-28,cloudflare-dashboard,Cloudflare Dashboard,inconclusive,open
+2026-12-28,unity,Unity,mixed,blocked
+2026-12-28,twilio,Twilio,open,mixed
+2026-12-28,adobe-creative-cloud,Adobe Creative Cloud,mixed,blocked
+2026-12-28,cisco-networking-academy,Cisco Networking Academy,open,blocked
