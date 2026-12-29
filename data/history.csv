@@ -215,3 +215,9 @@ date,slug,name,from,to
 2026-12-28,twilio,Twilio,open,mixed
 2026-12-28,adobe-creative-cloud,Adobe Creative Cloud,mixed,blocked
 2026-12-28,cisco-networking-academy,Cisco Networking Academy,open,blocked
+2026-12-29,unity,Unity,blocked,open
+2026-12-29,adobe,Adobe,open,mixed
+2026-12-29,adobe-creative-cloud,Adobe Creative Cloud,blocked,mixed
+2026-12-29,trello,Trello,open,mixed
+2026-12-29,codecademy,Codecademy,inconclusive,open
+2026-12-29,product-hunt,Product Hunt,open,mixed
