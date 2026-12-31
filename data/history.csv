@@ -234,3 +234,15 @@ date,slug,name,from,to
 2026-12-30,cisco-networking-academy,Cisco Networking Academy,blocked,mixed
 2026-12-30,product-hunt,Product Hunt,mixed,open
 2026-12-30,godaddy,GoDaddy,blocked,mixed
+2026-12-31,cohere,Cohere,mixed,open
+2026-12-31,runway,Runway,mixed,open
+2026-12-31,cursor,Cursor,open,blocked
+2026-12-31,cloudflare,Cloudflare,unreachable,open
+2026-12-31,npm-website,npm website,open,mixed
+2026-12-31,unity,Unity,mixed,blocked
+2026-12-31,nvidia-developer,Nvidia Developer,mixed,open
+2026-12-31,twilio,Twilio,mixed,open
+2026-12-31,adobe,Adobe,blocked,mixed
+2026-12-31,trello,Trello,mixed,blocked
+2026-12-31,ieee-xplore,IEEE Xplore,inconclusive,open
+2026-12-31,godaddy,GoDaddy,mixed,blocked
